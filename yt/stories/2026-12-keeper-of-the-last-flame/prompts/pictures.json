@@ -1,0 +1,235 @@
+{
+ "model": "bytedance-seedream-5-lite 16:9 2K, generations_count 1",
+ "references": {
+  "R1": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Full-body character reference of Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside, standing calmly, front three-quarter view, whole figure visible from head to boots, holding the brass lantern, plain warm painted parchment background. no text, no letters, no watermark, consistent character design",
+  "R2": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Full-body character reference of Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip, standing tall, front three-quarter view, whole figure visible from head to boots, plain warm painted parchment background. no text, no letters, no watermark, consistent character design",
+  "R3": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Full-body character reference of Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be, standing, front three-quarter view, whole figure visible from head to boots, plain warm painted parchment background. no text, no letters, no watermark, consistent character design",
+  "R4": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide establishing shot of Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it, late afternoon golden light, peaceful and cosy, no people. no text, no letters, no watermark, consistent character design"
+ },
+ "shots": {
+  "S01": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot inside a tiny candle shop. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren carefully dips a row of cream beeswax candles into a pot of melted wax at a wooden workbench, shelves crowded with candles, warm firelight, small round window behind him, quiet and cosy. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S02": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close exterior shot at night of the round window of the candle shop. a single cream beeswax candle glows warmly inside the round window of the stone cottage under the crooked chimney, deep blue night, faint stars, a little frost on the glass, tender and lonely. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S03": {
+   "refs": [
+    "R4"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide landscape shot at dusk. thin white frost and a low black mist creep slowly across the autumn fields toward the little village like a hungry animal, the stars faint and dim in a cold violet sky, ominous. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S04": {
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot from inside the doorway at night. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Wren opens the wooden door of his candle shop holding his brass lantern and looks up nervously at Maren standing tall on the doorstep in the dark, cold wind, lantern light on their faces. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S05": {
+   "refs": [
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up portrait lit by warm candlelight. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren looks down intently with sharp grey eyes, the scar on her left cheek catching the light, inside the dim candle shop, serious and searching. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S06": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up portrait lit by warm candlelight. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren holds a cream beeswax candle in both hands and looks up nervously, freckles and hazel eyes catching the light, inside the dim candle shop, shy and afraid. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S07": {
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide interior shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren and Wren sit facing each other beside a small stone hearth in the candle shop at night, Maren speaking gravely, Wren listening with wide eyes, candles everywhere, fire glow and deep shadows. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S08": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot. the slender ancient stone Tower of Dawn rises alone above a sea of clouds on the highest peak at the top of the world, a weak fading golden glow at its top window, vast dim twilight sky, awe and sadness. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S09": {
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide shot at sunrise. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. small figures of Wren holding his glowing brass lantern and Maren walk away from the village along a winding dirt road into the hills, seen from behind, pale cold dawn light, the start of a long journey. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S10": {
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. two small figures, Wren with his glowing lantern and Maren, walk along a narrow path through the marsh, fog so thick that their feet disappear, cold and eerie. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  "S11": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide magical shot. dozens of small floating pale-blue lights drift above the black mirror-still water between dead silver trees, reflected in the water, beautiful but wrong, hypnotic and dangerous. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  "S12": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Extreme close-up of a face. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren's face in the fog, eyes glassy and entranced, tiny pale-blue lights reflected in his hazel eyes, lips slightly parted, as if hearing a beloved voice, eerie blue light. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  "S13": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide shot from behind. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren walks slowly and alone toward the edge of the black water, as if in a trance, his lantern hanging low, pale-blue lights waiting above the water ahead of him, fog all around, dread. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  "S14": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Extreme close-up insert of an object. a small round brass lantern with a single cream beeswax candle inside, its tiny flame shrinking and shaking, almost going out, cold blue fog pressing against the glass, tension. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  "S15": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren stands with his eyes tightly closed, holding the brass lantern against his chest with both hands, its flame growing warm again, fog parting around him, a brave small moment. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  "S16": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide establishing shot. the broken white towers of the ruined city rise against a grey sky, ivy climbing the walls, fallen statues of kings in empty silent streets, melancholy and grand. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  "S17": {
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide interior shot. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael sits alone on the steps below an empty stone throne in the ruined throne room, head low, pale light falling through the cracked high window, dust in the air, loneliness and grief. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  "S18": {
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up insert. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael's hands hold his thin silver circlet, his thumb touching the empty socket where a jewel used to be, torn dark-blue sleeve with tarnished gold trim, soft grey light, shame and sorrow. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  "S19": {
+   "refs": [
+    "R1",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium two-shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Wren kneels in front of Kael, who sits on the throne room steps, and gently holds out his open hand to him, the lantern glowing between them, kind and brave. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  "S20": {
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Low-angle heroic medium shot. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael stands up in the ruined throne room and lifts his father's old long sword from the stone floor, raising it with determination, a beam of light from the cracked window falling on the blade, rebirth. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  "S21": {
+   "refs": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot in a snowstorm. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. three small figures, Maren leading, Wren with his glowing lantern in the middle and Kael behind, struggle along a narrow path above a deep cliff, bent against howling wind and thick blowing snow. Setting: the Frostspine Mountains, jagged snowy peaks, a narrow path above deep cliffs, howling wind and blowing snow. no text, no letters, no watermark, consistent character design"
+  },
+  "S22": {
+   "refs": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Colossal epic wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. three tiny figures stand before the enormous gate of glowing blue ice towering between two cliffs, snow drifting down, overwhelming scale and awe. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S23": {
+   "refs": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. the three companions turn in horror as behind them rises the Long Night, a vast living darkness of cold black mist with drifting shapes and dozens of pairs of burning white eyes, frost spreading across the snow toward them, terror. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S24": {
+   "refs": [
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium close-up. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren draws her long straight sword and steps forward, her face calm and determined, snow blowing across her silver braid, darkness looming behind, resolve. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S25": {
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium close-up two-shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren places her armoured hand on Wren's shoulder and smiles at him for the first time, tender and proud, tears in Wren's eyes, soft blue light from the ice gate, snow falling, farewell. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S26": {
+   "refs": [
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot from behind. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren stands alone in front of the ice gate facing the vast darkness with burning white eyes, her sword raised high and catching the last light, her crimson cloak blowing, a tiny figure against the endless dark, silhouette, heroic sacrifice. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S27": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Quiet wide shot. silence after a battle: a single long straight sword stands upright in the fresh snow before the empty ice gate, a torn faded crimson cloak half buried beside it, the darkness gone, soft falling snow, grief and peace. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S28": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren climbs the narrow icy stair beyond the gate alone, tears running down his face, clutching his glowing brass lantern, wind and snow, heartbreak and courage. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  "S29": {
+   "refs": [
+    "R1",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Vast wide interior shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Wren walks alone across the vast dim round stone hall toward the great crystal bowl in the centre, carrying his lantern, while Kael stands guard in the tall open doorway behind him with his sword drawn, cold shadows, hushed and sacred. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S30": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up insert. a great bowl of clear crystal on a stone pedestal holding the First Flame, now no bigger than a dying coal, a faint red-gold ember glowing weakly, frost creeping over the crystal rim, darkness all around, fragile hope. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S31": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Dramatic wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. the Long Night, a vast living darkness of cold black mist with drifting shapes and pairs of burning white eyes, frost spreading wherever it touches (never a person). Wren stands small and alone in the round hall holding his little lantern, completely surrounded by the Long Night, a towering black mist with drifting shapes and many pairs of burning white eyes closing in from every side, frost on the floor, terrifying. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S32": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Cinematic close-up portrait, face on the right side of the frame. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. the Long Night, a vast living darkness of cold black mist with drifting shapes and pairs of burning white eyes, frost spreading wherever it touches (never a person). Wren's frightened face lit warmly from below by his small brass lantern, hazel eyes wet with tears, trembling but brave, behind him in the left half of the frame a wall of black mist with several pairs of burning white eyes. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S33": {
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Extreme close-up. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren's hand holds his mother's cream beeswax candle out of the open brass lantern and touches its small flame to the dying ember in the crystal bowl, the first spark of golden light leaping between them, sacred moment. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S34": {
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot. a blinding explosion of golden light bursts from the top of the Tower of Dawn and pours across the world, over snowy mountains, a misty marsh, ruined white towers and green hills, the black mist shattering like glass into glowing shards, triumph and wonder. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  "S35": {
+   "refs": [
+    "R4"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide establishing shot at sunrise. a glorious warm sunrise over the village and the green hills, golden light flooding the valley, mist lifting from the fields, birds in the sky, peace and hope. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  "S36": {
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael, sleeves rolled up and sweating, carefully places a new white stone onto a broken wall among the ruins in warm morning sunlight, his father's sword leaning nearby, flowers growing between stones, quiet hope. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  "S37": {
+   "refs": [
+    "S02"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close exterior shot at night of the round window of the candle shop. two cream beeswax candles glow side by side in the round window of the stone cottage under the crooked chimney, warm golden light, a starry night sky full of bright stars, peaceful and moving. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window. no text, no letters, no watermark, consistent character design"
+  }
+ },
+ "regenerated (final pictures for S23, S26; first takes kept as *_v1.png)": {
+  "S23": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot from behind the three companions, seen small in the lower part of the frame with the glowing blue ice gate behind the camera lighting their backs. [Wren bible]. [Maren bible]. [Kael bible]. [Long Night bible]. In front of the three companions a colossal towering wall of black mist rises up and fills the whole sky of the mountain pass, dozens of pairs of burning white eyes glowing inside the darkness, white frost spreading across the snow toward their feet, Wren's tiny lantern the only warm light, terror and awe. Setting: [Ice Gate bible]. no text, no letters, no watermark, consistent character design",
+  "S26": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot from behind, the blue ice gate glowing at the bottom left behind her. [Maren bible]. [Long Night bible]. Maren stands alone on the snow, seen from behind, her long straight sword raised high above her head and catching the last silver light, her faded crimson cloak blowing, facing a colossal wall of black mist that fills the sky in front of her, dozens of pairs of burning white eyes glowing in the darkness, a tiny brave figure against the endless dark, silhouette, heroic sacrifice. Setting: [Ice Gate bible]. no text, no letters, no watermark, consistent character design"
+ },
+ "local fixes without credits": "scripts/fix_images.py: S29/S31/S32 oversized flame dimmed to a dying ember, S27 red trail on snow painted out, S33 background darkened, S05/S06 daylight window turned to dusk, S37 second candle cloned (the S02-referenced take had only one)"
+}

@@ -1,0 +1,1778 @@
+{
+ "slug": "keeper-of-the-last-flame",
+ "title": "The Keeper of the Last Flame",
+ "title_ar": "حارس الشعلة الأخيرة",
+ "level": "B1–C1",
+ "style": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece",
+ "negative": "no text, no letters, no watermark, consistent character design",
+ "characters": [
+  {
+   "id": "wren",
+   "bible": "Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside"
+  },
+  {
+   "id": "maren",
+   "bible": "Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip"
+  },
+  {
+   "id": "kael",
+   "bible": "Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be"
+  },
+  {
+   "id": "shadow",
+   "bible": "the Long Night, a vast living darkness of cold black mist with drifting shapes and pairs of burning white eyes, frost spreading wherever it touches (never a person)"
+  }
+ ],
+ "locations": [
+  {
+   "id": "ashbrook",
+   "bible": "Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it"
+  },
+  {
+   "id": "marsh",
+   "bible": "Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water"
+  },
+  {
+   "id": "highmere",
+   "bible": "the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window"
+  },
+  {
+   "id": "mountains",
+   "bible": "the Frostspine Mountains, jagged snowy peaks, a narrow path above deep cliffs, howling wind and blowing snow"
+  },
+  {
+   "id": "icegate",
+   "bible": "the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it"
+  },
+  {
+   "id": "tower",
+   "bible": "the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame"
+  }
+ ],
+ "references": [
+  {
+   "id": "R1",
+   "kind": "character",
+   "of": "wren",
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Full-body character reference of Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside, standing calmly, front three-quarter view, whole figure visible from head to boots, holding the brass lantern, plain warm painted parchment background. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "R2",
+   "kind": "character",
+   "of": "maren",
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Full-body character reference of Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip, standing tall, front three-quarter view, whole figure visible from head to boots, plain warm painted parchment background. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "R3",
+   "kind": "character",
+   "of": "kael",
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Full-body character reference of Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be, standing, front three-quarter view, whole figure visible from head to boots, plain warm painted parchment background. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "R4",
+   "kind": "location",
+   "of": "ashbrook",
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide establishing shot of Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it, late afternoon golden light, peaceful and cosy, no people. no text, no letters, no watermark, consistent character design"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "A Small Light",
+   "ar": "نورٌ صغير"
+  },
+  {
+   "n": 2,
+   "title": "The Marsh of Whispers",
+   "ar": "مستنقع الهمسات"
+  },
+  {
+   "n": 3,
+   "title": "The Prince of Ashes",
+   "ar": "أمير الرماد"
+  },
+  {
+   "n": 4,
+   "title": "The Ice Gate",
+   "ar": "بوّابة الجليد"
+  },
+  {
+   "n": 5,
+   "title": "The First Flame",
+   "ar": "الشعلة الأولى"
+  },
+  {
+   "n": 6,
+   "title": "Home",
+   "ar": "العودة إلى البيت",
+   "label": "Epilogue"
+  }
+ ],
+ "slide_bgs": {
+  "title": "S08",
+  "chapter-1": "R4",
+  "chapter-2": "S11",
+  "chapter-3": "S16",
+  "chapter-4": "S22",
+  "chapter-5": "S08",
+  "chapter-6": "S35",
+  "words-intro": "S37",
+  "word": "S37",
+  "outro": "S37"
+ },
+ "thumb_shot": "S32",
+ "thumb_text": "THE LAST FLAME",
+ "shots": [
+  {
+   "id": "S01",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "ashbrook",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot inside a tiny candle shop. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren carefully dips a row of cream beeswax candles into a pot of melted wax at a wooden workbench, shelves crowded with candles, warm firelight, small round window behind him, quiet and cosy. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S02",
+   "type": "image",
+   "who": [],
+   "where": "ashbrook",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close exterior shot at night of the round window of the candle shop. a single cream beeswax candle glows warmly inside the round window of the stone cottage under the crooked chimney, deep blue night, faint stars, a little frost on the glass, tender and lonely. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S03",
+   "type": "image",
+   "who": [],
+   "where": "ashbrook",
+   "refs": [
+    "R4"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide landscape shot at dusk. thin white frost and a low black mist creep slowly across the autumn fields toward the little village like a hungry animal, the stars faint and dim in a cold violet sky, ominous. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S04",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren"
+   ],
+   "where": "ashbrook",
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot from inside the doorway at night. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Wren opens the wooden door of his candle shop holding his brass lantern and looks up nervously at Maren standing tall on the doorstep in the dark, cold wind, lantern light on their faces. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S05",
+   "type": "image",
+   "who": [
+    "maren"
+   ],
+   "where": "ashbrook",
+   "refs": [
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up portrait lit by warm candlelight. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren looks down intently with sharp grey eyes, the scar on her left cheek catching the light, inside the dim candle shop, serious and searching. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S06",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "ashbrook",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up portrait lit by warm candlelight. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren holds a cream beeswax candle in both hands and looks up nervously, freckles and hazel eyes catching the light, inside the dim candle shop, shy and afraid. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S07",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren"
+   ],
+   "where": "ashbrook",
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide interior shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren and Wren sit facing each other beside a small stone hearth in the candle shop at night, Maren speaking gravely, Wren listening with wide eyes, candles everywhere, fire glow and deep shadows. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S08",
+   "type": "image",
+   "who": [],
+   "where": "tower",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot. the slender ancient stone Tower of Dawn rises alone above a sea of clouds on the highest peak at the top of the world, a weak fading golden glow at its top window, vast dim twilight sky, awe and sadness. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S09",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren"
+   ],
+   "where": "ashbrook",
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide shot at sunrise. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. small figures of Wren holding his glowing brass lantern and Maren walk away from the village along a winding dirt road into the hills, seen from behind, pale cold dawn light, the start of a long journey. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S10",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren"
+   ],
+   "where": "marsh",
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. two small figures, Wren with his glowing lantern and Maren, walk along a narrow path through the marsh, fog so thick that their feet disappear, cold and eerie. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S11",
+   "type": "image",
+   "who": [],
+   "where": "marsh",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide magical shot. dozens of small floating pale-blue lights drift above the black mirror-still water between dead silver trees, reflected in the water, beautiful but wrong, hypnotic and dangerous. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S12",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "marsh",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Extreme close-up of a face. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren's face in the fog, eyes glassy and entranced, tiny pale-blue lights reflected in his hazel eyes, lips slightly parted, as if hearing a beloved voice, eerie blue light. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S13",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "marsh",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide shot from behind. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren walks slowly and alone toward the edge of the black water, as if in a trance, his lantern hanging low, pale-blue lights waiting above the water ahead of him, fog all around, dread. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S14",
+   "type": "image",
+   "who": [],
+   "where": "marsh",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Extreme close-up insert of an object. a small round brass lantern with a single cream beeswax candle inside, its tiny flame shrinking and shaking, almost going out, cold blue fog pressing against the glass, tension. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S15",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "marsh",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren stands with his eyes tightly closed, holding the brass lantern against his chest with both hands, its flame growing warm again, fog parting around him, a brave small moment. Setting: Greywater Marsh, endless black still water, dead silver trees, thick low fog and small floating pale-blue lights above the water. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S16",
+   "type": "image",
+   "who": [],
+   "where": "highmere",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide establishing shot. the broken white towers of the ruined city rise against a grey sky, ivy climbing the walls, fallen statues of kings in empty silent streets, melancholy and grand. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S17",
+   "type": "image",
+   "who": [
+    "kael"
+   ],
+   "where": "highmere",
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide interior shot. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael sits alone on the steps below an empty stone throne in the ruined throne room, head low, pale light falling through the cracked high window, dust in the air, loneliness and grief. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S18",
+   "type": "image",
+   "who": [
+    "kael"
+   ],
+   "where": "highmere",
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up insert. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael's hands hold his thin silver circlet, his thumb touching the empty socket where a jewel used to be, torn dark-blue sleeve with tarnished gold trim, soft grey light, shame and sorrow. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S19",
+   "type": "image",
+   "who": [
+    "wren",
+    "kael"
+   ],
+   "where": "highmere",
+   "refs": [
+    "R1",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium two-shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Wren kneels in front of Kael, who sits on the throne room steps, and gently holds out his open hand to him, the lantern glowing between them, kind and brave. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S20",
+   "type": "image",
+   "who": [
+    "kael"
+   ],
+   "where": "highmere",
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Low-angle heroic medium shot. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael stands up in the ruined throne room and lifts his father's old long sword from the stone floor, raising it with determination, a beam of light from the cracked window falling on the blade, rebirth. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S21",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren",
+    "kael"
+   ],
+   "where": "mountains",
+   "refs": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot in a snowstorm. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. three small figures, Maren leading, Wren with his glowing lantern in the middle and Kael behind, struggle along a narrow path above a deep cliff, bent against howling wind and thick blowing snow. Setting: the Frostspine Mountains, jagged snowy peaks, a narrow path above deep cliffs, howling wind and blowing snow. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S22",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren",
+    "kael"
+   ],
+   "where": "icegate",
+   "refs": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Colossal epic wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. three tiny figures stand before the enormous gate of glowing blue ice towering between two cliffs, snow drifting down, overwhelming scale and awe. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S23",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren",
+    "kael"
+   ],
+   "where": "icegate",
+   "refs": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. the three companions turn in horror as behind them rises the Long Night, a vast living darkness of cold black mist with drifting shapes and dozens of pairs of burning white eyes, frost spreading across the snow toward them, terror. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S24",
+   "type": "image",
+   "who": [
+    "maren"
+   ],
+   "where": "icegate",
+   "refs": [
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium close-up. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren draws her long straight sword and steps forward, her face calm and determined, snow blowing across her silver braid, darkness looming behind, resolve. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S25",
+   "type": "image",
+   "who": [
+    "wren",
+    "maren"
+   ],
+   "where": "icegate",
+   "refs": [
+    "R1",
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium close-up two-shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren places her armoured hand on Wren's shoulder and smiles at him for the first time, tender and proud, tears in Wren's eyes, soft blue light from the ice gate, snow falling, farewell. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S26",
+   "type": "image",
+   "who": [
+    "maren"
+   ],
+   "where": "icegate",
+   "refs": [
+    "R2"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot from behind. Maren, a tall weathered woman of about 65 with a long silver braid, a pale scar across her left cheek and sharp grey eyes, wearing dented steel plate armour over a faded crimson cloak, a long straight sword at her hip. Maren stands alone in front of the ice gate facing the vast darkness with burning white eyes, her sword raised high and catching the last light, her crimson cloak blowing, a tiny figure against the endless dark, silhouette, heroic sacrifice. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S27",
+   "type": "image",
+   "who": [],
+   "where": "icegate",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Quiet wide shot. silence after a battle: a single long straight sword stands upright in the fresh snow before the empty ice gate, a torn faded crimson cloak half buried beside it, the darkness gone, soft falling snow, grief and peace. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S28",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "icegate",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren climbs the narrow icy stair beyond the gate alone, tears running down his face, clutching his glowing brass lantern, wind and snow, heartbreak and courage. Setting: the Ice Gate, a colossal ancient gate carved from blue ice between two cliffs, a narrow stair climbing beyond it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S29",
+   "type": "image",
+   "who": [
+    "wren",
+    "kael"
+   ],
+   "where": "tower",
+   "refs": [
+    "R1",
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Vast wide interior shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Wren walks alone across the vast dim round stone hall toward the great crystal bowl in the centre, carrying his lantern, while Kael stands guard in the tall open doorway behind him with his sword drawn, cold shadows, hushed and sacred. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S30",
+   "type": "image",
+   "who": [],
+   "where": "tower",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close-up insert. a great bowl of clear crystal on a stone pedestal holding the First Flame, now no bigger than a dying coal, a faint red-gold ember glowing weakly, frost creeping over the crystal rim, darkness all around, fragile hope. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S31",
+   "type": "image",
+   "who": [
+    "wren",
+    "shadow"
+   ],
+   "where": "tower",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Dramatic wide shot. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. the Long Night, a vast living darkness of cold black mist with drifting shapes and pairs of burning white eyes, frost spreading wherever it touches (never a person). Wren stands small and alone in the round hall holding his little lantern, completely surrounded by the Long Night, a towering black mist with drifting shapes and many pairs of burning white eyes closing in from every side, frost on the floor, terrifying. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S32",
+   "type": "image",
+   "who": [
+    "wren",
+    "shadow"
+   ],
+   "where": "tower",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Cinematic close-up portrait, face on the right side of the frame. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. the Long Night, a vast living darkness of cold black mist with drifting shapes and pairs of burning white eyes, frost spreading wherever it touches (never a person). Wren's frightened face lit warmly from below by his small brass lantern, hazel eyes wet with tears, trembling but brave, behind him in the left half of the frame a wall of black mist with several pairs of burning white eyes. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S33",
+   "type": "image",
+   "who": [
+    "wren"
+   ],
+   "where": "tower",
+   "refs": [
+    "R1"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Extreme close-up. Wren, a slim 17-year-old young man with messy curly dark-brown hair, light freckles and gentle hazel eyes, wearing a patched moss-green wool cloak over a plain brown tunic, a worn leather satchel across his chest, always carrying a small round brass lantern with a single cream-coloured beeswax candle inside. Wren's hand holds his mother's cream beeswax candle out of the open brass lantern and touches its small flame to the dying ember in the crystal bowl, the first spark of golden light leaping between them, sacred moment. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S34",
+   "type": "image",
+   "who": [],
+   "where": "tower",
+   "refs": [],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Epic wide shot. a blinding explosion of golden light bursts from the top of the Tower of Dawn and pours across the world, over snowy mountains, a misty marsh, ruined white towers and green hills, the black mist shattering like glass into glowing shards, triumph and wonder. Setting: the Tower of Dawn, a slender ancient stone tower at the very top of the world above the clouds; inside, a vast round hall with a great crystal bowl holding the First Flame. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S35",
+   "type": "image",
+   "who": [],
+   "where": "ashbrook",
+   "refs": [
+    "R4"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Wide establishing shot at sunrise. a glorious warm sunrise over the village and the green hills, golden light flooding the valley, mist lifting from the fields, birds in the sky, peace and hope. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window with one candle glowing in it. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S36",
+   "type": "image",
+   "who": [
+    "kael"
+   ],
+   "where": "highmere",
+   "refs": [
+    "R3"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Medium shot. Kael, a proud 22-year-old young man with long black hair tied back, sharp pale features and dark tired eyes, wearing a torn dark-blue coat with tarnished gold trim and a thin silver circlet with an empty socket where a jewel used to be. Kael, sleeves rolled up and sweating, carefully places a new white stone onto a broken wall among the ruins in warm morning sunlight, his father's sword leaning nearby, flowers growing between stones, quiet hope. Setting: the ruins of Highmere, a once-great city of white stone towers now broken and overgrown with ivy, fallen statues of kings, an empty throne room with a cracked high window. no text, no letters, no watermark, consistent character design"
+  },
+  {
+   "id": "S37",
+   "type": "image",
+   "who": [],
+   "where": "ashbrook",
+   "refs": [
+    "S02"
+   ],
+   "prompt": "Epic fantasy oil painting, cinematic composition, classic hand-painted storybook illustration, rich impasto brushwork, muted earth tones with warm golden light and deep shadows, volumetric fog and atmospheric depth, highly detailed, emotional, masterpiece. Close exterior shot at night of the round window of the candle shop. two cream beeswax candles glow side by side in the round window of the stone cottage under the crooked chimney, warm golden light, a starry night sky full of bright stars, peaceful and moving. Setting: Ashbrook, a tiny village of stone cottages with mossy roofs among soft green rolling hills in the north, chimney smoke, autumn trees; Wren's candle shop has a crooked chimney and a round window. no text, no letters, no watermark, consistent character design"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "chunk": "HOOK-N",
+   "speaker": "N",
+   "section": "hook",
+   "text": "The last flame in the world was dying.",
+   "tts": "[slowly, gravely] The last flame in the world was dying.",
+   "shots": [
+    "S30"
+   ],
+   "ar": "كانت آخرُ شعلةٍ في العالم تحتضر."
+  },
+  {
+   "id": 2,
+   "chunk": "HOOK-SHADOW",
+   "speaker": "SHADOW",
+   "section": "hook",
+   "text": "You are so small. Go home.",
+   "tts": "[whispering, cold and menacing] You are so small. [pause] Go home.",
+   "shots": [
+    "S31"
+   ],
+   "ar": "أنت صغيرٌ جدًّا. عُدْ إلى بيتك."
+  },
+  {
+   "id": 3,
+   "chunk": "HOOK-MAREN",
+   "speaker": "MAREN",
+   "section": "hook",
+   "text": "Some gates must be held. Go, boy. Don't look back.",
+   "tts": "[firm, low and steady] Some gates must be held. [urgent] Go, boy. Don't look back.",
+   "shots": [
+    "S26"
+   ],
+   "ar": "بعضُ البوّابات لا بدّ أن تُحمى. اذهبْ يا فتى، ولا تنظرْ خلفك."
+  },
+  {
+   "id": 4,
+   "chunk": "HOOK-KAEL",
+   "speaker": "KAEL",
+   "section": "hook",
+   "text": "My city fell because I ran. I will not run again.",
+   "tts": "[bitter, then fierce] My city fell because I ran. [determined] I will not run again.",
+   "shots": [
+    "S20"
+   ],
+   "ar": "سقطتْ مدينتي لأنّني هربت. لن أهربَ مرّةً أخرى."
+  },
+  {
+   "id": 5,
+   "chunk": "HOOK-WREN",
+   "speaker": "WREN",
+   "section": "hook",
+   "text": "I'm just a candle-maker…",
+   "tts": "[voice trembling, scared] I'm just a candle-maker…",
+   "shots": [
+    "S32"
+   ],
+   "ar": "أنا مجرّدُ صانعِ شموع…"
+  },
+  {
+   "id": 6,
+   "chunk": "HOOK-N",
+   "speaker": "N",
+   "section": "hook",
+   "text": "But tonight, a candle-maker would decide the fate of every light in the world.",
+   "tts": "[building, epic] But tonight, a candle-maker would decide the fate of every light in the world.",
+   "pause": 1.2,
+   "shots": [
+    "S21",
+    "S23"
+   ],
+   "ar": "لكنّ صانعَ شموعٍ سيقرّر الليلةَ مصيرَ كلِّ نورٍ في العالم."
+  },
+  {
+   "id": 7,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "title",
+   "text": "The Keeper of the Last Flame.",
+   "tts": "[warmly, slowly] The Keeper of the Last Flame.",
+   "slide": "title",
+   "min_dur": 5.5
+  },
+  {
+   "id": 8,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "chapter",
+   "text": "Chapter one. A Small Light.",
+   "tts": "[softly] Chapter one. A Small Light.",
+   "slide": "chapter-1",
+   "min_dur": 4.2
+  },
+  {
+   "id": 9,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "In the green hills of the north, there was a village called Ashbrook, where nothing exciting ever happened. And that was exactly how Wren liked it.",
+   "tts": "[warm, storytelling] In the green hills of the north, there was a village called Ashbrook, where nothing exciting ever happened. [smiling] And that was exactly how Wren liked it.",
+   "shots": [
+    "R4"
+   ],
+   "parts": [
+    {
+     "en": "In the green hills of the north, there was a village called Ashbrook, where nothing exciting ever happened.",
+     "ar": "في التلال الخضراء شمالًا، كانت هناك قريةٌ تُدعى آشبروك، لا يحدث فيها شيءٌ مثيرٌ أبدًا."
+    },
+    {
+     "en": "And that was exactly how Wren liked it.",
+     "ar": "وهذا تمامًا ما كان يحبّه ويرن."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Wren was seventeen. He made candles in a tiny shop with a crooked chimney, and he was afraid of almost everything: deep water, tall trees, and strangers who asked too many questions.",
+   "tts": "Wren was seventeen. He made candles in a tiny shop with a crooked chimney, and he was afraid of almost everything: deep water, tall trees, and strangers who asked too many questions.",
+   "shots": [
+    "S01"
+   ],
+   "parts": [
+    {
+     "en": "Wren was seventeen. He made candles in a tiny shop with a crooked chimney,",
+     "ar": "كان ويرن في السابعة عشرة. يصنع الشموع في دكّانٍ صغيرٍ ذي مدخنةٍ مائلة،"
+    },
+    {
+     "en": "and he was afraid of almost everything: deep water, tall trees, and strangers who asked too many questions.",
+     "ar": "وكان يخاف من كلّ شيءٍ تقريبًا: الماءِ العميق، والأشجارِ العالية، والغرباءِ كثيري الأسئلة."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Every night, he lit one special candle in his window. His mother had made it before she died, and she had told him: a small light is still a light.",
+   "tts": "[tenderly] Every night, he lit one special candle in his window. His mother had made it before she died, and she had told him: [softly] a small light is still a light.",
+   "shots": [
+    "S02"
+   ],
+   "parts": [
+    {
+     "en": "Every night, he lit one special candle in his window.",
+     "ar": "كلَّ ليلة، كان يُشعل شمعةً مميّزةً في نافذته."
+    },
+    {
+     "en": "His mother had made it before she died, and she had told him: a small light is still a light.",
+     "ar": "صنعتْها أمُّه قبل أن تموت، وقالت له: النورُ الصغيرُ يبقى نورًا."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "But that autumn, the nights grew longer. The stars grew faint. And the cold came early, creeping across the fields like a hungry animal.",
+   "tts": "[darker, slowly] But that autumn, the nights grew longer. The stars grew faint. And the cold came early, creeping across the fields like a hungry animal.",
+   "shots": [
+    "S03"
+   ],
+   "parts": [
+    {
+     "en": "But that autumn, the nights grew longer. The stars grew faint.",
+     "ar": "لكنْ في ذلك الخريف، طالتِ الليالي، وخفتتِ النجوم."
+    },
+    {
+     "en": "And the cold came early, creeping across the fields like a hungry animal.",
+     "ar": "وجاء البردُ مبكّرًا، يزحفُ عبر الحقول كحيوانٍ جائع."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "One evening, a stranger knocked on his door. She was old, with a silver braid, a scar across her cheek, and a sword that had seen too many battles.",
+   "tts": "[mysterious] One evening, a stranger knocked on his door. She was old, with a silver braid, a scar across her cheek, and a sword that had seen too many battles.",
+   "shots": [
+    "S04"
+   ],
+   "parts": [
+    {
+     "en": "One evening, a stranger knocked on his door.",
+     "ar": "وفي إحدى الأمسيات، طرقتْ بابَه امرأةٌ غريبة."
+    },
+    {
+     "en": "She was old, with a silver braid, a scar across her cheek, and a sword that had seen too many battles.",
+     "ar": "كانت عجوزًا، بضفيرةٍ فضّيّة، وندبةٍ على خدّها، وسيفٍ شهدَ معاركَ كثيرة."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "chunk": "C1-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Your candle. The one in the window. Who made it?",
+   "tts": "[low, rough, searching] Your candle. [pause] The one in the window. Who made it?",
+   "shots": [
+    "S05"
+   ],
+   "ar": "شمعتُك... التي في النافذة. مَن صنعها؟"
+  },
+  {
+   "id": 15,
+   "chunk": "C1-WREN",
+   "speaker": "WREN",
+   "section": "story",
+   "text": "My… my mother. Why?",
+   "tts": "[nervous, hesitant] My… my mother. [unsure] Why?",
+   "shots": [
+    "S06"
+   ],
+   "ar": "أمّي... أمّي. لماذا؟"
+  },
+  {
+   "id": 16,
+   "chunk": "C1-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Because it's the only flame in this valley that the darkness hasn't touched.",
+   "tts": "[quietly, gravely] Because it's the only flame in this valley that the darkness hasn't touched.",
+   "shots": [
+    "S05"
+   ],
+   "ar": "لأنّها الشعلةُ الوحيدةُ في هذا الوادي التي لم يمسَّها الظلام."
+  },
+  {
+   "id": 17,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Her name was Maren, and she told him a story he did not want to hear.",
+   "tts": "Her name was Maren, and she told him a story he did not want to hear.",
+   "shots": [
+    "S07"
+   ],
+   "ar": "كان اسمُها مارين، وروتْ له قصّةً لم يُرِدْ أن يسمعَها."
+  },
+  {
+   "id": 18,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Far to the east, at the top of the world, stood the Tower of Dawn. Inside it burned the First Flame, the fire that gave light to every candle, every star and every sunrise.",
+   "tts": "[with wonder] Far to the east, at the top of the world, stood the Tower of Dawn. Inside it burned the First Flame, the fire that gave light to every candle, every star and every sunrise.",
+   "shots": [
+    "S08"
+   ],
+   "parts": [
+    {
+     "en": "Far to the east, at the top of the world, stood the Tower of Dawn.",
+     "ar": "بعيدًا في الشرق، عند قمّة العالم، كان يقف برجُ الفجر."
+    },
+    {
+     "en": "Inside it burned the First Flame, the fire that gave light to every candle, every star and every sunrise.",
+     "ar": "وفي داخله تتّقدُ الشعلةُ الأولى، النارُ التي تمنحُ النورَ لكلّ شمعةٍ وكلّ نجمٍ وكلّ شروق."
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "And it was dying.",
+   "tts": "[pause] [quietly] And it was dying.",
+   "pause": 0.8,
+   "shots": [
+    "S30"
+   ],
+   "ar": "وكانت تحتضر."
+  },
+  {
+   "id": 20,
+   "chunk": "C1-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "When it goes out, the Long Night will cover everything. Forever. Unless someone carries a living flame to the tower and gives it back its strength.",
+   "tts": "[grave, heavy] When it goes out, the Long Night will cover everything. [pause] Forever. [firm] Unless someone carries a living flame to the tower and gives it back its strength.",
+   "shots": [
+    "S07"
+   ],
+   "parts": [
+    {
+     "en": "When it goes out, the Long Night will cover everything. Forever.",
+     "ar": "حين تنطفئ، سيغطّي الليلُ الطويلُ كلَّ شيء... إلى الأبد."
+    },
+    {
+     "en": "Unless someone carries a living flame to the tower and gives it back its strength.",
+     "ar": "إلّا إذا حمل أحدٌ شعلةً حيّةً إلى البرج وأعاد إليها قوّتها."
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "chunk": "C1-WREN",
+   "speaker": "WREN",
+   "section": "story",
+   "text": "Then find a hero. I make candles. I've never even left Ashbrook.",
+   "tts": "[anxious, almost pleading] Then find a hero. I make candles. [quieter] I've never even left Ashbrook.",
+   "shots": [
+    "S06"
+   ],
+   "ar": "إذنِ ابحثي عن بطل. أنا أصنعُ الشموع، ولم أغادرْ آشبروك قطّ."
+  },
+  {
+   "id": 22,
+   "chunk": "C1-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Heroes have tried, boy. The darkness eats heroes. It has never been very good with candle-makers.",
+   "tts": "[dry, knowing] Heroes have tried, boy. The darkness eats heroes. [a faint smile] It has never been very good with candle-makers.",
+   "shots": [
+    "S05"
+   ],
+   "ar": "لقد حاول الأبطالُ يا فتى. الظلامُ يلتهمُ الأبطال، لكنّه لم يُحسِنْ يومًا التعاملَ مع صانعي الشموع."
+  },
+  {
+   "id": 23,
+   "chunk": "C1-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Wren didn't sleep that night. And in the morning, with his mother's lantern in his hand, he stepped onto the road for the first time in his life.",
+   "tts": "Wren didn't sleep that night. And in the morning, with his mother's lantern in his hand, he stepped onto the road for the first time in his life.",
+   "shots": [
+    "S09"
+   ],
+   "parts": [
+    {
+     "en": "Wren didn't sleep that night.",
+     "ar": "لم ينمْ ويرن تلك الليلة."
+    },
+    {
+     "en": "And in the morning, with his mother's lantern in his hand, he stepped onto the road for the first time in his life.",
+     "ar": "وفي الصباح، وفانوسُ أمّه في يده، خطا على الطريق لأوّل مرّةٍ في حياته."
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "chapter",
+   "text": "Chapter two. The Marsh of Whispers.",
+   "tts": "[softly] Chapter two. The Marsh of Whispers.",
+   "slide": "chapter-2",
+   "min_dur": 4.2
+  },
+  {
+   "id": 25,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "The road took them east, into Greywater Marsh, where the fog was so thick that Wren could not see his own feet.",
+   "tts": "[hushed, eerie] The road took them east, into Greywater Marsh, where the fog was so thick that Wren could not see his own feet.",
+   "shots": [
+    "S10"
+   ],
+   "ar": "قادهما الطريقُ شرقًا إلى مستنقع غرَيووتر، حيث كان الضبابُ كثيفًا حتّى إنّ ويرن لم يرَ قدميه."
+  },
+  {
+   "id": 26,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Strange lights floated above the black water. Soft, beautiful… and wrong.",
+   "tts": "[slowly, uneasy] Strange lights floated above the black water. Soft, beautiful… [ominous] and wrong.",
+   "shots": [
+    "S11"
+   ],
+   "ar": "أضواءٌ غريبةٌ طفتْ فوق الماء الأسود... ناعمة، جميلة... ومُريبة."
+  },
+  {
+   "id": 27,
+   "chunk": "C2-SHADOW2",
+   "speaker": "SHADOW2",
+   "section": "story",
+   "text": "Wren… come home, Wren… it's warm here…",
+   "tts": "[whispering, gentle and loving] Wren… [pause] come home, Wren… [softly] it's warm here…",
+   "shots": [
+    "S12"
+   ],
+   "ar": "ويرن... عُدْ إلى البيت يا ويرن... الجوُّ دافئٌ هنا..."
+  },
+  {
+   "id": 28,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "The voice sounded exactly like his mother's.",
+   "tts": "[quietly, chilling] The voice sounded exactly like his mother's.",
+   "shots": [
+    "S12"
+   ],
+   "ar": "كان الصوتُ يشبهُ صوتَ أمّه تمامًا."
+  },
+  {
+   "id": 29,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "His feet began to move on their own, step by step, towards the dark water.",
+   "tts": "[tense, slow] His feet began to move on their own, step by step, towards the dark water.",
+   "shots": [
+    "S13"
+   ],
+   "ar": "بدأتْ قدماه تتحرّكان من تلقاء نفسيهما، خطوةً خطوة، نحو الماء المظلم."
+  },
+  {
+   "id": 30,
+   "chunk": "C2-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Wren! Look at your lantern!",
+   "tts": "[shouting urgently] Wren! [shouting] Look at your lantern!",
+   "shots": [
+    "S14"
+   ],
+   "ar": "ويرن! انظرْ إلى فانوسك!"
+  },
+  {
+   "id": 31,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "The little flame was shaking, almost gone. And suddenly Wren understood: the lights were not real. The darkness was lying to him.",
+   "tts": "[urgent] The little flame was shaking, almost gone. [realisation] And suddenly Wren understood: the lights were not real. The darkness was lying to him.",
+   "shots": [
+    "S14"
+   ],
+   "parts": [
+    {
+     "en": "The little flame was shaking, almost gone.",
+     "ar": "كانت الشعلةُ الصغيرةُ ترتجف، وتكادُ تنطفئ."
+    },
+    {
+     "en": "And suddenly Wren understood: the lights were not real. The darkness was lying to him.",
+     "ar": "وفجأةً فهمَ ويرن: تلك الأضواءُ ليست حقيقيّة. الظلامُ كان يكذبُ عليه."
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "chunk": "C2-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "He closed his eyes, held the lantern against his chest, and walked back to the path.",
+   "tts": "[steady, relieved] He closed his eyes, held the lantern against his chest, and walked back to the path.",
+   "shots": [
+    "S15"
+   ],
+   "ar": "أغمضَ عينيه، وضمَّ الفانوسَ إلى صدره، وعاد إلى الطريق."
+  },
+  {
+   "id": 33,
+   "chunk": "C2-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Good. Most grown men don't come back from that.",
+   "tts": "[quietly impressed] Good. Most grown men don't come back from that.",
+   "shots": [
+    "S10"
+   ],
+   "ar": "أحسنت. معظمُ الرجال البالغين لا يعودون من ذلك."
+  },
+  {
+   "id": 34,
+   "chunk": "C2-WREN",
+   "speaker": "WREN",
+   "section": "story",
+   "text": "It used her voice.",
+   "tts": "[voice breaking] It used her voice.",
+   "shots": [
+    "S15"
+   ],
+   "ar": "لقد استخدمَ صوتَها."
+  },
+  {
+   "id": 35,
+   "chunk": "C2-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "It always uses the voice you miss the most.",
+   "tts": "[softly, sadly] It always uses the voice you miss the most.",
+   "pause": 0.6,
+   "shots": [
+    "S10"
+   ],
+   "ar": "إنّه يستخدمُ دائمًا الصوتَ الذي تشتاقُ إليه أكثر."
+  },
+  {
+   "id": 36,
+   "chunk": "C3-N",
+   "speaker": "N",
+   "section": "chapter",
+   "text": "Chapter three. The Prince of Ashes.",
+   "tts": "[softly] Chapter three. The Prince of Ashes.",
+   "slide": "chapter-3",
+   "min_dur": 4.2
+  },
+  {
+   "id": 37,
+   "chunk": "C3-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "On the fifth day, they reached Highmere, once the greatest city in the north. Now its white towers were broken, and its streets were full of silence.",
+   "tts": "[solemn] On the fifth day, they reached Highmere, once the greatest city in the north. Now its white towers were broken, and its streets were full of silence.",
+   "shots": [
+    "S16"
+   ],
+   "parts": [
+    {
+     "en": "On the fifth day, they reached Highmere, once the greatest city in the north.",
+     "ar": "في اليوم الخامس، وصلا إلى هايمير، التي كانت يومًا أعظمَ مدن الشمال."
+    },
+    {
+     "en": "Now its white towers were broken, and its streets were full of silence.",
+     "ar": "أمّا الآن فأبراجُها البيضاءُ محطّمة، وشوارعُها يملؤها الصمت."
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "chunk": "C3-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "In the ruined throne room, they found a young man sitting alone. He wore a fine blue coat and a silver crown with an empty space where a jewel had been.",
+   "tts": "In the ruined throne room, they found a young man sitting alone. He wore a fine blue coat and a silver crown with an empty space where a jewel had been.",
+   "shots": [
+    "S17"
+   ],
+   "parts": [
+    {
+     "en": "In the ruined throne room, they found a young man sitting alone.",
+     "ar": "وفي قاعة العرش المهدّمة، وجدا شابًّا يجلسُ وحيدًا."
+    },
+    {
+     "en": "He wore a fine blue coat and a silver crown with an empty space where a jewel had been.",
+     "ar": "كان يرتدي معطفًا أزرقَ فاخرًا، وتاجًا فضّيًّا فيه فراغٌ حيث كانت جوهرة."
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "chunk": "C3-KAEL",
+   "speaker": "KAEL",
+   "section": "story",
+   "text": "Turn back. There is nothing here but ghosts. I should know. I'm the last one.",
+   "tts": "[cold, tired] Turn back. There is nothing here but ghosts. [bitter laugh] I should know. [quietly] I'm the last one.",
+   "shots": [
+    "S17"
+   ],
+   "ar": "ارجعا. لا شيءَ هنا سوى الأشباح. وأنا أعرفُ ذلك... فأنا آخرُهم."
+  },
+  {
+   "id": 40,
+   "chunk": "C3-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "His name was Kael. When the darkness came to Highmere, his people had begged him to stay and fight. Instead, he had run.",
+   "tts": "His name was Kael. When the darkness came to Highmere, his people had begged him to stay and fight. Instead, he had run.",
+   "shots": [
+    "S16"
+   ],
+   "parts": [
+    {
+     "en": "His name was Kael. When the darkness came to Highmere,",
+     "ar": "كان اسمُه كايل. حين جاء الظلامُ إلى هايمير،"
+    },
+    {
+     "en": "his people had begged him to stay and fight. Instead, he had run.",
+     "ar": "توسّل إليه شعبُه أن يبقى ويقاتل. لكنّه هرب."
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "chunk": "C3-KAEL",
+   "speaker": "KAEL",
+   "section": "story",
+   "text": "I was supposed to be their king. And I left them.",
+   "tts": "[voice breaking, ashamed] I was supposed to be their king. [pause] And I left them.",
+   "shots": [
+    "S18"
+   ],
+   "ar": "كان يُفترضُ أن أكونَ ملكَهم... فتركتُهم."
+  },
+  {
+   "id": 42,
+   "chunk": "C3-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Wren looked at the broken prince, and something brave and gentle woke up inside him.",
+   "tts": "[warmly] Wren looked at the broken prince, and something brave and gentle woke up inside him.",
+   "shots": [
+    "S19"
+   ],
+   "ar": "نظر ويرن إلى الأمير المنكسر، فاستيقظ في داخله شيءٌ شجاعٌ ولطيف."
+  },
+  {
+   "id": 43,
+   "chunk": "C3-WREN",
+   "speaker": "WREN",
+   "section": "story",
+   "text": "I was afraid too. I still am. But you can't change what you did. You can only decide what you do now.",
+   "tts": "[gently, sincere] I was afraid too. [small laugh] I still am. [firmer] But you can't change what you did. You can only decide what you do now.",
+   "shots": [
+    "S19"
+   ],
+   "parts": [
+    {
+     "en": "I was afraid too. I still am.",
+     "ar": "أنا أيضًا كنتُ خائفًا... وما زلت."
+    },
+    {
+     "en": "But you can't change what you did. You can only decide what you do now.",
+     "ar": "لكنّك لا تستطيعُ تغييرَ ما فعلت. يمكنك فقط أن تقرّرَ ما ستفعلُه الآن."
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "chunk": "C3-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "For a long moment, Kael said nothing. Then he stood up and picked up his father's sword.",
+   "tts": "[pause] For a long moment, Kael said nothing. [rising] Then he stood up and picked up his father's sword.",
+   "shots": [
+    "S20"
+   ],
+   "ar": "للحظةٍ طويلة، لم يقلْ كايل شيئًا. ثمّ نهض، والتقطَ سيفَ أبيه."
+  },
+  {
+   "id": 45,
+   "chunk": "C3-KAEL",
+   "speaker": "KAEL",
+   "section": "story",
+   "text": "Then I will walk with you. And this time, I will not run.",
+   "tts": "[resolute, proud] Then I will walk with you. [firm] And this time, I will not run.",
+   "pause": 0.6,
+   "shots": [
+    "S20"
+   ],
+   "ar": "إذن سأمضي معكما. وهذه المرّة... لن أهرب."
+  },
+  {
+   "id": 46,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "chapter",
+   "text": "Chapter four. The Ice Gate.",
+   "tts": "[softly] Chapter four. The Ice Gate.",
+   "slide": "chapter-4",
+   "min_dur": 4.2
+  },
+  {
+   "id": 47,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "The mountains were the hardest part. The wind screamed like an army, and the snow tried to bury them alive.",
+   "tts": "[intense] The mountains were the hardest part. The wind screamed like an army, and the snow tried to bury them alive.",
+   "shots": [
+    "S21"
+   ],
+   "ar": "كانت الجبالُ أصعبَ ما في الرحلة. صرختِ الريحُ كجيش، وحاول الثلجُ أن يدفنَهم أحياء."
+  },
+  {
+   "id": 48,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "At last they came to the Ice Gate, the only way to the tower. But the darkness had followed them, and now it rose behind them: a wall of cold black shadow, full of shapes with burning white eyes.",
+   "tts": "[awed] At last they came to the Ice Gate, the only way to the tower. [ominous, low] But the darkness had followed them, and now it rose behind them: a wall of cold black shadow, full of shapes with burning white eyes.",
+   "shots": [
+    "S22",
+    "S23"
+   ],
+   "parts": [
+    {
+     "en": "At last they came to the Ice Gate, the only way to the tower.",
+     "ar": "وأخيرًا بلغوا بوّابةَ الجليد، الطريقَ الوحيدَ إلى البرج."
+    },
+    {
+     "en": "But the darkness had followed them, and now it rose behind them:",
+     "ar": "لكنّ الظلامَ كان قد تبعهم، وها هو يرتفعُ خلفهم:"
+    },
+    {
+     "en": "a wall of cold black shadow, full of shapes with burning white eyes.",
+     "ar": "جدارٌ من ظلٍّ أسودَ بارد، مليءٌ بأشكالٍ ذاتِ عيونٍ بيضاءَ متّقدة."
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "chunk": "C4-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Kael. Take the boy and go.",
+   "tts": "[calm, commanding] Kael. [pause] Take the boy and go.",
+   "shots": [
+    "S24"
+   ],
+   "ar": "كايل. خُذِ الفتى واذهب."
+  },
+  {
+   "id": 50,
+   "chunk": "C4-KAEL",
+   "speaker": "KAEL",
+   "section": "story",
+   "text": "We won't leave you!",
+   "tts": "[shouting desperately] We won't leave you!",
+   "shots": [
+    "S23"
+   ],
+   "ar": "لن نتركَكِ!"
+  },
+  {
+   "id": 51,
+   "chunk": "C4-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Listen to me. I have been walking towards this fight for forty years. Some gates must be held. This one is mine.",
+   "tts": "[steady, low] Listen to me. I have been walking towards this fight for forty years. [firm] Some gates must be held. [quietly proud] This one is mine.",
+   "shots": [
+    "S24"
+   ],
+   "parts": [
+    {
+     "en": "Listen to me. I have been walking towards this fight for forty years.",
+     "ar": "اسمعني. أنا أمشي نحو هذه المعركة منذ أربعين عامًا."
+    },
+    {
+     "en": "Some gates must be held. This one is mine.",
+     "ar": "بعضُ البوّابات لا بدّ أن تُحمى. وهذه بوّابتي."
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "She turned to Wren, and for the first time, she smiled.",
+   "tts": "[tender] She turned to Wren, and for the first time, [softly] she smiled.",
+   "shots": [
+    "S25"
+   ],
+   "ar": "التفتتْ إلى ويرن، وللمرّة الأولى... ابتسمت."
+  },
+  {
+   "id": 53,
+   "chunk": "C4-MAREN",
+   "speaker": "MAREN",
+   "section": "story",
+   "text": "Your mother was right, you know. A small light is still a light. Now go. And don't look back.",
+   "tts": "[tender, smiling, voice slightly breaking] Your mother was right, you know. A small light is still a light. [firm, urgent] Now go. And don't look back.",
+   "shots": [
+    "S25"
+   ],
+   "parts": [
+    {
+     "en": "Your mother was right, you know. A small light is still a light.",
+     "ar": "كانت أمُّك محقّة، أتعلم؟ النورُ الصغيرُ يبقى نورًا."
+    },
+    {
+     "en": "Now go. And don't look back.",
+     "ar": "والآن اذهبْ... ولا تنظرْ خلفك."
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Wren ran. Behind him, he heard the ring of steel, and Maren's voice, loud and fearless, shouting into the dark.",
+   "tts": "[urgent, intense] Wren ran. Behind him, he heard the ring of steel, and Maren's voice, loud and fearless, shouting into the dark.",
+   "shots": [
+    "S26"
+   ],
+   "parts": [
+    {
+     "en": "Wren ran. Behind him, he heard the ring of steel,",
+     "ar": "ركضَ ويرن. وخلفه سمعَ رنينَ الفولاذ،"
+    },
+    {
+     "en": "and Maren's voice, loud and fearless, shouting into the dark.",
+     "ar": "وصوتَ مارين، عاليًا لا يعرفُ الخوف، يصرخُ في وجه الظلام."
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "And then… silence.",
+   "tts": "[long pause] [whispering] And then… [pause] silence.",
+   "pause": 2.2,
+   "shots": [
+    "S27"
+   ],
+   "ar": "ثمّ... صمت."
+  },
+  {
+   "id": 56,
+   "chunk": "C4-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "He did not look back. But he cried all the way up the mountain.",
+   "tts": "[sad, slow, emotional] He did not look back. But he cried all the way up the mountain.",
+   "pause": 1.2,
+   "shots": [
+    "S28"
+   ],
+   "ar": "لم ينظرْ خلفه. لكنّه بكى طوالَ صعوده الجبل."
+  },
+  {
+   "id": 57,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "chapter",
+   "text": "Chapter five. The First Flame.",
+   "tts": "[softly] Chapter five. The First Flame.",
+   "slide": "chapter-5",
+   "min_dur": 4.2
+  },
+  {
+   "id": 58,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "The Tower of Dawn stood at the very top of the world. Inside, in a great bowl of crystal, the First Flame was no bigger than a dying coal.",
+   "tts": "[hushed, awed] The Tower of Dawn stood at the very top of the world. Inside, in a great bowl of crystal, the First Flame was no bigger than a dying coal.",
+   "shots": [
+    "S08",
+    "S30"
+   ],
+   "parts": [
+    {
+     "en": "The Tower of Dawn stood at the very top of the world.",
+     "ar": "كان برجُ الفجر قائمًا عند قمّة العالم تمامًا."
+    },
+    {
+     "en": "Inside, in a great bowl of crystal, the First Flame was no bigger than a dying coal.",
+     "ar": "وفي داخله، في وعاءٍ كبيرٍ من البلّور، لم تكنِ الشعلةُ الأولى أكبرَ من جمرةٍ تحتضر."
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Kael held the door. Wren walked in alone.",
+   "tts": "[quiet, tense] Kael held the door. Wren walked in alone.",
+   "shots": [
+    "S29"
+   ],
+   "ar": "وقف كايل يحرسُ الباب، ودخل ويرن وحده."
+  },
+  {
+   "id": 60,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "And the darkness was waiting for him.",
+   "tts": "[ominous, low] And the darkness was waiting for him.",
+   "shots": [
+    "S31"
+   ],
+   "ar": "وكان الظلامُ في انتظاره."
+  },
+  {
+   "id": 61,
+   "chunk": "C5-SHADOW",
+   "speaker": "SHADOW",
+   "section": "story",
+   "text": "Look at you. A candle-maker. You are so small. Your friend is gone. Your mother is gone. Go home, little light. Let it end.",
+   "tts": "[whispering, cold, mocking] Look at you. A candle-maker. You are so small. [cruel] Your friend is gone. Your mother is gone. [softly menacing] Go home, little light. Let it end.",
+   "shots": [
+    "S31"
+   ],
+   "parts": [
+    {
+     "en": "Look at you. A candle-maker. You are so small.",
+     "ar": "انظرْ إلى نفسك. صانعُ شموع. أنت صغيرٌ جدًّا."
+    },
+    {
+     "en": "Your friend is gone. Your mother is gone.",
+     "ar": "صديقتُك رحلت. وأمُّك رحلت."
+    },
+    {
+     "en": "Go home, little light. Let it end.",
+     "ar": "عُدْ إلى بيتك أيّها النورُ الصغير. دَعْها تنتهي."
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Wren's hands were shaking. His lantern was flickering. Every part of him wanted to run.",
+   "tts": "[tense, slow] Wren's hands were shaking. His lantern was flickering. Every part of him wanted to run.",
+   "shots": [
+    "S32"
+   ],
+   "ar": "كانت يدا ويرن ترتجفان، وفانوسُه يرتعش، وكلُّ ذرّةٍ فيه أرادتْ أن تهرب."
+  },
+  {
+   "id": 63,
+   "chunk": "C5-WREN",
+   "speaker": "WREN",
+   "section": "story",
+   "text": "You're right. I am small.",
+   "tts": "[trembling, quiet] You're right. [pause] I am small.",
+   "shots": [
+    "S32"
+   ],
+   "ar": "أنت محقّ. أنا صغير."
+  },
+  {
+   "id": 64,
+   "chunk": "C5-WREN",
+   "speaker": "WREN",
+   "section": "story",
+   "text": "But a small light… is still a light.",
+   "tts": "[steady, growing brave] But a small light… [firm] is still a light.",
+   "shots": [
+    "S32"
+   ],
+   "ar": "لكنّ النورَ الصغير... يبقى نورًا."
+  },
+  {
+   "id": 65,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "He opened the lantern and held his mother's candle to the dying fire.",
+   "tts": "[slowly, reverent] He opened the lantern and held his mother's candle to the dying fire.",
+   "shots": [
+    "S33"
+   ],
+   "ar": "فتحَ الفانوس، وقرّبَ شمعةَ أمّه من النار المحتضرة."
+  },
+  {
+   "id": 66,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "For one terrible second, nothing happened.",
+   "tts": "[whispering, suspense] For one terrible second, [pause] nothing happened.",
+   "pause": 1.2,
+   "shots": [
+    "S30"
+   ],
+   "ar": "ولثانيةٍ واحدةٍ مخيفة... لم يحدثْ شيء."
+  },
+  {
+   "id": 67,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Then the flame caught. It grew. It roared. Golden light exploded through the tower, out across the mountains, the marsh, the ruined city and the quiet hills of Ashbrook.",
+   "tts": "[rising, triumphant] Then the flame caught. It grew. [louder] It roared. [epic] Golden light exploded through the tower, out across the mountains, the marsh, the ruined city and the quiet hills of Ashbrook.",
+   "shots": [
+    "S33",
+    "S34"
+   ],
+   "parts": [
+    {
+     "en": "Then the flame caught. It grew. It roared.",
+     "ar": "ثمّ اشتعلتِ الشعلة. كبرت. وزأرت."
+    },
+    {
+     "en": "Golden light exploded through the tower, out across the mountains,",
+     "ar": "وانفجر نورٌ ذهبيٌّ في البرج، وامتدَّ عبر الجبال،"
+    },
+    {
+     "en": "the marsh, the ruined city and the quiet hills of Ashbrook.",
+     "ar": "والمستنقع، والمدينةِ المهدّمة، وتلالِ آشبروك الهادئة."
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "chunk": "C5-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "And the Long Night broke like glass.",
+   "tts": "[triumphant, powerful] And the Long Night broke like glass.",
+   "pause": 3.2,
+   "shots": [
+    "S34"
+   ],
+   "ar": "وتحطّم الليلُ الطويلُ كالزجاج."
+  },
+  {
+   "id": 69,
+   "chunk": "EP-N",
+   "speaker": "N",
+   "section": "chapter",
+   "text": "Epilogue. Home.",
+   "tts": "[softly, warmly] Epilogue. Home.",
+   "slide": "chapter-6",
+   "min_dur": 4.2
+  },
+  {
+   "id": 70,
+   "chunk": "EP-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "The sun rose that morning, warmer than anyone could remember.",
+   "tts": "[warm, peaceful] The sun rose that morning, warmer than anyone could remember.",
+   "shots": [
+    "S35"
+   ],
+   "ar": "أشرقتِ الشمسُ ذلك الصباح، أدفأَ من أيّ شروقٍ يتذكّره أحد."
+  },
+  {
+   "id": 71,
+   "chunk": "EP-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Kael went back to Highmere, and he began to rebuild it, stone by stone.",
+   "tts": "Kael went back to Highmere, and he began to rebuild it, stone by stone.",
+   "shots": [
+    "S36"
+   ],
+   "ar": "عاد كايل إلى هايمير، وبدأ يُعيدُ بناءها حجرًا فوق حجر."
+  },
+  {
+   "id": 72,
+   "chunk": "EP-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "And Wren went home to his little shop with the crooked chimney.",
+   "tts": "[gently] And Wren went home to his little shop with the crooked chimney.",
+   "shots": [
+    "R4"
+   ],
+   "ar": "وعاد ويرن إلى دكّانه الصغير ذي المدخنة المائلة."
+  },
+  {
+   "id": 73,
+   "chunk": "EP-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "But every night after that, he lit two candles in his window. One for his mother. And one for an old woman with a silver braid, who held the gate so that a small light could reach the top of the world.",
+   "tts": "[tender, emotional] But every night after that, he lit two candles in his window. One for his mother. [pause] And one for an old woman with a silver braid, who held the gate so that a small light could reach the top of the world.",
+   "shots": [
+    "S37"
+   ],
+   "parts": [
+    {
+     "en": "But every night after that, he lit two candles in his window. One for his mother.",
+     "ar": "لكنّه منذ ذلك الحين، كان يُشعلُ كلَّ ليلةٍ شمعتين في نافذته. واحدةً لأمّه."
+    },
+    {
+     "en": "And one for an old woman with a silver braid,",
+     "ar": "وأخرى لامرأةٍ عجوزٍ ذاتِ ضفيرةٍ فضّيّة،"
+    },
+    {
+     "en": "who held the gate so that a small light could reach the top of the world.",
+     "ar": "حمتِ البوّابة، كي يصلَ نورٌ صغيرٌ إلى قمّة العالم."
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "chunk": "EP-N",
+   "speaker": "N",
+   "section": "story",
+   "text": "Because sometimes the bravest heart in the story isn't the strongest one. It's the one that is afraid… and goes anyway.",
+   "tts": "[softly, wise, slow] Because sometimes the bravest heart in the story isn't the strongest one. [pause] It's the one that is afraid… [warmly] and goes anyway.",
+   "pause": 2.5,
+   "shots": [
+    "S25",
+    "S37"
+   ],
+   "parts": [
+    {
+     "en": "Because sometimes the bravest heart in the story isn't the strongest one.",
+     "ar": "لأنّ أشجعَ قلبٍ في الحكاية ليس دائمًا أقواها."
+    },
+    {
+     "en": "It's the one that is afraid… and goes anyway.",
+     "ar": "بل هو القلبُ الذي يخاف... ويمضي رغم ذلك."
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "words",
+   "text": "Five words from the story.",
+   "tts": "[warm, teacher-like] Now, five words from the story.",
+   "slide": "words-intro"
+  },
+  {
+   "id": 76,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "words",
+   "text": "Faint. Weak and hard to see or hear. The stars grew faint.",
+   "tts": "[clearly, slowly] Faint. Weak and hard to see or hear. The stars grew faint.",
+   "slide": "word-faint",
+   "pause": 1.4
+  },
+  {
+   "id": 77,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "words",
+   "text": "Creep. To move slowly and quietly. The cold came creeping across the fields.",
+   "tts": "[clearly, slowly] Creep. To move slowly and quietly. The cold came creeping across the fields.",
+   "slide": "word-creep",
+   "pause": 1.4
+  },
+  {
+   "id": 78,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "words",
+   "text": "Beg. To ask for something desperately. His people had begged him to stay.",
+   "tts": "[clearly, slowly] Beg. To ask for something desperately. His people had begged him to stay.",
+   "slide": "word-beg",
+   "pause": 1.4
+  },
+  {
+   "id": 79,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "words",
+   "text": "Flicker. When a flame burns unsteadily. His lantern was flickering.",
+   "tts": "[clearly, slowly] Flicker. When a flame burns unsteadily. His lantern was flickering.",
+   "slide": "word-flicker",
+   "pause": 1.4
+  },
+  {
+   "id": 80,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "words",
+   "text": "Fearless. Having no fear. Maren's voice, loud and fearless.",
+   "tts": "[clearly, slowly] Fearless. Having no fear. Maren's voice, loud and fearless.",
+   "slide": "word-fearless",
+   "pause": 1.4
+  },
+  {
+   "id": 81,
+   "chunk": "WORDS-N",
+   "speaker": "N",
+   "section": "outro",
+   "text": "Which line from the story stayed with you? Tell me in the comments.",
+   "tts": "[warmly] Which line from the story stayed with you? Tell me in the comments.",
+   "slide": "outro"
+  }
+ ],
+ "vocab": [
+  {
+   "word": "faint",
+   "ipa": "/feɪnt/",
+   "pos": "adjective",
+   "ar": "خافت",
+   "meaning": "weak and hard to see or hear",
+   "example": "The stars grew faint."
+  },
+  {
+   "word": "creep",
+   "ipa": "/kriːp/",
+   "pos": "verb",
+   "ar": "يزحفُ ببطء",
+   "meaning": "to move slowly and quietly",
+   "example": "The cold came creeping across the fields."
+  },
+  {
+   "word": "beg",
+   "ipa": "/beɡ/",
+   "pos": "verb",
+   "ar": "يتوسّل",
+   "meaning": "to ask for something desperately",
+   "example": "His people had begged him to stay."
+  },
+  {
+   "word": "flicker",
+   "ipa": "/ˈflɪk.ər/",
+   "pos": "verb",
+   "ar": "يرتعشُ (اللهب)",
+   "meaning": "(a flame) to burn unsteadily",
+   "example": "His lantern was flickering."
+  },
+  {
+   "word": "fearless",
+   "ipa": "/ˈfɪə.ləs/",
+   "pos": "adjective",
+   "ar": "شجاعٌ لا يخاف",
+   "meaning": "having no fear",
+   "example": "Maren's voice, loud and fearless."
+  }
+ ],
+ "outro": {
+  "text": "Which line from the story stayed with you? Tell me in the comments."
+ }
+}
