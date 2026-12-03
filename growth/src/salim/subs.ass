@@ -1,0 +1,148 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Inter,108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,360,360,330,1
+Style: AR,Cairo,104,&H004DD8FF,&H004DD8FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,360,360,150,-1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:05.51,EN,,0,0,0,,By the end of this story, you'll use seven phrases that most Gulf learners never use.
+Dialogue: 0,0:00:00.08,0:00:05.51,AR,,0,0,0,,‫في نهاية القصة بتستخدم سبع عبارات ما يستخدمها أغلب الخليجيين
+Dialogue: 0,0:00:05.60,0:00:10.55,AR,,0,0,0,,‫وأتحداك… التعبير رقم خمسة، بتستخدمه في الدوام من بكرة!
+Dialogue: 0,0:00:11.31,0:00:12.38,AR,,0,0,0,,‫هلا والله!
+Dialogue: 0,0:00:12.47,0:00:15.98,AR,,0,0,0,,‫اليوم ما بنحفظ كلمات… بنعيش قصة.
+Dialogue: 0,0:00:16.83,0:00:19.30,EN,,0,0,0,,Salim lived in Muscat with his parents.
+Dialogue: 0,0:00:16.83,0:00:19.30,AR,,0,0,0,,‫سالم كان عايش في مسقط مع أهله
+Dialogue: 0,0:00:19.71,0:00:26.02,EN,,0,0,0,,Every morning, his mother made him breakfast… and every morning, he left without saying thank you.
+Dialogue: 0,0:00:19.71,0:00:26.02,AR,,0,0,0,,‫كل صباح أمه تسوي له الريوق… وكل صباح يطلع بدون ما يقول شكراً
+Dialogue: 0,0:00:26.20,0:00:27.94,EN,,0,0,0,,He took her for granted.
+Dialogue: 0,0:00:26.20,0:00:27.94,AR,,0,0,0,,‫كان متعود عليها… وما يقدّرها
+Dialogue: 0,0:00:28.63,0:00:34.10,EN,,0,0,0,,take something for granted
+Dialogue: 0,0:00:28.63,0:00:34.10,AR,,0,0,0,,‫يعني تتعود على شي حلو، لين ما عاد تقدّره.
+Dialogue: 0,0:00:34.23,0:00:36.34,AR,,0,0,0,,‫زي صحتك… زي أهلك.
+Dialogue: 0,0:00:36.39,0:00:38.46,EN,,0,0,0,,I took my health for granted.
+Dialogue: 0,0:00:36.39,0:00:38.46,AR,,0,0,0,,‫ما كنت أقدّر صحتي
+Dialogue: 0,0:00:38.39,0:00:40.38,EN,,0,0,0,,Don't take your friends for granted.
+Dialogue: 0,0:00:38.39,0:00:40.38,AR,,0,0,0,,‫لا تتعود على ربعك لين ما تقدّرهم
+Dialogue: 0,0:00:40.86,0:00:44.77,EN,,0,0,0,,One day, Salim got a call from a big company in Duqm.
+Dialogue: 0,0:00:40.86,0:00:44.77,AR,,0,0,0,,‫في يوم، اتصلت على سالم شركة كبيرة في الدقم
+Dialogue: 0,0:00:44.70,0:00:47.61,EN,,0,0,0,,They wanted to interview him for his dream job.
+Dialogue: 0,0:00:44.70,0:00:47.61,AR,,0,0,0,,‫يبونه لمقابلة في وظيفة أحلامه
+Dialogue: 0,0:00:47.87,0:00:51.53,EN,,0,0,0,,But the interview was in English… and Salim was nervous.
+Dialogue: 0,0:00:47.87,0:00:51.53,AR,,0,0,0,,‫بس المقابلة بالإنجليزي… وسالم كان متوتر
+Dialogue: 0,0:00:51.87,0:00:53.97,EN,,0,0,0,,His cousin Ahmed smiled and said:
+Dialogue: 0,0:00:51.87,0:00:53.97,AR,,0,0,0,,‫ولد عمه أحمد ابتسم وقال:
+Dialogue: 0,0:00:54.22,0:00:55.22,EN,,0,0,0,,Don't worry.
+Dialogue: 0,0:00:54.22,0:00:55.22,AR,,0,0,0,,‫لا تشيل هم
+Dialogue: 0,0:00:55.20,0:00:58.02,EN,,0,0,0,,Practise every day, and you'll get the hang of it.
+Dialogue: 0,0:00:55.20,0:00:58.02,AR,,0,0,0,,‫تمرّن كل يوم، وبتتعود عليها
+Dialogue: 0,0:00:59.03,0:01:03.86,EN,,0,0,0,,get the hang of something
+Dialogue: 0,0:00:59.03,0:01:03.86,AR,,0,0,0,,‫يعني تتعود على الشي وتتقنه بالتمرين.
+Dialogue: 0,0:01:03.99,0:01:07.34,EN,,0,0,0,,Driving is hard at first… but you'll get the hang of it.
+Dialogue: 0,0:01:03.99,0:01:07.34,AR,,0,0,0,,‫السواقة صعبة في البداية… بس بتتعود عليها
+Dialogue: 0,0:01:07.65,0:01:10.08,EN,,0,0,0,,Salim practised for two weeks.
+Dialogue: 0,0:01:07.65,0:01:10.08,AR,,0,0,0,,‫سالم تمرّن أسبوعين
+Dialogue: 0,0:01:10.21,0:01:13.64,EN,,0,0,0,,On the day of the interview, his car broke down on the way.
+Dialogue: 0,0:01:10.21,0:01:13.64,AR,,0,0,0,,‫يوم المقابلة، خربت سيارته في الطريق
+Dialogue: 0,0:01:13.79,0:01:15.64,EN,,0,0,0,,He was so angry!
+Dialogue: 0,0:01:13.79,0:01:15.64,AR,,0,0,0,,‫زعل وايد!
+Dialogue: 0,0:01:15.57,0:01:18.44,EN,,0,0,0,,He called a taxi, and arrived ten minutes late.
+Dialogue: 0,0:01:15.57,0:01:18.44,AR,,0,0,0,,‫اتصل على تاكسي، ووصل متأخر عشر دقايق
+Dialogue: 0,0:01:18.67,0:01:23.44,EN,,0,0,0,,But the taxi driver spoke only English… and they talked for forty minutes.
+Dialogue: 0,0:01:18.67,0:01:23.44,AR,,0,0,0,,‫بس سواق التاكسي ما يتكلم إلا إنجليزي… وسولفوا أربعين دقيقة
+Dialogue: 0,0:01:23.57,0:01:26.68,EN,,0,0,0,,By the time Salim arrived, he felt confident.
+Dialogue: 0,0:01:23.57,0:01:26.68,AR,,0,0,0,,‫ولما وصل سالم، كان واثق من نفسه
+Dialogue: 0,0:01:26.61,0:01:29.40,EN,,0,0,0,,The broken car was a blessing in disguise.
+Dialogue: 0,0:01:26.61,0:01:29.40,AR,,0,0,0,,‫السيارة الخربانة طلعت خيرة
+Dialogue: 0,0:01:30.16,0:01:34.71,EN,,0,0,0,,a blessing in disguise
+Dialogue: 0,0:01:30.16,0:01:34.71,AR,,0,0,0,,‫شي يبين سيء، وطلع خير.
+Dialogue: 0,0:01:34.93,0:01:35.91,AR,,0,0,0,,‫زي ما نقول:
+Dialogue: 0,0:01:35.84,0:01:37.19,AR,,0,0,0,,‫لعلها خيرة.
+Dialogue: 0,0:01:37.28,0:01:40.31,EN,,0,0,0,,Losing that job was a blessing in disguise.
+Dialogue: 0,0:01:37.28,0:01:40.31,AR,,0,0,0,,‫إني خسرت هذيك الوظيفة طلع خير
+Dialogue: 0,0:01:40.69,0:01:42.84,EN,,0,0,0,,The manager looked at him and asked:
+Dialogue: 0,0:01:40.69,0:01:42.84,AR,,0,0,0,,‫المدير طالع فيه وسأله:
+Dialogue: 0,0:01:42.96,0:01:44.46,EN,,0,0,0,,Our sales are falling.
+Dialogue: 0,0:01:42.96,0:01:44.46,AR,,0,0,0,,‫مبيعاتنا قاعدة تنزل
+Dialogue: 0,0:01:45.28,0:01:46.26,EN,,0,0,0,,What would you do?
+Dialogue: 0,0:01:45.28,0:01:46.26,AR,,0,0,0,,‫وش بتسوي؟
+Dialogue: 0,0:01:46.70,0:01:49.01,EN,,0,0,0,,Salim didn't give a normal answer.
+Dialogue: 0,0:01:46.70,0:01:49.01,AR,,0,0,0,,‫سالم ما جاوب جواب عادي
+Dialogue: 0,0:01:48.94,0:01:52.25,EN,,0,0,0,,He suggested selling to schools, not just to shops.
+Dialogue: 0,0:01:48.94,0:01:52.25,AR,,0,0,0,,‫اقترح يبيعون للمدارس، مو بس للمحلات
+Dialogue: 0,0:01:52.38,0:01:54.05,EN,,0,0,0,,The manager smiled.
+Dialogue: 0,0:01:52.38,0:01:54.05,AR,,0,0,0,,‫المدير ابتسم
+Dialogue: 0,0:01:54.15,0:01:55.49,EN,,0,0,0,,I like that.
+Dialogue: 0,0:01:54.15,0:01:55.49,AR,,0,0,0,,‫عجبني هذا
+Dialogue: 0,0:01:55.59,0:01:57.45,EN,,0,0,0,,You think outside the box.
+Dialogue: 0,0:01:55.59,0:01:57.45,AR,,0,0,0,,‫أنت تفكر برا الصندوق
+Dialogue: 0,0:01:58.34,0:02:03.85,EN,,0,0,0,,think outside the box
+Dialogue: 0,0:01:58.34,0:02:03.85,AR,,0,0,0,,‫تفكر بطريقة جديدة ومختلفة، برا الصندوق.
+Dialogue: 0,0:02:03.78,0:02:06.81,EN,,0,0,0,,We need to think outside the box to solve this.
+Dialogue: 0,0:02:03.78,0:02:06.81,AR,,0,0,0,,‫لازم نفكر بطريقة مختلفة عشان نحلها
+Dialogue: 0,0:02:07.26,0:02:09.23,EN,,0,0,0,,At the end, the manager said:
+Dialogue: 0,0:02:07.26,0:02:09.23,AR,,0,0,0,,‫في الأخير، قال المدير:
+Dialogue: 0,0:02:09.35,0:02:12.97,EN,,0,0,0,,Before we continue, I want to make sure we're on the same page.
+Dialogue: 0,0:02:09.35,0:02:12.97,AR,,0,0,0,,‫قبل لا نكمل، أبي أتأكد إننا متفقين
+Dialogue: 0,0:02:12.95,0:02:15.93,EN,,0,0,0,,The job needs travel, two weeks every month.
+Dialogue: 0,0:02:12.95,0:02:15.93,AR,,0,0,0,,‫الوظيفة فيها سفر، أسبوعين كل شهر
+Dialogue: 0,0:02:16.07,0:02:17.13,EN,,0,0,0,,Is that okay?
+Dialogue: 0,0:02:16.07,0:02:17.13,AR,,0,0,0,,‫عادي عندك؟
+Dialogue: 0,0:02:17.47,0:02:18.42,EN,,0,0,0,,Salim nodded.
+Dialogue: 0,0:02:17.47,0:02:18.42,AR,,0,0,0,,‫سالم هز راسه
+Dialogue: 0,0:02:18.64,0:02:19.30,EN,,0,0,0,,Yes.
+Dialogue: 0,0:02:18.64,0:02:19.30,AR,,0,0,0,,‫إيه
+Dialogue: 0,0:02:19.36,0:02:20.90,EN,,0,0,0,,We're on the same page.
+Dialogue: 0,0:02:19.36,0:02:20.90,AR,,0,0,0,,‫إحنا متفقين
+Dialogue: 0,0:02:21.87,0:02:25.94,EN,,0,0,0,,on the same page
+Dialogue: 0,0:02:21.87,0:02:25.94,AR,,0,0,0,,‫يعني متفقين، وفاهمين نفس الشي.
+Dialogue: 0,0:02:26.91,0:02:29.30,AR,,0,0,0,,‫وهذي اللي قلت لك بتستخدمها في الدوام!
+Dialogue: 0,0:02:29.39,0:02:32.50,EN,,0,0,0,,Let's have a quick meeting, so we're all on the same page.
+Dialogue: 0,0:02:29.39,0:02:32.50,AR,,0,0,0,,‫خلنا نسوي اجتماع سريع عشان نكون كلنا متفقين
+Dialogue: 0,0:02:32.98,0:02:35.57,EN,,0,0,0,,The manager stood up, and shook his hand.
+Dialogue: 0,0:02:32.98,0:02:35.57,AR,,0,0,0,,‫المدير وقف وصافحه
+Dialogue: 0,0:02:35.70,0:02:37.20,EN,,0,0,0,,We'll send you an offer.
+Dialogue: 0,0:02:35.70,0:02:37.20,AR,,0,0,0,,‫بنرسل لك عرض
+Dialogue: 0,0:02:37.70,0:02:39.80,EN,,0,0,0,,Then… the ball is in your court.
+Dialogue: 0,0:02:37.70,0:02:39.80,AR,,0,0,0,,‫وبعدها… القرار عندك
+Dialogue: 0,0:02:40.72,0:02:45.03,EN,,0,0,0,,the ball is in your court
+Dialogue: 0,0:02:40.72,0:02:45.03,AR,,0,0,0,,‫يعني القرار الحين عندك أنت.
+Dialogue: 0,0:02:45.12,0:02:46.59,EN,,0,0,0,,I've given you my offer.
+Dialogue: 0,0:02:45.12,0:02:46.59,AR,,0,0,0,,‫عطيتك عرضي
+Dialogue: 0,0:02:46.64,0:02:48.47,EN,,0,0,0,,The ball is in your court.
+Dialogue: 0,0:02:46.64,0:02:48.47,AR,,0,0,0,,‫القرار عندك
+Dialogue: 0,0:02:48.93,0:02:50.56,EN,,0,0,0,,Salim got the job.
+Dialogue: 0,0:02:48.93,0:02:50.56,AR,,0,0,0,,‫سالم حصل الوظيفة
+Dialogue: 0,0:02:50.61,0:02:55.96,EN,,0,0,0,,On his first day, he stayed late to help a new colleague… even though it wasn't his job.
+Dialogue: 0,0:02:50.61,0:02:55.96,AR,,0,0,0,,‫أول يوم، قعد لين متأخر يساعد زميل جديد… مع إنه مو شغله
+Dialogue: 0,0:02:55.89,0:02:57.60,EN,,0,0,0,,His manager noticed.
+Dialogue: 0,0:02:55.89,0:02:57.60,AR,,0,0,0,,‫المدير لاحظ
+Dialogue: 0,0:02:57.49,0:03:00.16,EN,,0,0,0,,Salim always went the extra mile.
+Dialogue: 0,0:02:57.49,0:03:00.16,AR,,0,0,0,,‫سالم دايماً يسوي أكثر من المطلوب
+Dialogue: 0,0:03:00.13,0:03:05.28,EN,,0,0,0,,And that evening, he came home… looked at his mother… and said something new.
+Dialogue: 0,0:03:00.13,0:03:05.28,AR,,0,0,0,,‫وذيك الليلة، رجع البيت… طالع في أمه… وقال شي جديد
+Dialogue: 0,0:03:05.61,0:03:06.91,EN,,0,0,0,,Thank you, Mum.
+Dialogue: 0,0:03:05.61,0:03:06.91,AR,,0,0,0,,‫شكراً يمه
+Dialogue: 0,0:03:07.37,0:03:08.43,EN,,0,0,0,,For everything.
+Dialogue: 0,0:03:07.37,0:03:08.43,AR,,0,0,0,,‫على كل شي
+Dialogue: 0,0:03:09.45,0:03:13.76,EN,,0,0,0,,go the extra mile
+Dialogue: 0,0:03:09.45,0:03:13.76,AR,,0,0,0,,‫تسوي أكثر من المطلوب منك.
+Dialogue: 0,0:03:13.85,0:03:17.08,EN,,0,0,0,,She always goes the extra mile for her students.
+Dialogue: 0,0:03:13.85,0:03:17.08,AR,,0,0,0,,‫هي دايماً تسوي أكثر من المطلوب لطلابها
+Dialogue: 0,0:03:17.29,0:03:21.60,AR,,0,0,0,,‫وسالم… أخيراً، ما عاد يعتبر أمه شي مضمون.
+Dialogue: 0,0:03:22.00,0:03:23.47,AR,,0,0,0,,‫خلنا نراجع بسرعة.
+Dialogue: 0,0:03:23.60,0:03:24.95,EN,,0,0,0,,take for granted.
+Dialogue: 0,0:03:25.04,0:03:26.27,EN,,0,0,0,,get the hang of it.
+Dialogue: 0,0:03:26.32,0:03:28.27,EN,,0,0,0,,a blessing in disguise.
+Dialogue: 0,0:03:28.32,0:03:30.03,EN,,0,0,0,,think outside the box.
+Dialogue: 0,0:03:30.08,0:03:31.55,EN,,0,0,0,,on the same page.
+Dialogue: 0,0:03:31.60,0:03:33.51,EN,,0,0,0,,the ball is in your court.
+Dialogue: 0,0:03:33.60,0:03:35.19,EN,,0,0,0,,go the extra mile.
+Dialogue: 0,0:03:35.58,0:03:39.81,AR,,0,0,0,,‫اكتب في التعليقات جملة عن حياتك، فيها وحدة من السبع.
+Dialogue: 0,0:03:39.80,0:03:42.85,AR,,0,0,0,,‫وعلّق كتاب… وأرسل لك ملف مجاني.
+Dialogue: 0,0:03:42.82,0:03:44.61,AR,,0,0,0,,‫أشوفكم في القصة الجاية!

@@ -1,0 +1,495 @@
+{
+ "about": "Growth queue for Mastering English Library. Zero-credit Shorts cut from already-published long videos. Daily growth task renders and schedules one item per day.",
+ "items": [
+  {
+   "id": "coffee-tiktok",
+   "approved": true,
+   "note": "already rendered: video/short-coffee-4K.mp4 at commit c9c6cb75da1334e0a752d1b36ccc40b5ac5e19af; YouTube (Zernio 6b11840c6afcf18513ebd2b2) and Instagram (Buffer 6b1184230e91d24230d6c822) scheduled 6 Dec; TikTok still waiting for a Buffer slot",
+   "not_before": "2026-12-06",
+   "video_url": "https://raw.githubusercontent.com/dawoodalsaqri29-jpg/mastering-english-library/c9c6cb75da1334e0a752d1b36ccc40b5ac5e19af/video/short-coffee-4K.mp4",
+   "captions": {
+    "text": "كلمة تقولها كل يوم… وأصلها عربي! ☕ coffee ← قهوة. كم كلمة تعرف أصلها عربي؟ #تعلم_الانجليزي #انجليزي #LearnEnglish #fyp"
+   },
+   "status": {
+    "rendered": true,
+    "youtube": "scheduled",
+    "instagram": "scheduled",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "salim-1",
+   "approved": true,
+   "note": "cut from published Salim video",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/salim/joined.mp4",
+      "start": 16.595,
+      "end": 40.713,
+      "ass": "growth/src/salim/subs.ass"
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='t1'>كل يوم يطلع… وما يقول شكراً</div><div class='en' style='margin-top:20px'>take for granted</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>القصة كاملة مع 7 تعابير</div><div style='margin-top:30px'><span class='pill'>قصة سالم على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "take for granted — قصة سالم #shorts",
+    "text": "كل يوم يطلع… وما يقول شكراً\n\ntake for granted\n\nالقصة كاملة مع 7 تعابير إنجليزية للشغل على يوتيوب.\nعلّق «كتاب» وأرسل لك ملف مجاني فيه 20 خطأ يقولها الخليجيين 📚\n\n#تعلم_الانجليزي #تعابير_انجليزية #انجليزي #LearnEnglish"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-admiral",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 273.449,
+      "end": 301.983,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>admiral</div><div class='t2' style='margin-top:10px'>رتبة بحرية… أصلها عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "admiral أصلها عربي؟ #shorts",
+    "text": "admiral\nرتبة بحرية… أصلها عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "salim-5",
+   "approved": true,
+   "note": "cut from published Salim video",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/salim/joined.mp4",
+      "start": 127.148,
+      "end": 152.853,
+      "ass": "growth/src/salim/subs.ass"
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='t1'>الاجتماع كان بيخرب…</div><div class='en' style='margin-top:20px'>on the same page</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>القصة كاملة مع 7 تعابير</div><div style='margin-top:30px'><span class='pill'>قصة سالم على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "on the same page — قصة سالم #shorts",
+    "text": "الاجتماع كان بيخرب…\n\non the same page\n\nالقصة كاملة مع 7 تعابير إنجليزية للشغل على يوتيوب.\nعلّق «كتاب» وأرسل لك ملف مجاني فيه 20 خطأ يقولها الخليجيين 📚\n\n#تعلم_الانجليزي #تعابير_انجليزية #انجليزي #LearnEnglish"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-giraffe",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 194.397,
+      "end": 221.777,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>giraffe</div><div class='t2' style='margin-top:10px'>حيوان… اسمه عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "giraffe أصلها عربي؟ #shorts",
+    "text": "giraffe\nحيوان… اسمه عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "salim-7",
+   "approved": true,
+   "note": "cut from published Salim video",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/salim/joined.mp4",
+      "start": 168.814,
+      "end": 201.981,
+      "ass": "growth/src/salim/subs.ass"
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='t1'>وش سوّى في أول يوم شغل؟</div><div class='en' style='margin-top:20px'>go the extra mile</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>القصة كاملة مع 7 تعابير</div><div style='margin-top:30px'><span class='pill'>قصة سالم على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "go the extra mile — قصة سالم #shorts",
+    "text": "وش سوّى في أول يوم شغل؟\n\ngo the extra mile\n\nالقصة كاملة مع 7 تعابير إنجليزية للشغل على يوتيوب.\nعلّق «كتاب» وأرسل لك ملف مجاني فيه 20 خطأ يقولها الخليجيين 📚\n\n#تعلم_الانجليزي #تعابير_انجليزية #انجليزي #LearnEnglish"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-algebra",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 248.077,
+      "end": 273.449,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>algebra</div><div class='t2' style='margin-top:10px'>كرهتها في المدرسة… وأصلها عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "algebra أصلها عربي؟ #shorts",
+    "text": "algebra\nكرهتها في المدرسة… وأصلها عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "salim-2",
+   "approved": true,
+   "note": "cut from published Salim video",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/salim/joined.mp4",
+      "start": 40.713,
+      "end": 67.665,
+      "ass": "growth/src/salim/subs.ass"
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='t1'>أول يوم في الشغل…</div><div class='en' style='margin-top:20px'>get the hang of it</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>القصة كاملة مع 7 تعابير</div><div style='margin-top:30px'><span class='pill'>قصة سالم على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "get the hang of it — قصة سالم #shorts",
+    "text": "أول يوم في الشغل…\n\nget the hang of it\n\nالقصة كاملة مع 7 تعابير إنجليزية للشغل على يوتيوب.\nعلّق «كتاب» وأرسل لك ملف مجاني فيه 20 خطأ يقولها الخليجيين 📚\n\n#تعلم_الانجليزي #تعابير_انجليزية #انجليزي #LearnEnglish"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-sugar",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 134.398,
+      "end": 160.818,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>sugar</div><div class='t2' style='margin-top:10px'>حلوة… وأصلها عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "sugar أصلها عربي؟ #shorts",
+    "text": "sugar\nحلوة… وأصلها عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "salim-4",
+   "approved": true,
+   "note": "cut from published Salim video",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/salim/joined.mp4",
+      "start": 100.64,
+      "end": 127.148,
+      "ass": "growth/src/salim/subs.ass"
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='t1'>المدير سأله سؤال صعب…</div><div class='en' style='margin-top:20px'>think outside the box</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>القصة كاملة مع 7 تعابير</div><div style='margin-top:30px'><span class='pill'>قصة سالم على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "think outside the box — قصة سالم #shorts",
+    "text": "المدير سأله سؤال صعب…\n\nthink outside the box\n\nالقصة كاملة مع 7 تعابير إنجليزية للشغل على يوتيوب.\nعلّق «كتاب» وأرسل لك ملف مجاني فيه 20 خطأ يقولها الخليجيين 📚\n\n#تعلم_الانجليزي #تعابير_انجليزية #انجليزي #LearnEnglish"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-magazine",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 18.27,
+      "end": 52.61,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>magazine</div><div class='t2' style='margin-top:10px'>أصلها كلمة نقولها كل يوم!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "magazine أصلها عربي؟ #shorts",
+    "text": "magazine\nأصلها كلمة نقولها كل يوم!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "salim-6",
+   "approved": true,
+   "note": "cut from published Salim video",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/salim/joined.mp4",
+      "start": 152.853,
+      "end": 168.814,
+      "ass": "growth/src/salim/subs.ass"
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='t1'>المدير قال له جملة غريبة…</div><div class='en' style='margin-top:20px'>the ball is in your court</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>القصة كاملة مع 7 تعابير</div><div style='margin-top:30px'><span class='pill'>قصة سالم على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "the ball is in your court — قصة سالم #shorts",
+    "text": "المدير قال له جملة غريبة…\n\nthe ball is in your court\n\nالقصة كاملة مع 7 تعابير إنجليزية للشغل على يوتيوب.\nعلّق «كتاب» وأرسل لك ملف مجاني فيه 20 خطأ يقولها الخليجيين 📚\n\n#تعلم_الانجليزي #تعابير_انجليزية #انجليزي #LearnEnglish"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-zero",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 221.777,
+      "end": 248.077,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>zero</div><div class='t2' style='margin-top:10px'>رقم… اسمه عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "zero أصلها عربي؟ #shorts",
+    "text": "zero\nرقم… اسمه عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-safari",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 52.61,
+      "end": 78.438,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>safari</div><div class='t2' style='margin-top:10px'>أصلها كلمة عربية… خمّنها!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "safari أصلها عربي؟ #shorts",
+    "text": "safari\nأصلها كلمة عربية… خمّنها!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-cotton",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 171.248,
+      "end": 194.397,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>cotton</div><div class='t2' style='margin-top:10px'>يمكن لابسه الحين… وأصلها عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "cotton أصلها عربي؟ #shorts",
+    "text": "cotton\nيمكن لابسه الحين… وأصلها عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  },
+  {
+   "id": "word-mattress",
+   "approved": true,
+   "note": "cut from words video (published 5 Dec)",
+   "not_before": "2026-12-06",
+   "spec": {
+    "parts": [
+     {
+      "src": "growth/src/words/joined.mp4",
+      "start": 78.438,
+      "end": 104.458,
+      "ass": "growth/src/words/subs.ass",
+      "stylemap": {
+       "AR": "ARH",
+       "ARS": "AR",
+       "NAME": "SKIP"
+      }
+     }
+    ],
+    "title_html": "<div class='band' style='top:330px'><div class='en'>mattress</div><div class='t2' style='margin-top:10px'>تنام عليها كل ليلة… وأصلها عربي!</div></div>",
+    "cta_html": "<div class='band' style='top:330px'><div class='t1'>9 كلمات ثانية أصلها عربي</div><div style='margin-top:30px'><span class='pill'>الفيديو الكامل على يوتيوب</span></div></div>",
+    "cta_secs": 3.2
+   },
+   "captions": {
+    "youtube_title": "mattress أصلها عربي؟ #shorts",
+    "text": "mattress\nتنام عليها كل ليلة… وأصلها عربي!\n\nخمّن أصلها قبل لا يقولك 👀\n9 كلمات ثانية أصلها عربي في الفيديو الكامل على يوتيوب.\n\n#تعلم_الانجليزي #انجليزي #LearnEnglish #Etymology"
+   },
+   "status": {
+    "rendered": false,
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+   }
+  }
+ ]
+}
