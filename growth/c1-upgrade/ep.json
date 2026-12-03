@@ -1,0 +1,12 @@
+{"items": [
+ {"plain": "It is a very small problem.", "c1": "Honestly, it's trivial.", "weak": ["very", "small"], "good": ["trivial."],
+  "exp_ar": "شي بسيط ما يستاهل الاهتمام", "rule": ["a very small problem", "trivial"], "note": ["من كتاب:", "Mastering Synonyms"], "tr": "بصراحة، ما تستاهل."},
+ {"plain": "She is strong. She doesn't give up.", "c1": "She's incredibly resilient.", "weak": ["strong", "doesnt", "give", "up"], "good": ["incredibly", "resilient."],
+  "exp_ar": "تطيح وتقوم أقوى… ما تنكسر", "rule": ["strong, doesn't give up", "resilient"], "note": ["من كتاب:", "Mastering Synonyms"], "tr": "هي قوية وما تنكسر أبداً."},
+ {"plain": "He didn't really want to help.", "c1": "He was reluctant to help.", "weak": ["didnt", "really", "want"], "good": ["reluctant"],
+  "exp_ar": "ساعد… بس وهو مو مقتنع", "rule": ["didn't really want to", "reluctant to"], "note": ["من كتاب:", "Mastering Synonyms"], "tr": "كان متردد يساعد."},
+ {"plain": "I don't believe your story.", "c1": "Nice try, but I'm not buying it.", "weak": ["dont", "believe"], "good": ["I'm", "not", "buying", "it."],
+  "exp_ar": "يعني: هالقصة ما تمشي علي", "rule": ["I don't believe it", "I'm not buying it"], "note": ["من قائمة:", "Everyday Informal English"], "tr": "محاولة حلوة… بس ما راح أصدق."},
+ {"plain": "We became friends very quickly.", "c1": "We really hit it off.", "weak": ["became", "friends", "very", "quickly"], "good": ["hit", "it", "off."],
+  "exp_ar": "ارتحتوا لبعض من أول لقاء", "rule": ["became friends quickly", "hit it off"], "note": ["من قائمة:", "Everyday Informal English"], "tr": "ارتحنا لبعض من أول مرة."}
+]}
