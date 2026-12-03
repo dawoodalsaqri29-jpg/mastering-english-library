@@ -3507,6 +3507,11 @@
     var svg = sv("svg", { class: "ad-fill", viewBox: "0 0 100 58", preserveAspectRatio: "none" }, it.el);
     sv("path", { d: "M0 0 L50 32 L100 0", fill: "none", stroke: "rgba(80,56,28,0.35)", "stroke-width": 0.5 }, svg);
     sv("path", { d: "M0 58 L40 26 M100 58 L60 26", fill: "none", stroke: "rgba(80,56,28,0.2)", "stroke-width": 0.4 }, svg);
+    if (S.era === "early") { // before postage stamps (1840): a folded letter packet with a red wax seal, no stamp or postmark
+      sv("circle", { cx: 50, cy: 31, r: 5.2, fill: "#8E2A1E" }, svg); sv("circle", { cx: 50, cy: 31, r: 3.4, fill: "none", stroke: "#B8483A", "stroke-width": 0.6 }, svg);
+      if (opts.at != null) S.place(it, opts.at, opts.enter || "slide", opts);
+      return it;
+    }
     var st = sv("g", { transform: "translate(80 6)" }, svg);
     sv("rect", { x: 0, y: 0, width: 13, height: 15, fill: "#B44C3A", stroke: "#EFE3C6", "stroke-width": 1, "stroke-dasharray": "1 0.6" }, st);
     sv("circle", { cx: 6.5, cy: 7, r: 3.6, fill: "#E9C9A0", opacity: 0.8 }, st);
@@ -3540,6 +3545,13 @@
     var l = opts.length || u(520);
     var it = makeItem("pen", { cx: opts.cx, cy: opts.cy, w: l, h: l * 0.07, rot: opts.rot != null ? opts.rot : -32, z: opts.z });
     var svg = sv("svg", { class: "ad-fill", viewBox: "0 0 200 14", preserveAspectRatio: "none" }, it.el);
+    if (opts.quill) { // a goose-feather quill for early letters (no fountain pens before the 1800s)
+      sv("path", { d: "M0 7 L12 5.6 L12 8.4 Z", fill: "#3A2A1A" }, svg);
+      sv("path", { d: "M12 7 L200 6.4", stroke: "#CDBF9E", "stroke-width": 1.2 }, svg);
+      sv("path", { d: "M58 7 Q120 -4 200 0.5 L199 6.4 Q130 5 58 7 Z", fill: "#EFE6D0" }, svg);
+      sv("path", { d: "M58 7 Q130 9 199 6.6 L200 12 Q120 16 58 7 Z", fill: "#E2D6BC" }, svg);
+      return it;
+    }
     sv("path", { d: "M0 7 L22 2.5 L24 11.5 Z", fill: "#C9A24E" }, svg);
     sv("path", { d: "M2 7 L18 7", stroke: "#5A4420", "stroke-width": 0.6 }, svg);
     sv("rect", { x: 22, y: 1.5, width: 110, height: 11, rx: 5, fill: "#16110D" }, svg);
@@ -3844,7 +3856,7 @@
     if (V.isPortrait) { lw = W * 0.86; lh = Math.min(H * 0.74, lw * 1.25); } else { lh = H * 0.9; lw = lh / 1.25; }
     var cx = W / 2, cy = H / 2;
     S.envelope({ cx: cx + lw * 0.42, cy: cy + lh * 0.32, w: lw * 0.78, rot: 9 });
-    if (V.isLandscape) S.pen({ cx: cx + lw * 0.85, cy: cy - lh * 0.1, length: lh * 0.6, rot: -70 });
+    if (V.isLandscape) S.pen({ cx: cx + lw * 0.85, cy: cy - lh * 0.1, length: lh * 0.6, rot: -70, quill: S.era === "early" });
     S.stain({ cx: cx - lw * 0.7, cy: cy - lh * 0.25, r: lh * 0.12 });
     var writeAt = 0.9, writeEnd = Math.max(writeAt + 1, d * 0.84 - (p.signature || p.author ? 1.2 : 0));
     var lt = S.letter({ text: p.quote, salutation: p.salutation, signoff: p.signoff, signature: p.signature || p.author, date: p.date, place: p.place, cx: cx, cy: cy, w: lw, h: lh, rot: -1.2, writeAt: writeAt, writeEnd: writeEnd, z: 2 });

@@ -1587,6 +1587,9 @@
     samurai: { name: "Samurai", era: "Sengoku Japan", coat: "#2A2A30", trim: "#B3271E", trousers: "#2A2A30", hat: "kabuto", weapon: "yari", flag: { field: "#F1E6C8", pattern: "mon", c1: "#B3271E", c2: "#2A2A30" }, cannon: "#4A3A2A" },
     saxon: { name: "Saxons", era: "Anglo-Saxon fyrd, 9th to 11th c. (plain banner: no surviving design)", coat: "#3E5A7A", trim: "#C9A77A", trousers: "#4A3E30", hat: "nasal", weapon: "axe", flag: { field: "#8E2A1E", pattern: "plain", c1: "#F1E6C8", c2: "#F1E6C8" }, cannon: "#4A3A2A" },
     norman: { name: "Normans", era: "Norman army of 1066: mail hauberk, nasal helmet, kite shield (plain banner: no heraldry yet)", coat: "#8E4A34", trim: "#B8873E", trousers: "#5A4A3A", hat: "nasal", weapon: "sword", kite: true, early: true, flag: { field: "#D9B05A", pattern: "plain", c1: "#F1E6C8", c2: "#B3271E" }, cannon: "#4A3A2A" },
+    plantagenet: { name: "English", era: "English royal army of the Hundred Years' War, 1337-1453: men-at-arms in plate and mail, St George banner (no sash or epaulettes)", coat: "#8E9096", trim: "#B3271E", trousers: "#6E7076", hat: "greathelm", weapon: "sword", early: true, flag: { field: "#F1E6C8", pattern: "george", c1: "#B3271E", c2: "#B3271E" }, cannon: "#4A3A2A" },
+    longbow: { name: "Archers", era: "English longbowmen of the Hundred Years' War, 1337-1453: padded jacks, simple caps, longbows, St George banner; volleys loose arrows, never gunsmoke", coat: "#7A6A4A", trim: "#B3271E", trousers: "#5A4A3A", hat: "cap", weapon: "bow", early: true, flag: { field: "#F1E6C8", pattern: "george", c1: "#B3271E", c2: "#B3271E" }, cannon: "#4A3A2A" },
+    valois: { name: "French", era: "French royal army of the Hundred Years' War, 1337-1453: men-at-arms in plate and mail, blue banner with gold fleurs-de-lis (no sash or epaulettes)", coat: "#5A6A8A", trim: "#D9B05A", trousers: "#5E6270", hat: "greathelm", weapon: "sword", early: true, flag: { field: "#2A4F8C", pattern: "fleur", c1: "#D9B05A", c2: "#2A4F8C" }, cannon: "#4A3A2A" },
     viking: { name: "Northmen", era: "Viking age shield wall", coat: "#6E5A3E", trim: "#C9A77A", trousers: "#3A2E22", hat: "nasal", weapon: "axe", flag: { field: "#2A2A2A", pattern: "raven", c1: "#F1E6C8", c2: "#B3271E" }, cannon: "#4A3A2A" },
     mongol: { name: "Horde", era: "Steppe horse archers", coat: "#3A5A96", trim: "#C9A77A", trousers: "#5A4030", hat: "furcap", weapon: "bow", flag: { field: "#2A4F8C", pattern: "tails", c1: "#F1E6C8", c2: "#D9B05A" }, cannon: "#4A3A2A" },
     ottoman: { name: "Janissaries", era: "Ottoman infantry", coat: "#B3271E", trim: "#D9B05A", trousers: "#2A4F8C", hat: "bork", weapon: "musket", flag: { field: "#B3271E", pattern: "crescent", c1: "#F1E6C8", c2: "#F1E6C8" }, cannon: "#5A4A2A" },
@@ -1601,13 +1604,13 @@
   S.hasGuns = hasGuns;
   S.guessFaction = function (text) {
     var t = str(text).toLowerCase();
-    var M = [["redcoat", /british|red ?coat|english|king's|royal/], ["bluecoat", /french|napoleon|blue ?coat|grande/], ["prussian", /prussia|german|hessian/], ["union", /union|federal|yankee|civil war/], ["continental", /continental|patriot|revolution|washington/],
+    var M = [["longbow", /longbow/], ["valois", /valois/], ["redcoat", /british|red ?coat|english|king's|royal/], ["bluecoat", /french|napoleon|blue ?coat|grande/], ["prussian", /prussia|german|hessian/], ["union", /union|federal|yankee|civil war/], ["continental", /continental|patriot|revolution|washington/],
       ["roman", /roman|legion|caesar|centur/], ["hoplite", /greek|spart|athen|hoplite|phalanx|macedon/], ["norman", /norman|conqueror/], ["knight", /knight|crusad|medieval|chivalr/], ["samurai", /samurai|japan|shogun|daimyo/], ["saxon", /saxon|wessex|mercia|anglo/], ["viking", /viking|norse|dane/],
       ["mongol", /mongol|horde|steppe|khan|hun/], ["ottoman", /ottoman|turk|janissar|sultan/], ["musketeer", /musketeer|pike|tercio|cavalier|roundhead|thirty/], ["whitecoat", /austria|bourbon|white ?coat|spanish/], ["greencoat", /russia|tsar|rifle|jäger|jager/]];
     for (var i = 0; i < M.length; i++) if (M[i][1].test(t)) return M[i][0];
     return "redcoat";
   };
-  var ENEMY = { redcoat: "bluecoat", bluecoat: "redcoat", whitecoat: "prussian", greencoat: "bluecoat", prussian: "whitecoat", union: "greencoat", continental: "redcoat", musketeer: "whitecoat", roman: "viking", hoplite: "ottoman", knight: "ottoman", samurai: "mongol", viking: "saxon", saxon: "viking", norman: "saxon", mongol: "samurai", ottoman: "knight" };
+  var ENEMY = { redcoat: "bluecoat", bluecoat: "redcoat", whitecoat: "prussian", greencoat: "bluecoat", prussian: "whitecoat", union: "greencoat", continental: "redcoat", musketeer: "whitecoat", roman: "viking", hoplite: "ottoman", knight: "ottoman", samurai: "mongol", viking: "saxon", saxon: "viking", norman: "saxon", plantagenet: "valois", longbow: "valois", valois: "plantagenet", mongol: "samurai", ottoman: "knight" };
   S.enemyOf = function (id) { return ENEMY[id] || "bluecoat"; };
 
   // ───────────────────────── sky / time-of-day and terrain presets ─────────────────────────
@@ -2439,7 +2442,7 @@
     if (!(pose === "aim" || pose === "fire" || run)) s += armMk(shX - 1, shY, shX - 4 - backArmSwing, shY + 30, shade(coat, -0.25), armW);
     // body
     var bodyG = '<g transform="rotate(' + bodyLean + " 0 " + hipY + ')">';
-    var tails = !armour && F.hat !== "bork";
+    var tails = !armour && F.hat !== "bork" && !F.early; // medieval archers wear a short padded jack, no coat tails
     bodyG += mkPoly([[-9, -86], [9, -86], [8, -52], [tails ? 10 : 8, tails ? -38 : -46], [tails ? -10 : -8, tails ? -38 : -46], [-8, -52]], coat);
     bodyG += mkPoly([[-9, -86], [-2, -86], [-3, -50], [-9, -50]], shade(coat, -0.22));
     if (armour) {
@@ -2654,6 +2657,27 @@
    * layer, flags (count), officer, drummer, cavalry (true → horses), seed.
    * Returns { el, x, y, w, h, rect, faction, setPose, march, charge, volley, moveTo, at(t) }.
    */
+  /** Arrow volley for bow-armed factions (instead of gunsmoke): opts layer, x, y (launch point), facing, size, at, dist, n. */
+  S.arrowVolley = function (o) {
+    var a = cur(), L = a.layers[o.layer || "ground"]; if (!L) return;
+    var g = G(L.g, { class: "ph-arrows" }), r = rng("arrows" + o.at + o.x), n = o.n || 26, sz = o.size || u(60);
+    var dist = o.dist || a.ww * 0.42, fac = o.facing || 1, list = [];
+    for (var i = 0; i < n; i++) {
+      var el = sv("line", { stroke: "#2A1E14", "stroke-width": f2(Math.max(1.6, sz * 0.04)), "stroke-linecap": "round", opacity: "0" }, g);
+      list.push({ el: el, x0: o.x + (r() - 0.5) * sz * 2.4, y0: o.y - r() * sz * 0.3, d: dist * (0.8 + r() * 0.4), h: sz * (2.2 + r() * 1.4), t0: o.at + r() * 0.5, T: 1.1 + r() * 0.35, len: sz * 0.42 });
+    }
+    a.anims.push(function (t) {
+      for (var i = 0; i < list.length; i++) {
+        var A = list[i], p = (t - A.t0) / A.T;
+        if (p < 0 || p > 1) { A.el.setAttribute("opacity", "0"); continue; }
+        var x = A.x0 + fac * A.d * p, y = A.y0 - A.h * 4 * p * (1 - p);
+        var vx = fac * A.d, vy = -A.h * 4 * (1 - 2 * p), m = Math.sqrt(vx * vx + vy * vy) || 1;
+        A.el.setAttribute("x1", f1(x - vx / m * A.len)); A.el.setAttribute("y1", f1(y - vy / m * A.len));
+        A.el.setAttribute("x2", f1(x)); A.el.setAttribute("y2", f1(y));
+        A.el.setAttribute("opacity", (p < 0.08 ? p / 0.08 : p > 0.9 ? (1 - p) / 0.1 : 1).toFixed(2));
+      }
+    });
+  };
   S.army = function (opts) {
     opts = opts || {};
     var a = cur(), lname = opts.layer || "ground", L = a.layers[lname];
@@ -2721,6 +2745,8 @@
       army.setPose("aim", at - (o.lead || 0.9), at + 0.9);
       flashes.push({ at: at, roll: o.roll != null ? o.roll : 0.35 });
       var front = men.filter(function (m) { return m.rank === 0 && m.col >= 0; });
+      if (F.weapon !== "musket" && F.weapon !== "bow") { camApi.shake(at + 0.05, u(2), 0.3); return army; } // no gunsmoke before gunpowder
+      if (F.weapon === "bow") { var offB = army.at(at); S.arrowVolley({ layer: lname, x: army.x + offB.dx, y: army.y + offB.dy - size, facing: facing, size: size, at: at, n: 30 }); camApi.shake(at + 0.05, u(2), 0.3); return army; }
       var every = Math.max(1, Math.round(front.length / 7)), off0 = army.at(at);
       for (var i = 0; i < front.length; i += every) {
         var m = front[i];
@@ -3281,6 +3307,9 @@
       s += '<path d="M-11 -80 Q0 -84 11 -80 L10 -52 Q0 -49 -10 -52 Z" fill="' + G2.metal + '" opacity="0.95"/>';
       for (var b = 0; b < 5; b++) s += '<path d="M' + A2(-10.5, -76 + b * 6) + " q" + A2(10.5, -2) + " " + A2(21, 0) + '" fill="none" stroke="#4A4E52" stroke-width="1" opacity="0.8"/>';
       s += '<path d="M-11 -80 L-10 -52" fill="none" stroke="#FFE2A8" stroke-width="1.4" opacity="0.5"/>';
+    } else if (F.early) { // padded jack (medieval archer): quilting, a belt and one quiver strap; no crossbelts, buttons or shoulder wings
+      for (var qj = 0; qj < 5; qj++) s += mkLine(-10.5, -79 + qj * 6, 10.5, -79 + qj * 6, shade(coat, -0.25), 1, ' opacity="0.7"');
+      s += mkLine(-10, -52, 10, -52, "#3A2A1A", 3) + mkLine(-9, -82, 8, -56, "#5A4030", 2.4);
     } else {
       s += mkLine(-9, -80, 8, -54, "#F3ECD8", 3.6) + mkLine(9, -80, -8, -54, "#F3ECD8", 3.6) + mkLine(-9, -80, 8, -54, "#B8AE98", 0.8, ' opacity="0.6"'); // crossbelts
       s += '<path d="M-11 -86 Q0 -90 11 -86 L11 -80 Q0 -83 -11 -80 Z" fill="' + shade(coat, -0.35) + '"/>' + '<path d="M-9 -86 Q0 -89 9 -86 L9 -84 Q0 -87 -9 -84 Z" fill="' + trim + '"/>'; // collar
@@ -3387,6 +3416,8 @@
     var it = { el: g, heroes: heroes, x: xs[0] != null ? xs[0] : 0, size: size, facing: facing };
     it.volley = function (at) {
       fires.push(at);
+      if (fac(fid).weapon !== "musket" && fac(fid).weapon !== "bow") return it;
+      if (fac(fid).weapon === "bow") { heroes.forEach(function (h, i) { if (h.pose === "aim") S.arrowVolley({ layer: lname, x: h.x + facing * h.s * 40, y: h.y - h.s * 90, facing: facing, size: h.s * 60, at: at + i * 0.12, n: 6, dist: a.ww * 0.5 }); }); return it; }
       heroes.forEach(function (h, i) { if (h.pose === "aim") { var mx = h.x + facing * h.s * 70, my = h.y - h.s * 85; S.smoke({ layer: lname, x: mx, y: my, n: 12, size: h.s * 22, life: 3.8, at: at + i * 0.12, burst: true, stagger: 0.3, dir: [facing * u(70), -u(22)], wind: facing * u(14), opacity: 0.92, seed: "hv" + i + at }); } });
       camApi.shake(at + 0.05, u(6), 0.4);
       return it;

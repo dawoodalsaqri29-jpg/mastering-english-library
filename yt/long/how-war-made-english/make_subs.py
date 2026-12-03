@@ -1,9 +1,23 @@
 """Turn make_video.py's raw English subtitles into clean EN and AR files.
-usage: python3 make_subs.py ch03.json <raw .en.srt> <out prefix>  (reads <out prefix>.ar.json if present)
+usage: python3 make_subs.py ch0N.json <raw .en.srt> <out prefix>  (reads <out prefix>.ar.json if present)
 - spoken numbers become written numbers (the voice needs words, readers want digits)
 - long cues are wrapped into two lines; Arabic lines start with U+202B so mixed lines stay right-to-left"""
 import json, re, sys, os
-REP = [("the fifth of January, ten sixty six", "5 January 1066"), ("the twenty fifth of December, ten sixty six", "25 December 1066"),
+REP = [  # Part 4 (ch04): specific dates first, then bare years
+       ("the twenty sixth of August, thirteen forty six", "26 August 1346"), ("the twenty fifth of October, fourteen fifteen", "25 October 1415"),
+       ("twelve oh four", "1204"), ("twelve ninety five", "1295"), ("thirteen twenty eight", "1328"), ("thirteen thirty seven", "1337"),
+       ("fourteen fifty three", "1453"), ("A hundred and sixteen years", "116 years"), ("thirteen forty six", "1346"), ("thirteen forty seven", "1347"),
+       ("thirteen forty eight", "1348"), ("thirteen forty", "1340"), ("thirteen eighty five", "1385"), ("thirteen fifty six", "1356"),
+       ("thirteen sixty two", "1362"), ("thirteen ninety nine", "1399"), ("fourteen thirteen", "1413"), ("fourteen seventeen", "1417"),
+       ("fourteen twenty two", "1422"), ("fourteen twenty nine", "1429"), ("fourteen twenty", "1420"), ("fourteen thirty one", "1431"),
+       ("twelve fifty and fourteen hundred", "1250 and 1400"), ("thirteen hundreds", "1300s"), ("twelve hundreds", "1200s"),
+       ("eleven months", "11 months"), ("over two hundred years", "over 200 years"), ("three million", "3 million"), ("sixteen pounds", "£16"),
+       ("Six hundred years old", "600 years old"), ("a hundred and eighty years later", "180 years later"), ("another hundred and five years", "another 105 years"),
+       ("Edward the First", "Edward I"), ("Edward the Third", "Edward III"), ("Philip the Sixth", "Philip VI"), ("John the Second", "John II"),
+       ("Richard the Second", "Richard II"), ("Henry the Fourth", "Henry IV"), ("Henry the Fifth", "Henry V"), ("Henry the Sixth", "Henry VI"),
+       ("south west France", "south-west France"), ("English speaking", "English-speaking"),
+       # Part 3 (ch03)
+       ("the fifth of January, ten sixty six", "5 January 1066"), ("the twenty fifth of December, ten sixty six", "25 December 1066"),
        ("The fourteenth of October, ten sixty six", "14 October 1066"), ("the fifth of January", "5 January"),
        ("the twentieth of September", "20 September"), ("the twenty fifth of September", "25 September"), ("the twenty eighth of September", "28 September"),
        ("ten sixty six", "1066"), ("Ten sixty six", "1066"), ("ten forty two", "1042"), ("nine hundred and eleven", "911"), ("ten eighty six", "1086"),

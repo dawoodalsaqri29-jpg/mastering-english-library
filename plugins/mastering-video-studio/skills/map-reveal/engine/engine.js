@@ -2806,7 +2806,10 @@
     var stagger = opts.stagger != null ? opts.stagger : 0.07;
     var times = [];
     if (opts.sync && V.words && V.words.length) {
-      var after = at - 0.3;
+      // When the whole headline is spoken as one phrase shortly before `at`, start there (else "THE" in the first second matched a later "the");
+      // otherwise keep the old window, so a stray earlier word is never picked.
+      var phraseT = V.find(words.join(" ").replace(/\*/g, ""), Math.max(0, at - 1.5));
+      var after = phraseT != null && phraseT < at ? phraseT : at - 0.3;
       words.forEach(function (w) { var tt = V.find(w.replace(/\*/g, ""), after); if (tt == null) tt = (times.length ? times[times.length - 1] : at) + stagger; times.push(Math.max(at, tt - 0.12)); after = tt; });
     } else words.forEach(function (w, i) { times.push(at + i * stagger); });
     spans.forEach(function (sp, i) {
@@ -2922,7 +2925,7 @@
   S.fadeIn = function (at, dur) { var m = cur(), f = el("div.mr-fade", { parent: m.fx }); m.tl.fromTo(f, { opacity: 1 }, { opacity: 0 }, { at: cT(at || 0), dur: dur || 0.8, ease: "inOutSine" }); return f; };
   S.fadeOut = function (at, dur) { var m = cur(), f = el("div.mr-fade", { parent: m.fx }); m.tl.fromTo(f, { opacity: 0 }, { opacity: 1 }, { at: cT(at), dur: dur || 0.8, ease: "inOutSine" }); return f; };
   /** White flash (impact). */
-  S.flash = function (at, dur) { var m = cur(), f = el("div.mr-flash", { parent: m.fx }); m.tl.fromTo(f, { opacity: 0.9 }, { opacity: 0 }, { at: cT(at), dur: dur || 0.45, ease: "outCubic" }); return f; };
+  S.flash = function (at, dur) { var m = cur(), f = el("div.mr-flash", { parent: m.fx }); m.tl.set(f, { opacity: 0 }, 0); m.tl.fromTo(f, { opacity: 0.9 }, { opacity: 0 }, { at: cT(at), dur: dur || 0.45, ease: "outCubic" }); return f; }; // set first: a fromTo shows its start state before it begins, which left the whole scene white until the flash
 
   /**
    * Underground cross-section panel (HUD). opts: at, kind (gold|oil|water|lava|crystal|gas|diamond|fossil|cave|ore|iron|lithium|copper|uranium),
