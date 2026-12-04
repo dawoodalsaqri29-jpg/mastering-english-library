@@ -494,6 +494,53 @@
     "instagram": "",
     "tiktok": ""
    }
+  },
+  {
+   "id": "keeper-film",
+   "status": {
+    "youtube": "zernio 6b126ff12c9af432ecda5590 @2026-12-06T15:29Z",
+    "todo": "after publish: set thumbnail thumbs/keeper-thumbnail.png (commit 856fc7a) with posts_update_post_metadata"
+   }
+  },
+  {
+   "id": "keeper-flame",
+   "status": {
+    "youtube": "zernio 6b1273b8e1adc51ee5054904 @2026-12-07T16:00Z",
+    "media": "f438d826668495361e1d3d185265313394b53441/growth/out/short-keeper-flame.mp4",
+    "buffer": "pending slot"
+   }
+  },
+  {
+   "id": "keeper-gate",
+   "status": {
+    "youtube": "zernio 6b1273b9008cca26ca77fdbc @2026-12-08T16:00Z",
+    "media": "f438d826668495361e1d3d185265313394b53441/growth/out/short-keeper-gate.mp4",
+    "buffer": "pending slot"
+   }
+  },
+  {
+   "id": "keeper-marsh",
+   "status": {
+    "youtube": "zernio 6b1273ba2f7c8ef0f3cab1fa @2026-12-09T16:00Z",
+    "media": "f438d826668495361e1d3d185265313394b53441/growth/out/short-keeper-marsh.mp4",
+    "buffer": "pending slot"
+   }
+  },
+  {
+   "id": "c1-upgrade-1",
+   "status": {
+    "youtube": "zernio 6b11d35bb616db313b71ee98 @2026-12-04T15:59Z",
+    "media": "0d7f1cf3507045cd5a4d75ae63c50903ce15fcd4/growth/out/c1-upgrade-1.mp4",
+    "buffer": "pending slot"
+   }
+  },
+  {
+   "id": "c1-upgrade-2",
+   "status": {
+    "youtube": "zernio 6b11d5d704b83d27b019c47f @2026-12-05T15:59Z",
+    "media": "be43ef4b2e0099f45919b828d265d3999ad7be55/growth/out/c1-upgrade-2.mp4",
+    "buffer": "pending slot"
+   }
   }
  ]
 }
