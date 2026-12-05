@@ -541,6 +541,12 @@
     "media": "be43ef4b2e0099f45919b828d265d3999ad7be55/growth/out/c1-upgrade-2.mp4",
     "buffer": "pending slot"
    }
+  },
+  {
+   "id": "swap-1-busy",
+   "approved": true,
+   "status": "scheduled",
+   "note": "Swap the word #1 (plan day 1). IG reel 6b1483ea917a597feb5eb8b0 + TikTok cut 6b1483eb8f3fff7d728fa966 (Buffer, Dec 6 16:00/16:05 UTC), YouTube 6b1483ecfc8fa24372a7fd08 (Zernio, 16:30 UTC). Judge at 72h vs IG 190 / TT 120 / YT Stop Saying avg."
   }
  ]
 }
