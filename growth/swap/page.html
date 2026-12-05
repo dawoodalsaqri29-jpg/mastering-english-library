@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url("file:///home/claude/igpush/growth/fonts/Cairo%255Bslnt,wght%255D.ttf")}
+@font-face{font-family:Inter;src:url("file:///home/claude/igpush/growth/fonts/Inter%255Bopsz,wght%255D.ttf")}
+:root{--navy:#0a1330;--gold:#f5c542;--gold2:#ffdd7a;--red:#ff4d5e;--green:#3ee08a;--soft:#c9d3ea;--ink:#0a1330}
+*{box-sizing:border-box}
+html{zoom:2}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-family:Cairo;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(1000px 800px at 50% 35%,#1a2c66 0%,#0a1330 70%)}
+#dots{position:absolute;inset:-200px;background-image:url(dot.png);background-size:44px 44px;opacity:.7}
+#glow{position:absolute;left:140px;top:420px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,#f5c54233 0%,#f5c54200 65%)}
+.top{position:absolute;top:90px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center;direction:rtl}
+.badge{background:var(--gold);color:var(--ink);font:900 46px Cairo;padding:2px 34px 8px;border-radius:40px}
+.brand{font:700 26px Inter;color:var(--soft);letter-spacing:1px;direction:ltr}
+.prog{position:absolute;top:196px;left:60px;right:60px;height:10px;border-radius:10px;background:#ffffff1c;overflow:hidden}
+.prog i{display:block;height:100%;width:100%;background:var(--gold);transform-origin:left center;transform:scaleX(0)}
+.scene{position:absolute;inset:0}
+/* hook */
+#hook .l1{position:absolute;top:300px;width:100%;text-align:center;font:900 74px Cairo;direction:rtl;white-space:nowrap}
+.weakcard{position:absolute;left:90px;right:90px;background:#fff;border-radius:44px;padding:40px 0 54px;text-align:center}
+#hook .weakcard{top:480px}
+.weakcard .w{position:relative;display:inline-block;font:900 150px Inter;color:var(--ink);letter-spacing:-3px}
+.weakcard .st{position:absolute;left:-20px;right:-20px;top:52%;height:22px;background:var(--red);border-radius:12px;transform-origin:left center;transform:rotate(-4deg)}
+.weakcard .tag{position:absolute;top:-30px;right:40px;background:var(--red);color:#fff;font:900 40px Cairo;padding:0 28px 6px;border-radius:24px}
+#hook .arrow{position:absolute;top:830px;width:100%;text-align:center;font:900 140px Inter;color:var(--gold);line-height:1}
+#hook .qm{position:absolute;top:990px;left:390px;width:300px;height:300px;border-radius:50%;border:12px dashed var(--gold);display:flex;align-items:center;justify-content:center;font:900 200px Inter;color:var(--gold)}
+#hook .ring{position:absolute;top:1390px;left:440px;width:200px;height:200px}
+#hook .ring svg{width:200px;height:200px;transform:rotate(-90deg)}
+#hook .cnt{position:absolute;top:1390px;left:440px;width:200px;height:200px;display:flex;align-items:center;justify-content:center;font:900 110px Inter;color:#fff}
+#hook .sub{position:absolute;top:1640px;width:100%;text-align:center;font:800 62px Cairo;color:var(--gold2);direction:rtl;white-space:nowrap}
+/* items */
+#strip{position:absolute;top:250px;left:0;right:0;text-align:center;direction:ltr}
+#strip .sw{display:inline-block;position:relative;font:900 64px Inter;color:#8792ad}
+#strip .sw i{position:absolute;left:-8px;right:-8px;top:52%;height:9px;background:var(--red);border-radius:5px;transform:rotate(-4deg)}
+#strip .ar{display:inline-block;font:900 64px Inter;color:var(--gold);margin-left:24px}
+.item .meter{position:absolute;top:400px;left:190px;right:190px;display:flex;gap:14px;direction:ltr}
+.item .meter b{flex:1;height:22px;border-radius:11px;background:#ffffff22}
+.item .meter b.on{background:var(--green)}
+.item .ml{position:absolute;top:438px;left:190px;right:190px;display:flex;justify-content:space-between;font:800 34px Cairo;color:var(--soft);direction:rtl}
+.item .lvl{position:absolute;top:540px;left:50%;transform:translateX(-50%);border:5px solid var(--gold);color:var(--gold);font:900 48px Inter;padding:0 30px 4px;border-radius:28px}
+.item .big{position:absolute;top:650px;left:60px;right:60px;text-align:center;font:900 150px Inter;color:var(--green);letter-spacing:-3px;line-height:1.05;direction:ltr;white-space:nowrap}
+.item .mean{position:absolute;top:880px;left:60px;right:60px;text-align:center;font:900 76px Cairo;direction:rtl}
+.item .ex{position:absolute;top:1120px;left:60px;right:60px;background:#fff;color:var(--ink);border-radius:40px;padding:40px 46px 46px;font:800 64px Inter;line-height:1.25;direction:ltr;text-align:left}
+.item .ex .hl{color:#0f9f55;background:#3ee08a2e;border-radius:10px;padding:0 6px}
+.item .tr{position:absolute;left:60px;right:60px;text-align:center;font:800 56px Cairo;color:var(--soft);direction:rtl}
+.item .num{position:absolute;top:1740px;width:100%;text-align:center;font:900 48px Inter;color:var(--soft);direction:ltr}
+.item .num b{color:var(--gold)}
+.spark{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--gold)}
+/* cta */
+#cta .c1{position:absolute;top:470px;width:100%;text-align:center;font:900 104px Cairo;direction:rtl;white-space:nowrap}
+#cta .c2{position:absolute;top:650px;width:100%;text-align:center;font:800 64px Cairo;color:var(--soft);direction:rtl}
+#cta .card{position:absolute;top:930px;left:80px;right:80px;background:var(--gold);color:var(--ink);border-radius:44px;padding:46px 30px 54px;text-align:center;font:900 70px Cairo;direction:rtl;line-height:1.35}
+#cta .c3{position:absolute;top:1420px;width:100%;text-align:center;font:800 60px Cairo;direction:rtl}
+#cta .c3 b{color:var(--gold)}
+#cta .c4{position:absolute;top:1560px;width:100%;text-align:center;font:700 40px Inter;color:var(--soft)}
+</style>
+<script src="file:///home/claude/igpush/growth/tools/vendor/gsap.min.js"></script>
+</head><body>
+<div id="bg"></div><div id="dots"></div><div id="glow"></div>
+<div class="top"><span class="badge" id="badge"></span><span class="brand">MASTERING ENGLISH LIBRARY</span></div>
+<div class="prog"><i id="pbar"></i></div>
+<div class="scene" id="hook">
+  <div class="l1" id="hl1"></div>
+  <div class="weakcard"><span class="tag">ضعيفة</span><span class="w"><span id="hw"></span><i class="st"></i></span></div>
+  <div class="arrow">↓</div>
+  <div class="qm">?</div>
+  <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" stroke="#ffffff22" stroke-width="9" fill="none"/><circle id="rc" cx="50" cy="50" r="44" stroke="#f5c542" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0"/></svg></div>
+  <div class="cnt" id="cnt">3</div>
+  <div class="sub" id="hq"></div>
+</div>
+<div id="strip"><span class="sw"><span id="sw"></span><i></i></span><span class="ar">→</span></div>
+<div id="items"></div>
+<div class="scene" id="cta">
+  <div class="c1">أي وحدة بتستخدم؟</div>
+  <div class="c2">اكتبها في جملة بالتعليقات 👇</div>
+  <div class="card">أرسلها لربعك<br>اللي دايم يقول<br><span style="font-family:Inter">very busy</span> 😅</div>
+  <div class="c3">تابع… <b>الحلقة الجاية</b> بكلمة جديدة</div>
+  <div class="c4">Swap the word · Episode <span id="epn"></span></div>
+</div>
+<script>
+const D = __DATA__;
+document.getElementById('badge').textContent = 'بدّل الكلمة #' + D.n;
+document.getElementById('hl1').textContent = D.hook_ar;
+document.getElementById('hq').textContent = D.hook_q;
+document.getElementById('hw').textContent = D.weak;
+document.getElementById('sw').textContent = D.weak;
+document.getElementById('epn').textContent = D.n;
+if (D.tt) { document.querySelector('#cta .c1').textContent = 'كمّل الخمس كلها'; document.querySelector('#cta .c2').textContent = 'في الريل الكامل على انستقرام'; document.querySelector('#cta .card').innerHTML = 'تابع… كل يوم كلمة<br>تخلي إنجليزيك أقوى'; document.querySelector('#cta .c3').innerHTML = '<span style="font-family:Inter">@dawood_alsaqri</span>'; }
+const box = document.getElementById('items');
+D.items.forEach((it, k) => {
+  const s = document.createElement('div'); s.className = 'scene item'; s.id = 'it' + k;
+  const meter = Array.from({length: D.count}, (_, j) => `<b class="${j <= it.strength ? 'on' : ''}"></b>`).join('');
+  const re = new RegExp('(' + it.w.replace('my', '(?:my|our)').replace(/ /g, '\\s') + ')', 'i');
+  const ex = it.s.replace(re, '<span class="hl">$1</span>');
+  s.innerHTML = `<div class="meter">${meter}</div><div class="ml"><span>أقوى</span><span>عادية</span></div>
+    <div class="lvl">${it.lvl}</div><div class="big">${it.w}</div><div class="mean">${it.ar}</div>
+    <div class="ex">${ex}</div><div class="tr">${it.tr}</div><div class="num"><b>${k + 1}</b> / ${D.items.length}</div>`;
+  box.appendChild(s);
+});
+document.querySelectorAll('.item').forEach(sc => {
+  const big = sc.querySelector('.big'); let f = 150; while (big.scrollWidth > big.clientWidth && f > 70) { f -= 4; big.style.fontSize = f + 'px'; }
+  const ex = sc.querySelector('.ex'), tr = sc.querySelector('.tr'); tr.style.top = (ex.offsetTop + ex.offsetHeight + 40) + 'px';
+});
+gsap.set('.item,#cta,#strip', {autoAlpha: 0});
+const tl = gsap.timeline({paused: true});
+tl.to('#dots', {x: 44, y: 88, duration: D.total, ease: 'none'}, 0)
+  .to('#pbar', {scaleX: 1, duration: D.total, ease: 'none'}, 0)
+  .to('#glow', {scale: 1.25, duration: 1.2, yoyo: true, repeat: Math.ceil(D.total / 1.2), ease: 'sine.inOut'}, 0);
+// hook: everything readable at frame 0, motion on top
+const H1 = D.items[0].start;
+tl.fromTo('.weakcard .st', {scaleX: .75}, {scaleX: 1, duration: .3, ease: 'power3.out'}, 0.15)
+  .to('#hook .weakcard', {x: 14, duration: .05, repeat: 5, yoyo: true}, 0.5)
+  .to('#hook .qm', {scale: 1.08, duration: .5, yoyo: true, repeat: 5, ease: 'sine.inOut'}, 0)
+  .to('#hook .arrow', {y: 24, duration: .4, yoyo: true, repeat: 7, ease: 'sine.inOut'}, 0)
+  .fromTo('#rc', {attr: {'stroke-dashoffset': 0}}, {attr: {'stroke-dashoffset': 276.5}, duration: H1 - .25, ease: 'none'}, 0.1);
+[[H1 * .33, '2'], [H1 * .66, '1'], [H1 - .3, '0']].forEach(([t, v]) => tl.call(function(x){document.getElementById('cnt').textContent = x}, [v], t).fromTo('#cnt', {scale: 1.5}, {scale: 1, duration: .25, immediateRender: false}, t));
+tl.call(function(){document.getElementById('cnt').textContent = '3'}, [], 0.01);
+tl.to('#hook', {autoAlpha: 0, scale: .9, duration: .25, ease: 'power2.in'}, H1 - .25)
+  .to('#strip', {autoAlpha: 1, duration: .2}, H1 - .05).from('#strip', {y: -40, duration: .3}, H1 - .05);
+D.items.forEach((it, k) => {
+  const S = '#it' + k;
+  tl.set(S, {autoAlpha: 1}, it.start)
+    .from(S + ' .meter b', {scaleX: 0, duration: .25, stagger: .05}, it.start)
+    .from(S + ' .lvl', {scale: 0, duration: .3, ease: 'back.out(3)'}, it.start + .05)
+    .from(S + ' .big', {scale: 2.2, autoAlpha: 0, duration: .35, ease: 'expo.out'}, it.word_t)
+    .from(S + ' .mean', {y: 50, autoAlpha: 0, duration: .3, ease: 'back.out(2)'}, it.word_t + .25)
+    .from(S + ' .ex', {x: 1100, duration: .35, ease: 'back.out(1.3)'}, it.sent_t - .2)
+    .from(S + ' .tr', {autoAlpha: 0, y: 30, duration: .3}, it.sent_t + .2)
+    .from(S + ' .num', {autoAlpha: 0, duration: .2}, it.start)
+    .to(S + ' .meter b.on:last-of-type', {}, it.start);
+  const on = document.querySelectorAll(S + ' .meter b.on'); const last = on[on.length - 1];
+  tl.to(last, {scaleY: 1.8, duration: .15, yoyo: true, repeat: 3}, it.word_t + .05);
+  const sc = document.querySelector(S);
+  for (let j = 0; j < 10; j++) {
+    const sp = document.createElement('div'); sp.className = 'spark'; sc.appendChild(sp);
+    gsap.set(sp, {left: 531, top: 720, autoAlpha: 0}); const a = j / 10 * Math.PI * 2;
+    tl.to(sp, {autoAlpha: 1, duration: .01}, it.word_t + .05).to(sp, {x: Math.cos(a) * 420, y: Math.sin(a) * 170, scale: .2, autoAlpha: 0, duration: .6, ease: 'power2.out'}, it.word_t + .06);
+  }
+  tl.to(S, {autoAlpha: 0, x: -200, duration: .25, ease: 'power2.in'}, it.end - .25);
+});
+tl.to('#strip', {autoAlpha: 0, duration: .2}, D.cta - .2)
+  .set('#cta', {autoAlpha: 1}, D.cta)
+  .from('#cta .c1', {scale: .4, autoAlpha: 0, duration: .45, ease: 'back.out(2.2)'}, D.cta)
+  .from('#cta .c2', {y: 40, autoAlpha: 0, duration: .35}, D.cta + .5)
+  .from('#cta .card', {scale: 0, duration: .5, ease: 'elastic.out(1,.6)'}, D.cta + 1.0)
+  .from('#cta .c3', {autoAlpha: 0, y: 30, duration: .4}, D.cta + 1.6)
+  .from('#cta .c4', {autoAlpha: 0, duration: .4}, D.cta + 1.9);
+tl.progress(1).progress(0);
+window.TL = tl;
+</script></body></html>
