@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url("file:///home/claude/igpush/growth/fonts/Cairo%255Bslnt,wght%255D.ttf")}
+@font-face{font-family:Inter;src:url("file:///home/claude/igpush/growth/fonts/Inter%255Bopsz,wght%255D.ttf")}
+:root{--navy:#0a1330;--gold:#f5c542;--gold2:#ffdd7a;--red:#ff4d5e;--green:#3ee08a;--soft:#c9d3ea;--ink:#0a1330}
+*{box-sizing:border-box}
+html{zoom:2}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-family:Cairo;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(1000px 800px at 50% 40%,#1a2c66 0%,#0a1330 70%)}
+#dots{position:absolute;inset:-200px;background-image:url(dot.png);background-size:44px 44px;opacity:.6}
+.top{position:absolute;top:90px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center;direction:rtl}
+.badge{background:var(--gold);color:var(--ink);font:900 46px Cairo;padding:2px 34px 8px;border-radius:40px}
+.brand{font:700 26px Inter;color:var(--soft);letter-spacing:1px;direction:ltr}
+.prog{position:absolute;top:196px;left:60px;right:60px;height:10px;border-radius:10px;background:#ffffff1c;overflow:hidden}
+.prog i{display:block;height:100%;width:100%;background:var(--gold);transform-origin:left center;transform:scaleX(0)}
+#cam{position:absolute;inset:0;transform-origin:540px 900px}
+.h1{position:absolute;top:290px;width:100%;text-align:center;font:900 92px Cairo;direction:rtl}
+.h1 b{color:var(--red)}
+.h2{position:absolute;top:420px;width:100%;text-align:center;font:800 60px Cairo;color:var(--gold2);direction:rtl}
+.card{position:absolute;left:80px;right:80px;height:230px;background:#fff;border-radius:40px;color:var(--ink);display:flex;align-items:center;padding:0 40px;direction:ltr}
+.card .k{flex:0 0 96px;height:96px;border-radius:28px;background:var(--navy);color:var(--gold);font:900 60px Inter;display:flex;align-items:center;justify-content:center;margin-right:34px}
+.card .t{font:900 66px Inter;line-height:1.1;letter-spacing:-1px}
+.card .mark{position:absolute;right:30px;top:50%;margin-top:-60px;width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 78px Inter;color:#fff;opacity:0}
+#cA{top:600px} #cB{top:880px}
+#cA .mark{background:var(--red)} #cB .mark{background:var(--green)}
+.card .st{position:absolute;left:150px;right:180px;top:50%;height:16px;margin-top:-8px;background:var(--red);border-radius:8px;transform:scaleX(0);transform-origin:left center}
+.ring{position:absolute;top:1200px;left:450px;width:180px;height:180px}
+.ring svg{width:180px;height:180px;transform:rotate(-90deg)}
+.cnt{position:absolute;top:1200px;left:450px;width:180px;height:180px;display:flex;align-items:center;justify-content:center;font:900 96px Inter}
+/* explain */
+#ex{position:absolute;inset:0;visibility:hidden}
+.lane{position:absolute;left:70px;right:70px;height:330px;border-radius:40px;background:#ffffff10;border:3px solid #ffffff22}
+#l1{top:290px} #l2{top:660px}
+.who{position:absolute;top:70px;width:170px;text-align:center;font:900 46px Cairo;direction:rtl}
+.who i{display:block;margin:0 auto 10px;width:96px;height:96px;border-radius:50%;background:var(--soft)}
+.who.me{right:40px} .who.you{left:40px}
+.who.me i{background:var(--gold)}
+.verb{position:absolute;top:40px;left:0;right:0;text-align:center;font:900 86px Inter;direction:ltr}
+.verb small{display:block;font:800 52px Cairo;color:var(--gold2);direction:rtl}
+.pen{position:absolute;top:248px;width:200px;height:36px}
+.arrow{position:absolute;top:290px;left:230px;right:230px;height:8px;border-radius:4px;background:#ffffff44}
+.sent{position:absolute;left:70px;right:70px;background:#fff;color:var(--ink);border-radius:36px;padding:34px 40px 40px;font:800 62px Inter;direction:ltr;line-height:1.25}
+.sent .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:4px}
+.sent .w span{display:inline-block}
+.sent .hl{color:#0f9f55}
+#p2{transform:scaleX(-1)} #s1{top:1040px} #s2{top:1260px}
+#sum{position:absolute;top:1500px;left:0;right:0;text-align:center;font:900 84px Inter;color:var(--gold);direction:ltr}
+/* cta */
+#cta{position:absolute;inset:0;visibility:hidden}
+#cta .c1{position:absolute;top:500px;width:100%;text-align:center;font:900 100px Cairo;direction:rtl}
+#cta .c2{position:absolute;top:680px;width:100%;text-align:center;font:800 62px Cairo;color:var(--soft);direction:rtl}
+#cta .card2{position:absolute;top:900px;left:80px;right:80px;background:var(--gold);color:var(--ink);border-radius:44px;padding:46px 30px 54px;text-align:center;font:900 70px Cairo;direction:rtl;line-height:1.35}
+#cta .c4{position:absolute;top:1400px;width:100%;text-align:center;font:700 40px Inter;color:var(--soft)}
+</style>
+<script src="file:///home/claude/igpush/growth/tools/vendor/gsap.min.js"></script>
+</head><body>
+<div id="bg"></div><div id="dots"></div>
+<div class="top"><span class="badge">اختار الصح #1</span><span class="brand">MASTERING ENGLISH LIBRARY</span></div>
+<div class="prog"><i id="pbar"></i></div>
+<div id="cam">
+ <div id="q">
+  <div class="h1">وحدة <b>غلط</b> ❌</div>
+  <div class="h2">أي وحدة؟ قرر قبل العداد</div>
+  <div class="card" id="cA"><span class="k">A</span><span class="t">Borrow me your pen?</span><i class="st"></i><span class="mark">✗</span></div>
+  <div class="card" id="cB"><span class="k">B</span><span class="t">Lend me your pen?</span><span class="mark">✓</span></div>
+  <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" stroke="#ffffff22" stroke-width="9" fill="none"/><circle id="rc" cx="50" cy="50" r="44" stroke="#f5c542" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0"/></svg></div>
+  <div class="cnt" id="cnt">5</div>
+ </div>
+ <div id="ex">
+  <div class="lane" id="l1"><div class="verb">borrow<small>تاخذ</small></div><div class="who you"><i></i>هو</div><div class="who me"><i></i>أنا</div><div class="arrow"></div>
+   <svg class="pen" id="p1" viewBox="0 0 170 30"><rect x="10" y="7" width="130" height="16" rx="6" fill="#f5c542"/><path d="M140 7 L165 15 L140 23Z" fill="#fff"/><rect x="18" y="4" width="10" height="22" rx="3" fill="#0a1330"/></svg></div>
+  <div class="lane" id="l2"><div class="verb">lend<small>تعطي</small></div><div class="who you"><i></i>هو</div><div class="who me"><i></i>أنا</div><div class="arrow"></div>
+   <svg class="pen" id="p2" viewBox="0 0 170 30"><rect x="10" y="7" width="130" height="16" rx="6" fill="#f5c542"/><path d="M140 7 L165 15 L140 23Z" fill="#fff"/><rect x="18" y="4" width="10" height="22" rx="3" fill="#0a1330"/></svg></div>
+  <div class="sent" id="s1"></div>
+  <div class="sent" id="s2"></div>
+  <div id="sum">I borrow. You lend.</div>
+ </div>
+</div>
+<div id="cta">
+  <div class="c1">اكتب جملتك 👇</div>
+  <div class="c2">فيها borrow أو lend</div>
+  <div class="card2">أرسلها لربعك<br>اللي دايم يقول<br><span style="font-family:Inter;direction:ltr;unicode-bidi:isolate">“borrow me”</span> 😅</div>
+  <div class="c4">Pick the right one · Episode 1</div>
+</div>
+<script>
+const D = __DATA__;
+function words(el, txt, hl){ el.innerHTML = txt.split(' ').map(w => `<span class="w"><span class="${hl.some(h => w.toLowerCase().startsWith(h)) ? 'hl' : ''}">${w}</span></span>`).join(' '); }
+words(document.getElementById('s1'), 'Can I borrow your pen?', ['borrow']);
+words(document.getElementById('s2'), 'Can you lend me your pen?', ['lend']);
+const tl = gsap.timeline({paused: true});
+const R = D.reveal, X = D.explain[0];
+tl.to('#dots', {x: 44, y: 88, duration: D.total, ease: 'none'}, 0)
+  .to('#pbar', {scaleX: 1, duration: D.total, ease: 'none'}, 0);
+// question: everything readable at frame 0; one focal point at a time (push in on the card being read)
+tl.fromTo('#rc', {attr: {'stroke-dashoffset': 0}}, {attr: {'stroke-dashoffset': 276.5}, duration: R - 0.15, ease: 'none'}, 0.15);
+const steps = 5; for (let i = 1; i <= steps; i++) { const t = 0.15 + (R - 0.15) * i / steps; tl.call(v => {document.getElementById('cnt').textContent = v}, [String(steps - i)], t).fromTo('#cnt', {scale: 1.4}, {scale: 1, duration: .25, ease: 'back.out(3)', immediateRender: false}, t); }
+tl.call(() => {document.getElementById('cnt').textContent = '5'}, [], 0.01);
+tl.to('#cA', {scale: 1.06, duration: .3, ease: 'back.out(2)'}, D.A[0]).to('#cA', {scale: 1, duration: .3}, D.A[1])
+  .to('#cB', {scale: 1.06, duration: .3, ease: 'back.out(2)'}, D.B[0]).to('#cB', {scale: 1, duration: .3}, D.B[1]);
+// reveal: A is struck and shaken, B pops green
+tl.to('#cA .st', {scaleX: 1, duration: .25, ease: 'power3.out'}, R)
+  .to('#cA', {x: 18, duration: .05, repeat: 5, yoyo: true}, R)
+  .to('#cA', {opacity: .45, duration: .3}, R + .3)
+  .fromTo('#cA .mark', {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .3, ease: 'back.out(3)'}, R)
+  .fromTo('#cB .mark', {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .35, ease: 'back.out(3)'}, R + .35)
+  .to('#cB', {scale: 1.08, boxShadow: '0 0 0 10px #3ee08a', duration: .35, ease: 'back.out(2)'}, R + .35)
+  .to('#cam', {scale: 1.08, duration: .6, ease: 'power2.out'}, R + .3)
+  .to('.ring,.cnt', {opacity: 0, duration: .2}, R);
+// explanation: one continuous take, cards slide up and lanes come in; the pen moves to show the meaning
+tl.to('#cam', {scale: 1, duration: .4, ease: 'power2.inOut'}, X - .45)
+  .to('#q', {y: -600, opacity: 0, duration: .3, ease: 'power3.in'}, X - .5)
+  .set('#ex', {visibility: 'visible'}, X - .15)
+  .from('#l1', {y: 300, opacity: 0, duration: .45, ease: 'back.out(1.6)'}, X - .15)
+  .from('#l2', {y: 300, opacity: 0, duration: .45, ease: 'back.out(1.6)'}, X + .05);
+const ED = D.explain[1] - X;
+// borrow: pen travels from "him" (left) to "me" (right); lend: from me to him
+tl.fromTo('#p1', {left: 215}, {left: 525, duration: .9, ease: 'power2.inOut'}, X + ED * .3)
+  .fromTo('#p2', {left: 525}, {left: 215, duration: .9, ease: 'power2.inOut'}, X + ED * .62)
+  .to('#l1', {borderColor: '#f5c542', duration: .2}, X + ED * .28).to('#l1', {borderColor: '#ffffff22', duration: .2}, X + ED * .6)
+  .to('#l2', {borderColor: '#f5c542', duration: .2}, X + ED * .6);
+// example sentences: words rise out of a mask line, timed to the voice
+[['#s1', D.ex1], ['#s2', D.ex2]].forEach(([s, w]) => {
+  tl.from(s, {y: 60, opacity: 0, duration: .3, ease: 'power2.out'}, w[0] - .15)
+    .from(s + ' .w > span', {yPercent: 110, duration: .35, ease: 'back.out(1.4)', stagger: (w[1] - w[0]) * .7 / 6}, w[0]);
+});
+tl.from('#sum', {scale: .3, opacity: 0, duration: .45, ease: 'back.out(2.4)'}, D.sum[0]);
+// CTA
+tl.to('#cam', {opacity: 0, y: -80, duration: .3}, D.cta - .3)
+  .set('#cta', {visibility: 'visible'}, D.cta)
+  .from('#cta .c1', {scale: .4, opacity: 0, duration: .45, ease: 'back.out(2.2)'}, D.cta)
+  .from('#cta .c2', {y: 40, opacity: 0, duration: .35}, D.cta + .45)
+  .from('#cta .card2', {scale: 0, duration: .5, ease: 'back.out(1.8)'}, D.cta + .9)
+  .from('#cta .c4', {opacity: 0, duration: .4}, D.cta + 1.4);
+tl.progress(1).progress(0);
+window.TL = tl;
+</script></body></html>
