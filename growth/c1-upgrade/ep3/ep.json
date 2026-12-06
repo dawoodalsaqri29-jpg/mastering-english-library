@@ -1,0 +1,12 @@
+{"items": [
+ {"plain": "He talks too much.", "c1": "He's rather long-winded.", "weak": ["talks", "too", "much"], "good": ["long-winded."],
+  "exp_ar": "يطوّل بالكلام لين تمل", "rule": ["talks too much", "long-winded"], "note": ["من كتاب:", "Mastering Synonyms"], "tr": "يطوّل بالكلام وايد."},
+ {"plain": "I was very surprised.", "c1": "I was completely taken aback.", "weak": ["very", "surprised"], "good": ["taken", "aback."],
+  "exp_ar": "انصدمت لين وقفت مكاني", "rule": ["very surprised", "taken aback"], "note": ["من كتاب:", "Mastering Synonyms"], "tr": "انصدمت صدق."},
+ {"plain": "Let's stop working for today.", "c1": "Let's call it a day.", "weak": ["stop", "working", "for", "today"], "good": ["call", "it", "a", "day."],
+  "exp_ar": "خلاص… يكفي شغل اليوم", "rule": ["stop for today", "call it a day"], "note": ["من قائمة:", "Everyday Informal English"], "tr": "يلا نكتفي لليوم."},
+ {"plain": "This phone is very expensive.", "c1": "This phone costs an arm and a leg.", "weak": ["very", "expensive"], "good": ["costs", "an", "arm", "and", "a", "leg."],
+  "exp_ar": "غالي لدرجة تبيع يدك ورجلك", "rule": ["very expensive", "costs an arm and a leg"], "note": ["من قائمة:", "Everyday Informal English"], "tr": "هالتلفون غالي حيل."},
+ {"plain": "He was scared and changed his mind.", "c1": "He got cold feet.", "weak": ["scared", "changed", "his", "mind"], "good": ["got", "cold", "feet."],
+  "exp_ar": "خاف في آخر لحظة وتراجع", "rule": ["got scared and backed out", "got cold feet"], "note": ["من قائمة:", "Everyday Informal English"], "tr": "خاف وتراجع في آخر لحظة."}
+]}
