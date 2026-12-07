@@ -14,7 +14,7 @@ fs.mkdirSync('frames', {recursive: true});
 const N = times ? times.length : Number(process.env.END || Math.round(total * FPS));
 for (let f = (times ? 0 : Number(process.env.START || 0)); f < N; f++) {
   const t = times ? times[f] : f / FPS;
-  await p.evaluate(t => { window.TL.seek(t, false); }, t);
+  await p.evaluate(async t => { window.TL.seek(t, false); await window.BG(t); }, t);
   await p.screenshot({path: times ? `prev_${f}.jpg` : `frames/${String(f).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 92});
   if (!times && f % 150 === 0) console.log('frame', f, '/', N);
 }

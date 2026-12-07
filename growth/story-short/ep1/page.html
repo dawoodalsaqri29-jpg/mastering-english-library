@@ -30,7 +30,7 @@ body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-fa
 #burst svg{position:absolute;inset:0}
 #burst div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 82px Inter;color:var(--red);letter-spacing:-1px;padding-bottom:6px}
 /* bean jar */
-#jar{position:absolute;left:520px;top:1150px;width:230px;height:260px;transform-origin:85% 100%;opacity:0}
+#jar{position:absolute;left:20px;top:1180px;width:230px;height:260px;transform-origin:85% 100%;opacity:0}
 .bean{position:absolute;left:0;top:0;width:34px;height:22px;border-radius:50%;background:radial-gradient(ellipse at 35% 30%,#c97a43,#7a3a17 70%);border:2px solid #4a210b;opacity:0}
 /* phrase card */
 #phrase{position:absolute;top:150px;left:60px;right:60px;background:var(--cream);color:var(--ink);border-radius:46px;padding:34px 40px 40px;text-align:center;opacity:0;box-shadow:0 18px 0 #0005}
@@ -54,9 +54,9 @@ body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-fa
 #cta .c2{font:900 58px Cairo;margin-top:12px}
 #cta .c3{font:700 36px Inter;direction:ltr;margin-top:14px;opacity:.75}
 </style></head><body>
-<div class="sc" id="s1"><img src="img/s1.png"></div>
-<div class="sc" id="s2"><img src="img/s2.png"></div>
-<div class="sc" id="s3"><img src="img/s3.png"></div>
+<div class="sc" id="s1"><img id="bg1" src="clips/c1/0001.jpg"></div>
+<div class="sc" id="s2"><img id="bg2" src="clips/c2/0001.jpg"></div>
+<div class="sc" id="s3"><img id="bg3" src="clips/c3/0001.jpg"></div>
 <div id="dim"></div><div id="vig"></div>
 
 <div id="burst"><svg viewBox="0 0 520 260"><polygon fill="#fff6e6" stroke="#1a1208" stroke-width="8" stroke-linejoin="round" points="260,8 300,62 372,22 370,86 470,70 420,124 512,150 418,170 458,236 368,200 330,254 286,200 214,250 196,192 96,232 126,170 10,150 110,118 54,56 160,80 170,14 222,66"/></svg><div>SURPRISE!</div></div>
@@ -86,6 +86,21 @@ body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-fa
 <script>
 const D = __DATA__;
 const tl = gsap.timeline({paused: true}); window.TL = tl;
+const SEG = [
+  ['bg1', 'c1', 0, D.dad, 0, D.dad],
+  ['bg2', 'c2', D.dad, D.freeze, 0, 4.2],
+  ['bg2', 'c2', D.freeze, D.freeze + .35, 4.2, .5],
+  ['bg2', 'c2', D.freeze + .35, D.hug, .5, .5],
+  ['bg3', 'c3', D.hug, D.cta, 0, D.cta - D.hug],
+  ['bg1', 'c1', D.cta, D.total - .45, 0, D.total - .45 - D.cta],
+  ['bg1', 'c1', D.total - .45, D.total + 1, D.total - .45 - D.cta, 0]];
+window.BG = t => {
+  const s = SEG.find(s => t >= s[2] && t < s[3]) || SEG[SEG.length - 1];
+  const k = Math.min(1, Math.max(0, (t - s[2]) / (s[3] - s[2]))), ct = s[4] + (s[5] - s[4]) * k;
+  const im = document.getElementById(s[0]), src = `clips/${s[1]}/${String(Math.min(121, Math.round(ct * 24) + 1)).padStart(4, '0')}.jpg`;
+  if (im.getAttribute('src') === src) return Promise.resolve();
+  im.setAttribute('src', src); return im.decode().catch(() => {});
+};
 // camera helper: put image point (px,py) at screen point (qx,qy) with scale s, clamped so the picture always covers the frame
 function cam(px, py, s, qx = 540, qy = 900) {
   let x = qx - px * s, y = qy - py * s;
@@ -101,7 +116,7 @@ tl.to('#s1', {x: '+=10', duration: .04, repeat: 3, yoyo: true}, D.knock).to('#s1
 tl.to('#hook', {scale: .6, opacity: 0, duration: .3, ease: 'power2.in'}, D.dad - .3).to('#pill', {opacity: 1, duration: .25}, D.dad - .05);
 // 2. father in the doorway
 hide('#s1', D.dad); show('#s2', D.dad);
-tl.fromTo('#s2', cam(832, 600, 2.0, 540, 820), {...cam(832, 600, 2.15, 540, 820), duration: D.boy[0] - D.dad, ease: 'none'}, D.dad);
+tl.fromTo('#s2', cam(800, 450, 1.9, 540, 760), {...cam(800, 450, 2.0, 540, 760), duration: D.boy[0] - D.dad, ease: 'none'}, D.dad);
 // boy runs in: pull out to the whole room
 tl.to('#s2', {...cam(540, 870, 1.12), duration: .7, ease: 'power2.inOut'}, D.boy[0])
   .to('#s2', {...cam(540, 830, 1.2), duration: D.boy[1] - D.boy[0] - .7, ease: 'none'}, D.boy[0] + .7);
@@ -113,7 +128,7 @@ tl.fromTo('#burst', {opacity: 0, scale: .2}, {opacity: 1, scale: 1, duration: .2
 // 3. freeze on the boy + the bean jar tips over
 tl.to('#pill', {opacity: 0, duration: .2}, D.freeze)
   .fromTo('#flash', {opacity: .85}, {opacity: 0, duration: .35, immediateRender: false}, D.freeze)
-  .to('#s2', {...cam(540, 806, 1.7, 540, 780), duration: .35, ease: 'power3.out'}, D.freeze)
+  .to('#s2', {...cam(626, 768, 1.7, 540, 760), duration: .35, ease: 'power3.out'}, D.freeze)
   .to('#s2', {filter: 'saturate(.75) brightness(.9)', duration: .3}, D.freeze)
   .to('#vig', {opacity: 1, duration: .3}, D.freeze)
   .fromTo('#jar', {opacity: 0, y: 80, rotation: 0}, {opacity: 1, y: 0, duration: .2, ease: 'back.out(2)'}, D.freeze + .05)
@@ -121,7 +136,7 @@ tl.to('#pill', {opacity: 0, duration: .2}, D.freeze)
 const beans = document.getElementById('beans'); let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 for (let i = 0; i < 26; i++) {
   const b = document.createElement('div'); b.className = 'bean'; beans.appendChild(b);
-  const x0 = 930 + rnd() * 40, y0 = 1330 + rnd() * 50, x1 = 700 + rnd() * 340, y1 = 1480 + rnd() * 240, t0 = D.freeze + .35 + rnd() * .35;
+  const x0 = 440 + rnd() * 50, y0 = 1440 + rnd() * 50, x1 = 420 + rnd() * 480, y1 = 1580 + rnd() * 200, t0 = D.freeze + .35 + rnd() * .35;
   tl.set(b, {x: x0, y: y0, rotation: rnd() * 360, opacity: 1}, t0)
     .to(b, {x: x1, duration: .55, ease: 'power1.out'}, t0)
     .to(b, {y: y1, rotation: '+=' + (200 + rnd() * 300), duration: .55, ease: 'bounce.out'}, t0);
