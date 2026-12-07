@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url("file:///home/claude/igpush/growth/fonts/Cairo%255Bslnt,wght%255D.ttf")}
+@font-face{font-family:Inter;src:url("file:///home/claude/igpush/growth/fonts/Inter%255Bopsz,wght%255D.ttf")}
+:root{--navy:#0b1530;--navy2:#13224a;--amber:#ffc21a;--ink:#0b1530;--soft:#cfd8ea}
+*{box-sizing:border-box}
+html{zoom:2}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-family:Cairo;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(900px 700px at 50% 30%,#1c3270 0%,#0b1530 65%)}
+#dots{position:absolute;inset:-200px;background-image:url(dot.png);background-size:44px 44px}
+.top{position:absolute;top:90px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center;direction:rtl}
+.badge{background:var(--amber);color:var(--ink);font:900 46px Cairo;padding:2px 34px 6px;border-radius:40px}
+.brand{font:700 30px Inter;color:var(--soft);letter-spacing:1px;direction:ltr}
+.prog{position:absolute;top:200px;left:60px;right:60px;height:10px;border-radius:10px;background:#ffffff1c;overflow:hidden}
+.prog i{display:block;height:100%;width:100%;background:var(--amber);transform-origin:left center;transform:scaleX(0)}
+.scene{position:absolute;inset:0}
+/* hook */
+#hook .n{position:absolute;top:430px;width:100%;text-align:center;font:900 520px Inter;color:var(--amber);line-height:1;text-shadow:0 20px 0 #050b1d}
+#hook .l1{position:absolute;top:1000px;width:100%;text-align:center;font:900 96px Cairo;direction:rtl;white-space:nowrap}
+#hook .l2{position:absolute;top:1220px;width:100%;text-align:center;direction:rtl}
+#hook .stamp{display:inline-block;font:900 150px Cairo;color:var(--ink);background:var(--amber);padding:0 60px 20px;border-radius:30px;transform:rotate(-4deg)}
+#hook .sub{position:absolute;top:1600px;width:100%;text-align:center;font:700 52px Cairo;color:var(--soft);direction:rtl}
+/* item */
+.num{position:absolute;top:270px;width:100%;text-align:center;font:900 64px Inter;color:var(--soft)}
+.num b{color:var(--amber);font-size:96px}
+.q{position:absolute;top:400px;right:70px;font:800 52px Cairo;color:var(--soft);direction:rtl}
+.q2{position:absolute;right:70px;font:800 52px Cairo;color:var(--amber);direction:rtl}
+.lvl{position:absolute;top:-34px;left:40px;background:var(--ink);color:var(--amber);font:900 40px Inter;padding:2px 22px;border-radius:20px;border:4px solid var(--amber)}
+.bad.on{text-decoration:underline dotted #8a96b3;text-decoration-thickness:6px;text-underline-offset:12px}
+.bub{position:absolute;left:60px;right:60px;border-radius:44px;padding:40px 50px 48px;font:800 76px Inter;line-height:1.25;direction:ltr}
+.wrong{top:500px;background:#ffffff;color:var(--ink);border-bottom-left-radius:10px}
+.right{top:1330px;background:var(--amber);color:var(--ink);border-bottom-right-radius:10px}
+.bub .w{display:inline-block;position:relative;margin-right:20px}
+.bad .st{position:absolute;left:-8px;right:-8px;top:50%;height:12px;margin-top:-6px;background:#e8433a;border-radius:8px;transform:scaleX(0);transform-origin:left center}
+.good{background:var(--ink);color:var(--amber);border-radius:14px;padding:0 12px}
+.mark{position:absolute;top:-56px;width:112px;height:112px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px #0007}
+.wrong .mark{left:30px;background:#7d89a6}
+.right .mark{right:30px;background:#1fbf6a}
+.mark svg{width:62px;height:62px}
+.exp{position:absolute;top:920px;left:60px;right:60px;background:var(--navy2);border:4px solid #ffffff22;border-radius:40px;padding:34px 44px;text-align:center}
+.exp .ar{font:900 60px Cairo;direction:rtl;line-height:1.3}
+.rule{margin-top:18px;display:flex;justify-content:center;align-items:center;gap:26px;direction:ltr;font:800 54px Inter}
+.rule span{white-space:nowrap}
+.rule .x{color:#ff8f88;text-decoration:line-through;text-decoration-thickness:6px}
+.rule .ok{color:var(--amber)}
+.rule .ar2{font:900 54px Cairo}
+.note{margin-top:14px;font:700 40px Cairo;color:var(--soft);direction:rtl}
+.note .en{font:700 40px Inter;color:#fff;direction:ltr;unicode-bidi:isolate}
+.tr{position:absolute;top:1640px;left:60px;right:60px;text-align:center;font:800 58px Cairo;color:var(--soft);direction:rtl}
+.spark{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--amber)}
+/* cta */
+#cta .c1{position:absolute;top:520px;width:100%;text-align:center;font:900 100px Cairo;direction:rtl;white-space:nowrap}
+#cta .c2{position:absolute;top:720px;width:100%;text-align:center;font:800 70px Cairo;color:var(--soft);direction:rtl}
+#cta .card{position:absolute;top:1040px;left:90px;right:90px;background:var(--amber);color:var(--ink);border-radius:44px;padding:44px;text-align:center;font:900 76px Cairo;direction:rtl}
+#cta .c3{position:absolute;top:1430px;width:100%;text-align:center;font:800 56px Cairo;direction:rtl;line-height:1.5}
+#cta .c3 b{color:var(--amber)}
+</style>
+<script src="file:///home/claude/igpush/growth/tools/vendor/gsap.min.js"></script>
+</head><body>
+<div id="bg"></div><div id="dots"></div>
+<div class="top"><span class="badge">مستوى C1</span><span class="brand">MASTERING ENGLISH LIBRARY</span></div>
+<div class="prog"><i id="pbar"></i></div>
+
+<div class="scene" id="hook">
+  <div class="n" style="font-size:420px;top:470px">C1</div>
+  <div class="l1">كلامك صح…</div>
+  <div class="l2"><span class="stamp" style="font-size:88px;padding:6px 46px 22px;white-space:nowrap">بس يفضحك إنك متعلم!</span></div>
+  <div class="sub">بديلين يخلونك تتكلم مثل الأجانب</div>
+</div>
+<div id="items"></div>
+<div class="scene" id="cta">
+  <div class="c1">أي وحدة أعجبتك؟</div>
+  <div class="c2">اكتبها في جملة في التعليقات</div>
+  <div class="card" style="font-size:56px;white-space:nowrap;padding:44px 20px">علّق «كتاب»… وتوصلك هدية</div>
+  <div class="c3">الكلمات من كتب<br><b style="font-family:Inter">Mastering English Library</b></div>
+</div>
+<script>
+const D = __DATA__;
+const X = '<svg viewBox="0 0 24 24"><path d="M4 12C7 8 10 8 12 12S17 16 20 12" stroke="#fff" stroke-width="3.6" fill="none" stroke-linecap="round"/></svg>';
+const V = '<svg viewBox="0 0 24 24"><path d="M4 12.5L10 18L20 6" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const box = document.getElementById('items');
+D.items.forEach((it, i) => {
+  const s = document.createElement('div'); s.className = 'scene item'; s.id = 'it' + i;
+  const goodSet = new Set(it.good);
+  const ws = it.w.map(([w]) => (it.bad.includes(w.replace(/[^a-z]/gi,'').toLowerCase()) ? `<span class="w bad">${w}</span>` : `<span class="w">${w}</span>`)).join('');
+  const cs = it.c.map(([w]) => `<span class="w${goodSet.has(w)?' good':''}">${w}</span>`).join('');
+  const rule = `<div class="rule"><span class="x">${it.rule[0]}</span><span class="ar2" style="font-family:Inter">→</span><span class="ok">${it.rule[1]}</span></div>`;
+  const note = it.note ? `<div class="note">${it.note[0]} <span class="en">${it.note[1]}</span> <span style="color:#1fbf6a">✓</span></div>` : '';
+  s.innerHTML = `<div class="num"><b>${i+1}</b> / ${D.items.length}</div><div class="q">صح… بس عادية</div><div class="q2">الأجنبي يقولها:</div>
+    <div class="bub wrong"><div class="mark">${X}</div>${ws}</div>
+    <div class="exp"><div class="ar">${it.exp_ar}</div>${rule}${note}</div>
+    <div class="bub right"><div class="lvl">C1</div><div class="mark">${V}</div>${cs}</div><div class="tr">${it.tr}</div>`;
+  box.appendChild(s);
+});
+function fit(el, min){ let f = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > el.clientWidth + 2 && f > min) { f -= 2; el.style.fontSize = f + 'px'; } }
+
+document.querySelectorAll('.rule').forEach(e => { let f = 54; const need = () => Array.from(e.children).reduce((s, c) => s + c.offsetWidth, 0) + 26 * (e.children.length - 1);
+  while (need() > e.clientWidth - 10 && f > 30) { f -= 2; e.style.fontSize = f + 'px'; e.querySelectorAll('.ar2').forEach(c => c.style.fontSize = f + 'px'); } });
+document.querySelectorAll('.item').forEach(sc => {
+  const w = sc.querySelector('.wrong'), ex = sc.querySelector('.exp'), r = sc.querySelector('.right'), q2 = sc.querySelector('.q2'), tr = sc.querySelector('.tr');
+  const exTop = Math.max(900, w.offsetTop + w.offsetHeight + 70); ex.style.top = exTop + 'px';
+  const rTop = ex.offsetTop + ex.offsetHeight + 150; r.style.top = rTop + 'px'; q2.style.top = (rTop - 110) + 'px';
+  tr.style.top = (rTop + r.offsetHeight + 40) + 'px';
+});
+gsap.set('.item,#cta', {autoAlpha: 0});
+const tl = gsap.timeline({paused: true});
+// background drift + progress bar for the whole video
+tl.to('#dots', {x: 44, y: 88, duration: D.total, ease: 'none'}, 0);
+tl.to('#pbar', {scaleX: 1, duration: D.total, ease: 'none'}, 0);
+// hook (Hamad: خمس 0.33 … وكلها 2.49 غلط 3.13)
+tl.from('#hook .l1', {y: 60, autoAlpha: 0, duration: .25, ease: 'back.out(2)'}, .05)
+  .from('#hook .stamp', {scale: 2.2, autoAlpha: 0, rotation: -18, duration: .25, ease: 'power4.in'}, .3)
+  .to('#hook', {x: 18, duration: .05, repeat: 5, yoyo: true}, .55)
+  .from('#hook .sub', {autoAlpha: 0, y: 30, duration: .3}, .8)
+  .to('#hook', {autoAlpha: 0, y: -80, duration: .3, ease: 'power2.in'}, D.items[0].start - .3);
+D.items.forEach((it, i) => {
+  const S = '#it' + i;
+  tl.set(S, {autoAlpha: 1}, it.start)
+    .from(S + ' .num', {y: -40, autoAlpha: 0, duration: .3}, it.start)
+    .from(S + ' .q', {autoAlpha: 0, x: 40, duration: .3}, it.start + .05)
+    .set(S + ' .q2', {autoAlpha: 0}, it.start)
+    .from(S + ' .wrong', {x: -1100, duration: .4, ease: 'back.out(1.4)'}, it.start)
+    .set(S + ' .exp,' + S + ' .right', {autoAlpha: 0}, it.start);
+  const wEls = document.querySelectorAll(S + ' .wrong .w');
+  it.w.forEach(([w, t], k) => tl.from(wEls[k], {y: 40, autoAlpha: 0, duration: .18, ease: 'back.out(3)'}, t - .04));
+  tl.set(S + ' .wrong .mark', {autoAlpha: 0}, it.start)
+    .fromTo(S + ' .bad', {color: '#0b1530'}, {color: '#7d89a6', duration: .2, immediateRender: false}, it.buzz)
+    .call(function(sel){document.querySelectorAll(sel).forEach(e=>e.classList.add('on'))}, [S + ' .bad'], it.buzz)
+    .call(function(sel){document.querySelectorAll(sel).forEach(e=>e.classList.remove('on'))}, [S + ' .bad'], it.buzz - .02)
+    .to(S + ' .wrong', {rotation: -1.5, duration: .1, repeat: 1, yoyo: true}, it.buzz)
+    .to(S + ' .wrong .mark', {autoAlpha: 1, duration: .01}, it.buzz)
+    .from(S + ' .wrong .mark', {scale: 0, rotation: -90, duration: .35, ease: 'back.out(3)'}, it.buzz)
+    .to(S + ' .wrong', {opacity: .55, scale: .96, duration: .3}, it.buzz + .4)
+    .to(S + ' .exp', {autoAlpha: 1, duration: .01}, it.exp - .15)
+    .from(S + ' .exp', {y: 60, scale: .9, duration: .35, ease: 'back.out(2)'}, it.exp - .15)
+    .from(S + ' .exp .rule', {autoAlpha: 0, y: 20, duration: .3}, it.exp + .45)
+    .to(S + ' .q2', {autoAlpha: 1, duration: .25}, it.c[0][1] - .45)
+    .to(S + ' .right', {autoAlpha: 1, duration: .01}, it.c[0][1] - .35)
+    .from(S + ' .right', {x: 1100, duration: .35, ease: 'back.out(1.4)'}, it.c[0][1] - .35);
+  if (it.note) tl.from(S + ' .note', {autoAlpha: 0, duration: .3}, it.exp + 1.0);
+  const cEls = document.querySelectorAll(S + ' .right .w');
+  it.c.forEach(([w, t], k) => tl.from(cEls[k], {y: 40, autoAlpha: 0, duration: .18, ease: 'back.out(3)'}, t - .04));
+  tl.set(S + ' .right .mark', {autoAlpha: 0}, it.start)
+    .to(S + ' .right .mark', {autoAlpha: 1, duration: .01}, it.ding)
+    .from(S + ' .right .mark', {scale: 0, rotation: 90, duration: .4, ease: 'back.out(3)'}, it.ding)
+    .to(S + ' .right', {scale: 1.04, duration: .12, yoyo: true, repeat: 1}, it.ding)
+    .set(S + ' .tr', {autoAlpha: 0}, it.start).to(S + ' .tr', {autoAlpha: 1, duration: .3}, it.ding - .1).from(S + ' .tr', {y: 30, duration: .3}, it.ding - .1);
+  // sparks around the tick
+  const sc = document.querySelector(S + ' .right');
+  for (let k = 0; k < 10; k++) {
+    const sp = document.createElement('div'); sp.className = 'spark'; sc.appendChild(sp);
+    gsap.set(sp, {right: 78, top: -10, autoAlpha: 0});
+    const a = k / 10 * Math.PI * 2;
+    tl.to(sp, {autoAlpha: 1, duration: .01}, it.ding)
+      .to(sp, {x: Math.cos(a) * 170, y: Math.sin(a) * 170, scale: .2, autoAlpha: 0, duration: .6, ease: 'power2.out'}, it.ding + .01);
+  }
+  tl.to(S, {autoAlpha: 0, y: -60, duration: .28, ease: 'power2.in'}, it.end - .28);
+});
+tl.set('#cta', {autoAlpha: 1}, D.cta)
+  .from('#cta .c1', {scale: .4, autoAlpha: 0, duration: .45, ease: 'back.out(2.2)'}, D.cta)
+  .from('#cta .c2', {y: 40, autoAlpha: 0, duration: .35}, D.cta + .45)
+  .from('#cta .card', {scale: 0, duration: .5, ease: 'elastic.out(1,.6)'}, D.cta + .85)
+  .from('#cta .c3', {autoAlpha: 0, y: 30, duration: .4}, D.cta + 1.5)
+  .to('#cta .card', {scale: 1.05, duration: .3, yoyo: true, repeat: 1}, D.cta + 1.6);
+tl.progress(1).progress(0);
+window.TL = tl;
+</script></body></html>
