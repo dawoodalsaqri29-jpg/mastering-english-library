@@ -1,0 +1,791 @@
+{
+ "files": {
+  "H1": [
+   "H1.mp3",
+   7
+  ],
+  "H2": [
+   "H2.mp3",
+   6
+  ],
+  "H3": [
+   "H3.mp3",
+   10
+  ],
+  "S": [
+   "S.mp3",
+   15
+  ],
+  "A": [
+   "A.mp3",
+   4
+  ],
+  "H4": [
+   "H4.mp3",
+   6
+  ],
+  "H5": [
+   "H5.mp3",
+   6
+  ],
+  "H6": [
+   "H6.mp3",
+   6
+  ],
+  "S2": [
+   "S2.mp3",
+   15
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    [
+     "A",
+     0
+    ],
+    [
+     "H1",
+     0
+    ]
+   ],
+   "bad": "This is very important, and I have a big problem.",
+   "say": "جملتك صح… بس تبان جملة متعلّم",
+   "promise": "خمسطعش تعبير · من السهل للصعب"
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "كلمات أقوى",
+   "src": "Mastering Synonyms in English"
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "lvl": "B2",
+   "weak": "very important",
+   "strong": "crucial",
+   "alt": "vital · essential",
+   "ar": "مهم لدرجة إن كل شي يعتمد عليه",
+   "ex": "Sleep is crucial for your memory.",
+   "hl": [
+    "crucial"
+   ],
+   "lines": [
+    [
+     "H1",
+     1
+    ],
+    [
+     "S",
+     0
+    ]
+   ],
+   "more": [
+    [
+     "H4",
+     0
+    ],
+    [
+     "S2",
+     0
+    ]
+   ],
+   "tip": "تنفع كثير في الشغل والدراسة",
+   "ex2": "It's crucial to arrive on time.",
+   "hl2": [
+    "crucial"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "lvl": "B2",
+   "weak": "problem",
+   "strong": "setback",
+   "alt": "issue (B1) · predicament (C1)",
+   "ar": "شي يأخّرك عن هدفك",
+   "ex": "We had a small setback, but we're back on track.",
+   "hl": [
+    "setback,"
+   ],
+   "lines": [
+    [
+     "H1",
+     2
+    ],
+    [
+     "S",
+     1
+    ]
+   ],
+   "more": [
+    [
+     "H4",
+     1
+    ],
+    [
+     "S2",
+     1
+    ]
+   ],
+   "tip": "أنسب للإيميلات الرسمية",
+   "ex2": "There's an issue with my visa.",
+   "hl2": [
+    "issue"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "lvl": "B2",
+   "weak": "I waited a million hours!",
+   "strong": "exaggerate",
+   "alt": "overstate",
+   "ar": "تبالغ",
+   "ex": "Don't exaggerate. It was ten minutes.",
+   "hl": [
+    "exaggerate."
+   ],
+   "bubble": true,
+   "lines": [
+    [
+     "A",
+     1
+    ],
+    [
+     "H1",
+     3
+    ],
+    [
+     "S",
+     2
+    ]
+   ],
+   "more": [
+    [
+     "H4",
+     2
+    ],
+    [
+     "S2",
+     2
+    ]
+   ],
+   "tip": "لما أحد يكبّر السالفة",
+   "ex2": "He always exaggerates his stories.",
+   "hl2": [
+    "exaggerates"
+   ]
+  },
+  {
+   "type": "quiz",
+   "n": 4,
+   "lvl": "C1",
+   "q": "My phone from 2010 is completely ___",
+   "opts": [
+    "modern",
+    "obsolete",
+    "crucial"
+   ],
+   "ans": 1,
+   "ar": "انتهى زمنه وما عاد أحد يستخدمه",
+   "ex": "My old phone is completely obsolete.",
+   "hl": [
+    "obsolete."
+   ],
+   "lines": [
+    [
+     "H1",
+     4
+    ],
+    [
+     "S",
+     3
+    ],
+    [
+     "H1",
+     5
+    ]
+   ],
+   "strong": "obsolete",
+   "more": [
+    [
+     "H4",
+     3
+    ],
+    [
+     "S2",
+     3
+    ]
+   ],
+   "tip": "للأجهزة والأنظمة… مو للناس!",
+   "ex2": "Fax machines are obsolete now.",
+   "hl2": [
+    "obsolete"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "lvl": "B2",
+   "weak": "convince me",
+   "strong": "talk me into",
+   "alt": "persuade",
+   "ar": "أحد يقنعك تسوي شي ما كنت ناوي عليه",
+   "ex": "My friend talked me into buying it.",
+   "hl": [
+    "talked",
+    "into"
+   ],
+   "lines": [
+    [
+     "H1",
+     6
+    ],
+    [
+     "S",
+     4
+    ]
+   ],
+   "more": [
+    [
+     "H4",
+     4
+    ],
+    [
+     "S2",
+     4
+    ]
+   ],
+   "tip": "الشخص يجي في النص",
+   "ex2": "She talked me into joining the gym.",
+   "hl2": [
+    "talked",
+    "into"
+   ]
+  },
+  {
+   "type": "review",
+   "ch": 1,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "lines": [
+    [
+     "H4",
+     5
+    ]
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "كلام الشارع",
+   "src": "Everyday Informal English"
+  },
+  {
+   "type": "item",
+   "n": 6,
+   "lvl": "B2",
+   "weak": "Football tonight?",
+   "strong": "Count me in!",
+   "alt": "count me out",
+   "ar": "أنا معكم",
+   "ex": "",
+   "hl": [],
+   "chat": true,
+   "lines": [
+    [
+     "S",
+     5
+    ],
+    [
+     "A",
+     2
+    ],
+    [
+     "H2",
+     0
+    ]
+   ],
+   "more": [
+    [
+     "H5",
+     0
+    ],
+    [
+     "S2",
+     5
+    ]
+   ],
+   "tip": "ترفض بأدب",
+   "ex2": "Pizza tonight? Count me out, I'm on a diet.",
+   "hl2": [
+    "Count",
+    "me",
+    "out,"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 7,
+   "lvl": "B2",
+   "weak": "OK, you're right",
+   "strong": "fair enough",
+   "alt": "",
+   "ar": "ماشي، معك حق",
+   "ex": "I can't come, I have an exam. — Fair enough.",
+   "hl": [
+    "Fair",
+    "enough."
+   ],
+   "lines": [
+    [
+     "H2",
+     1
+    ],
+    [
+     "S",
+     6
+    ]
+   ],
+   "more": [
+    [
+     "H5",
+     1
+    ],
+    [
+     "S2",
+     6
+    ]
+   ],
+   "tip": "تقولها وأنت مقتنع، مو زعلان",
+   "ex2": "You're tired? Fair enough, let's go home.",
+   "hl2": [
+    "Fair",
+    "enough,"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 8,
+   "lvl": "B2",
+   "weak": "I need time to think",
+   "strong": "let me sleep on it",
+   "alt": "",
+   "ar": "خلني أفكر قبل ما أقرر",
+   "ex": "It's a big decision. Let me sleep on it.",
+   "hl": [
+    "sleep",
+    "on",
+    "it."
+   ],
+   "lines": [
+    [
+     "H2",
+     2
+    ],
+    [
+     "S",
+     7
+    ]
+   ],
+   "more": [
+    [
+     "H5",
+     2
+    ],
+    [
+     "S2",
+     7
+    ]
+   ],
+   "tip": "ما تعني إنك بتنام حرفياً",
+   "ex2": "I won't decide now. I'll sleep on it.",
+   "hl2": [
+    "sleep",
+    "on",
+    "it."
+   ]
+  },
+  {
+   "type": "quiz",
+   "n": 9,
+   "lvl": "B2",
+   "q": "Relax, I'm just pulling your leg.",
+   "opts": [
+    "يأذيك",
+    "يمزح معك"
+   ],
+   "ans": 1,
+   "ar": "يمزح معك وتصدقه",
+   "ex": "Relax, I'm just pulling your leg.",
+   "hl": [
+    "pulling",
+    "leg."
+   ],
+   "qfirst": true,
+   "lines": [
+    [
+     "H2",
+     3
+    ],
+    [
+     "S",
+     8
+    ],
+    [
+     "H2",
+     4
+    ]
+   ],
+   "strong": "pull someone's leg",
+   "more": [
+    [
+     "H5",
+     3
+    ],
+    [
+     "S2",
+     8
+    ]
+   ],
+   "tip": "وإذا أنت اللي تمزح؟ نفس التعبير",
+   "ex2": "Don't worry, he's pulling your leg.",
+   "hl2": [
+    "pulling",
+    "leg."
+   ]
+  },
+  {
+   "type": "item",
+   "n": 10,
+   "lvl": "C1",
+   "weak": "finally do the hard thing",
+   "strong": "bite the bullet",
+   "alt": "",
+   "ar": "تسوي الشي الصعب اللي كنت تأجله",
+   "ex": "I finally bit the bullet and booked the exam.",
+   "hl": [
+    "bit",
+    "bullet"
+   ],
+   "lines": [
+    [
+     "H2",
+     5
+    ],
+    [
+     "S",
+     9
+    ]
+   ],
+   "more": [
+    [
+     "H5",
+     4
+    ],
+    [
+     "S2",
+     9
+    ]
+   ],
+   "tip": "أصلها: الجريح يعض على رصاصة من الألم",
+   "ex2": "Just bite the bullet and call him.",
+   "hl2": [
+    "bite",
+    "bullet"
+   ]
+  },
+  {
+   "type": "review",
+   "ch": 2,
+   "items": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "lines": [
+    [
+     "H5",
+     5
+    ]
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "كلمات تمشي مع بعض",
+   "src": "B1–C2 Grammar & Vocabulary Workbook",
+   "lines": [
+    [
+     "H3",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "item",
+   "n": 11,
+   "lvl": "B1",
+   "weak": "do a decision",
+   "strong": "make a decision",
+   "alt": "",
+   "ar": "تاخذ قرار",
+   "ex": "I made a decision.",
+   "hl": [
+    "made",
+    "decision."
+   ],
+   "bubble": true,
+   "lines": [
+    [
+     "A",
+     3
+    ],
+    [
+     "H3",
+     1
+    ],
+    [
+     "S",
+     10
+    ]
+   ],
+   "more": [
+    [
+     "H6",
+     0
+    ],
+    [
+     "S2",
+     10
+    ]
+   ],
+   "tip": "نفس القاعدة مع الغلط",
+   "ex2": "We need to make a decision today.",
+   "hl2": [
+    "make",
+    "decision"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 12,
+   "lvl": "B1",
+   "weak": "strong rain",
+   "strong": "heavy rain",
+   "alt": "",
+   "ar": "مطر قوي",
+   "ex": "There was heavy rain last night.",
+   "hl": [
+    "heavy",
+    "rain"
+   ],
+   "lines": [
+    [
+     "H3",
+     2
+    ],
+    [
+     "S",
+     11
+    ]
+   ],
+   "more": [
+    [
+     "H6",
+     1
+    ],
+    [
+     "S2",
+     11
+    ]
+   ],
+   "tip": "وتمشي مع الزحمة بعد",
+   "ex2": "Heavy rain is expected tomorrow.",
+   "hl2": [
+    "Heavy",
+    "rain"
+   ]
+  },
+  {
+   "type": "quiz",
+   "n": 13,
+   "lvl": "B1",
+   "q": "Please ___ attention.",
+   "opts": [
+    "give",
+    "pay",
+    "make"
+   ],
+   "ans": 1,
+   "ar": "كأنك تدفع انتباهك",
+   "ex": "Please pay attention.",
+   "hl": [
+    "pay"
+   ],
+   "lines": [
+    [
+     "H3",
+     3
+    ],
+    [
+     "S",
+     12
+    ],
+    [
+     "H3",
+     4
+    ]
+   ],
+   "strong": "pay attention",
+   "more": [
+    [
+     "H6",
+     2
+    ],
+    [
+     "S2",
+     12
+    ]
+   ],
+   "tip": "وتقدر تدفع زيارة بعد!",
+   "ex2": "You're not paying attention!",
+   "hl2": [
+    "paying",
+    "attention!"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 14,
+   "lvl": "B2",
+   "weak": "carry the responsibility",
+   "strong": "take responsibility",
+   "alt": "",
+   "ar": "تتحمل المسؤولية",
+   "ex": "I take full responsibility.",
+   "hl": [
+    "take",
+    "responsibility."
+   ],
+   "lines": [
+    [
+     "H3",
+     5
+    ],
+    [
+     "S",
+     13
+    ]
+   ],
+   "more": [
+    [
+     "H6",
+     3
+    ],
+    [
+     "S2",
+     13
+    ]
+   ],
+   "tip": "تسمعها كثير في الشغل",
+   "ex2": "Good leaders take responsibility for their mistakes.",
+   "hl2": [
+    "take",
+    "responsibility"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 15,
+   "lvl": "C1",
+   "weak": "makes a danger",
+   "strong": "pose a threat",
+   "alt": "",
+   "ar": "يشكّل خطر",
+   "ex": "Smoking poses a serious threat to health.",
+   "hl": [
+    "poses",
+    "threat"
+   ],
+   "lines": [
+    [
+     "H3",
+     6
+    ],
+    [
+     "S",
+     14
+    ]
+   ],
+   "more": [
+    [
+     "H6",
+     4
+    ],
+    [
+     "S2",
+     14
+    ]
+   ],
+   "tip": "كلمة رسمية للأخبار والتقارير",
+   "ex2": "Climate change poses a threat to many cities.",
+   "hl2": [
+    "poses",
+    "threat"
+   ]
+  },
+  {
+   "type": "review",
+   "ch": 3,
+   "items": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "lines": [
+    [
+     "H6",
+     5
+    ]
+   ]
+  },
+  {
+   "type": "recap",
+   "lines": [
+    [
+     "H3",
+     7
+    ]
+   ],
+   "hold": 13,
+   "after": [
+    [
+     "H3",
+     8
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    [
+     "H3",
+     9
+    ]
+   ]
+  }
+ ]
+}

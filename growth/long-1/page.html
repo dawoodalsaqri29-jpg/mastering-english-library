@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url("file:///home/claude/igpush/growth/fonts/Cairo%255Bslnt,wght%255D.ttf")}
+@font-face{font-family:Inter;src:url("file:///home/claude/igpush/growth/fonts/Inter%255Bopsz,wght%255D.ttf")}
+:root{--navy:#0a1330;--gold:#f5c542;--gold2:#ffdd7a;--red:#ff4d5e;--green:#3ee08a;--soft:#c9d3ea;--ink:#0a1330}
+*{box-sizing:border-box}
+html{zoom:2}
+body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--navy);font-family:Cairo;color:#fff;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 800px at 50% 45%,#1a2c66 0%,#0a1330 72%)}
+#dots{position:absolute;inset:-200px;background-image:url(dot.png);background-size:44px 44px;opacity:.5}
+.top{position:absolute;top:34px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center;direction:rtl}
+.chip{background:var(--gold);color:var(--ink);font:900 30px Cairo;padding:0 26px 6px;border-radius:30px}
+.brand{font:700 20px Inter;color:var(--soft);letter-spacing:1px;direction:ltr}
+.prog{position:absolute;top:96px;left:60px;right:60px;height:8px;border-radius:8px;background:#ffffff1c;overflow:hidden;direction:ltr}
+.prog i{display:block;height:100%;width:100%;background:var(--gold);transform-origin:left center;transform:scaleX(0)}
+.ticks{position:absolute;top:96px;left:60px;right:60px;height:8px}
+.ticks b{position:absolute;top:-4px;width:4px;height:16px;background:#fff;border-radius:2px;opacity:.7}
+.sc{position:absolute;inset:0;visibility:hidden;direction:rtl}
+.chip{direction:rtl}
+.en{font-family:Inter;direction:ltr;unicode-bidi:isolate}
+/* item */
+.num{position:absolute;top:140px;left:0;right:0;text-align:center;font:900 30px Inter;color:var(--soft);direction:ltr}
+.num b{color:var(--gold);font-size:44px}
+.lvl{display:inline-block;margin-left:16px;background:#fff;color:var(--ink);font:900 26px Inter;padding:2px 18px;border-radius:12px;vertical-align:6px}
+.lvl.C1{background:var(--red);color:#fff}.lvl.B2{background:var(--gold)}.lvl.B1{background:var(--green)}
+.weak{position:absolute;top:220px;left:0;right:0;text-align:center;font:800 54px Inter;color:#9aa6c7;direction:ltr}
+.weak span{position:relative;display:inline-block}
+.weak span i{position:absolute;left:-10px;right:-10px;top:52%;height:8px;background:var(--red);border-radius:4px;transform:scaleX(0);transform-origin:left center}
+.arr{position:absolute;top:300px;left:0;right:0;text-align:center;font:900 54px Inter;color:var(--gold)}
+.strong{position:absolute;top:360px;left:0;right:0;text-align:center;font:900 128px Inter;color:var(--gold);direction:ltr;letter-spacing:-2px;line-height:1.1}
+.alt{position:absolute;top:520px;left:0;right:0;text-align:center;font:700 34px Inter;color:var(--soft);direction:ltr;unicode-bidi:isolate}
+.ar{position:absolute;top:590px;left:0;right:0;text-align:center;font:800 54px Cairo;direction:rtl}
+.ex{position:absolute;top:720px;left:260px;right:260px;background:#fff;color:var(--ink);border-radius:32px;padding:26px 40px 32px;text-align:center;font:800 50px Inter;direction:ltr;line-height:1.25}
+.ex .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:4px}
+.ex .w span{display:inline-block}.ex .hl{color:#0f9f55}
+.bub{position:absolute;top:200px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:22px;direction:rtl;background:#ffffff14;border:3px solid #ffffff2a;border-radius:36px;padding:18px 30px;white-space:nowrap}
+.bub .av{flex:0 0 84px;height:84px;border-radius:50%;background:#7aa7ff;display:flex;align-items:center;justify-content:center;font:900 30px Cairo;color:var(--ink)}
+.bub .av.s{background:#ff9ec7}
+.bub .tx{font:800 50px Inter;direction:ltr}
+.chat .bub{top:auto}
+/* quiz */
+.qq{position:absolute;top:200px;left:200px;right:200px;text-align:center;background:#fff;color:var(--ink);border-radius:36px;padding:30px;font:900 60px Inter;direction:ltr}
+.qq.ar2{font-family:Cairo;direction:rtl;background:none;color:#fff;font-size:56px;top:150px}
+.opts{position:absolute;top:400px;left:0;right:0;display:flex;justify-content:center;gap:40px;direction:ltr}
+.opt{min-width:300px;padding:22px 40px;border-radius:28px;background:#ffffff14;border:4px solid #ffffff33;text-align:center;font:900 50px Inter}
+.opt.arx{font-family:Cairo}
+.opt .k{display:inline-block;width:56px;height:56px;line-height:56px;border-radius:16px;background:var(--gold);color:var(--ink);margin-right:18px;font:900 34px Inter;vertical-align:4px}
+.ring{position:absolute;top:560px;left:900px;width:120px;height:120px}
+.cnt{position:absolute;top:560px;left:900px;width:120px;height:120px;display:flex;align-items:center;justify-content:center;font:900 64px Inter}
+.quiz .ar{top:580px}.quiz .ex{top:700px}
+/* chapter */
+.chN{position:absolute;top:250px;left:0;right:0;text-align:center;font:900 260px Inter;color:var(--gold);line-height:1}
+.chT{position:absolute;top:560px;left:0;right:0;text-align:center;font:900 96px Cairo}
+.chS{position:absolute;top:720px;left:0;right:0;text-align:center;font:700 34px Inter;color:var(--soft);direction:ltr}
+/* hook */
+.say{position:absolute;top:440px;left:0;right:0;text-align:center;font:900 76px Cairo}
+.promise{position:absolute;top:600px;left:420px;right:420px;text-align:center;background:var(--gold);color:var(--ink);border-radius:36px;padding:24px 20px 32px;font:900 54px Cairo}
+.map{position:absolute;top:800px;left:0;right:0;display:flex;justify-content:center;gap:30px;direction:rtl}
+.map div{padding:10px 30px 16px;border-radius:24px;border:3px solid #ffffff33;font:800 36px Cairo}
+.tip{position:absolute;top:870px;left:0;right:0;text-align:center}
+.tip span{display:inline-block;background:#ffffff14;border:3px solid var(--gold);border-radius:26px;padding:6px 30px 12px;font:800 40px Cairo;direction:rtl}
+.ex.e2{background:#fff6d6;opacity:0}
+.rvm{position:absolute;top:330px;left:0;right:0;text-align:center;font:900 76px Cairo}
+.rve{position:absolute;top:500px;left:0;right:0;text-align:center;font:900 110px Inter;color:var(--gold);direction:ltr}
+.rvc{position:absolute;top:180px;left:0;right:0;text-align:center;font:800 40px Cairo;color:var(--soft)}
+.rvd{position:absolute;top:760px;left:0;right:0;display:flex;justify-content:center;gap:16px}
+.rvd i{width:22px;height:22px;border-radius:50%;background:#ffffff33}
+/* recap */
+.grid{position:absolute;top:170px;left:120px;right:120px;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;direction:ltr}
+.grid div{background:#ffffff12;border:3px solid #ffffff22;border-radius:24px;padding:28px 10px;text-align:center;font:900 34px Inter;color:var(--gold2)}
+.grid div small{display:block;font:700 24px Cairo;color:var(--soft);direction:rtl}
+.rq{position:absolute;top:900px;left:0;right:0;text-align:center;font:900 52px Cairo}
+/* cta */
+.c1{position:absolute;top:260px;left:0;right:0;text-align:center;font:900 90px Cairo}
+.c2{position:absolute;top:430px;left:420px;right:420px;white-space:nowrap;text-align:center;background:var(--gold);color:var(--ink);border-radius:40px;padding:30px 20px 40px;font:900 66px Cairo}
+.c3{position:absolute;top:720px;left:0;right:0;text-align:center;font:700 36px Cairo;color:var(--soft)}
+</style>
+<script src="file:///home/claude/igpush/growth/tools/vendor/gsap.min.js"></script>
+</head><body>
+<div id="bg"></div><div id="dots"></div>
+<div class="top"><span class="chip" id="chip"><span class="cl" id="cl0">15 تعبير</span><span class="cl" id="cl1" style="display:none">1. كلمات أقوى</span><span class="cl" id="cl2" style="display:none">2. كلام الشارع</span><span class="cl" id="cl3" style="display:none">3. كلمات تمشي مع بعض</span></span><span class="brand">MASTERING ENGLISH LIBRARY</span></div>
+<div class="prog"><i id="pbar"></i></div><div class="ticks" id="ticks"></div>
+<div id="stage"></div>
+<script>
+const D = __DATA__;
+const st = document.getElementById('stage');
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const words = (txt, hl) => txt.split(' ').map(w => `<span class="w"><span class="${hl.includes(w) ? 'hl' : ''}">${esc(w)}</span></span>`).join(' ');
+const CH = {1: 'كلمات أقوى', 2: 'كلام الشارع', 3: 'كلمات تمشي مع بعض'};
+const LET = ['A', 'B', 'C'];
+const els = [];
+D.scenes.forEach((s, i) => {
+  const e = document.createElement('div'); e.className = 'sc ' + s.type; e.id = 's' + i; let h = '';
+  if (s.type === 'hook') h = `<div class="bub" style="top:220px"><span class="av">أحمد</span><span class="tx">${esc(s.bad)}</span></div><div class="say">${s.say}</div><div class="promise">${s.promise}</div><div class="map"><div>1. ${CH[1]}</div><div>2. ${CH[2]}</div><div>3. ${CH[3]}</div></div>`;
+  if (s.type === 'chapter') h = `<div class="chN">${s.n}</div><div class="chT">${s.title}</div><div class="chS">from: ${esc(s.src)}</div>`;
+  if (s.type === 'item') {
+    const top = `<div class="num"><span class="lvl ${s.lvl}">${s.lvl}</span><b>${s.n}</b> / 15</div>`;
+    if (s.chat) h = top + `<div class="bub" style="top:220px;transform:translateX(-80%)"><span class="av s">سيمون</span><span class="tx">${esc(s.weak)}</span></div><div class="bub" style="top:360px;transform:translateX(-10%)"><span class="av">أحمد</span><span class="tx" style="color:var(--gold)">${esc(s.strong)}</span></div><div class="alt" style="top:540px">${esc(s.alt)}</div><div class="ar">${s.ar}</div><div class="tip"><span>💡 ${s.tip}</span></div><div class="ex e2">${words(s.ex2, s.hl2)}</div>`;
+    else h = top + (s.bubble ? `<div class="bub"><span class="av">أحمد</span><span class="tx">${esc(s.weak)}</span></div>` : `<div class="weak"><span>${esc(s.weak)}<i></i></span></div><div class="arr">↓</div>`)
+      + `<div class="strong">${esc(s.strong)}</div><div class="alt">${esc(s.alt)}</div><div class="ar">${s.ar}</div>` + (s.ex ? `<div class="ex">${words(s.ex, s.hl)}</div>` : '');
+    h += `<div class="tip"><span>💡 ${s.tip}</span></div><div class="ex e2">${words(s.ex2, s.hl2)}</div>`;
+  }
+  if (s.type === 'quiz') {
+    const arOpts = /[؀-ۿ]/.test(s.opts[0]);
+    h = `<div class="num"><span class="lvl ${s.lvl}">${s.lvl}</span><b>${s.n}</b> / 15 · خمّن</div>`
+      + `<div class="qq">${esc(s.q)}</div><div class="opts">${s.opts.map((o, k) => `<div class="opt${arOpts ? ' arx' : ''}" id="o${i}_${k}"><span class="k">${LET[k]}</span>${esc(o)}</div>`).join('')}</div>`
+      + `<div class="ring"><svg viewBox="0 0 100 100" width="120" height="120" style="transform:rotate(-90deg)"><circle cx="50" cy="50" r="44" stroke="#ffffff22" stroke-width="9" fill="none"/><circle class="rc" cx="50" cy="50" r="44" stroke="#f5c542" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="276.5"/></svg></div><div class="cnt">3</div>`
+      + `<div class="ar">${s.ar}</div><div class="ex">${words(s.ex, s.hl)}</div><div class="tip"><span>💡 ${s.tip}</span></div><div class="ex e2">${words(s.ex2, s.hl2)}</div>`;
+  }
+  if (s.type === 'recap') {
+    const items = D.scenes.filter(x => x.type === 'item' || x.type === 'quiz');
+    h = `<div class="grid">${items.map(x => `<div>${esc(x.strong)}<small>${x.ar}</small></div>`).join('')}</div><div class="rq">كم وحدة تذكرت؟</div>`;
+  }
+  if (s.type === 'review') { const its = D.scenes.filter(x => s.items.includes(x.n) && (x.type === 'item' || x.type === 'quiz')); h = `<div class="rvc">مراجعة الجزء ${s.ch} · قل التعبير قبل لا يطلع</div>` + its.map((x, k) => `<div class="rv${k}"><div class="rvm">${x.ar}</div><div class="rve">${esc(x.strong)}</div></div>`).join('') + `<div class="rvd">${its.map(() => '<i></i>').join('')}</div>`; }
+  if (s.type === 'cta') h = `<div class="c1">اكتب جملة بأي تعبير عجبك 👇</div><div class="c2">علّق «كتاب»… وتوصلك هدية 📚</div><div class="c3">الكلمات كلها من كتب <span class="en">Mastering English Library</span></div>`;
+  e.innerHTML = h; st.appendChild(e); els.push(e);
+});
+const tl = gsap.timeline({paused: true});
+tl.to('#dots', {x: 44, y: 88, duration: D.total, ease: 'none'}, 0).to('#pbar', {scaleX: 1, duration: D.total, ease: 'none'}, 0);
+D.scenes.filter(s => s.type === 'chapter').forEach(s => { const b = document.createElement('b'); b.style.left = (s.start / D.total * 100) + '%'; document.getElementById('ticks').appendChild(b); });
+const chip = document.getElementById('chip');
+D.scenes.forEach((s, i) => {
+  const e = '#s' + i, S = s.start, E = s.end;
+  tl.set(e, {visibility: 'visible'}, S).fromTo(e, {opacity: 0}, {opacity: 1, duration: .3, immediateRender: false}, S).to(e, {opacity: 0, duration: .25}, E - .25).set(e, {visibility: 'hidden'}, E);
+  if ((s.type === 'item' || s.type === 'quiz') && s.m) {
+    const [m0, m1] = s.m;
+    tl.to(e + ' .ex:not(.e2)', {opacity: 0, y: -20, duration: .25}, m1[0] - .35)
+      .from(e + ' .tip', {scale: .6, opacity: 0, duration: .35, ease: 'back.out(2)'}, m0[0] + .1)
+      .set(e + ' .e2', {opacity: 1}, m1[0] - .2).from(e + ' .e2', {y: 50, opacity: 0, duration: .3, immediateRender: false}, m1[0] - .15)
+      .fromTo(e + ' .e2 .w > span', {yPercent: 110}, {yPercent: 0, duration: .3, ease: 'back.out(1.4)', stagger: (m1[1] - m1[0]) * .7 / s.ex2.split(' ').length, immediateRender: false}, m1[0]);
+  }
+  if (s.type === 'chapter') tl.set('.cl', {display: 'none'}, S).set('#cl' + s.n, {display: 'inline'}, S)
+    .from(e + ' .chN', {scale: 2.5, opacity: 0, duration: .5, ease: 'expo.out'}, S).from(e + ' .chT', {y: 60, opacity: 0, duration: .4, ease: 'back.out(2)'}, S + .3).from(e + ' .chS', {opacity: 0, duration: .4}, S + .6);
+  if (s.type === 'hook') { const v = s.lines; tl.from(e + ' .bub', {scale: .6, opacity: 0, duration: .35, ease: 'back.out(2)'}, S)
+    .from(e + ' .say', {y: 40, opacity: 0, duration: .4}, s.v[1][0]).from(e + ' .promise', {scale: 0, duration: .45, ease: 'back.out(2)'}, s.v[1][0] + 2.2)
+    .from(e + ' .map div', {y: 40, opacity: 0, duration: .35, stagger: .25}, s.v[1][0] + 4.5); }
+  if (s.type === 'item') {
+    const last = s.v[s.v.length - 1], first = s.v[0];
+    if (s.chat) { tl.from(e + ' .bub', {scale: .5, opacity: 0, duration: .35, ease: 'back.out(2)', stagger: first[1] - first[0] + .3}, S)
+      .from(e + ' .alt', {opacity: 0, duration: .3}, s.v[2][0] + 1.5).from(e + ' .ar', {y: 30, opacity: 0, duration: .35}, s.v[2][0] + .3); return; }
+    const hv = s.bubble ? s.v[1] : s.v[0];
+    tl.from(e + ' .num', {y: -20, opacity: 0, duration: .3}, S);
+    if (s.bubble) tl.from(e + ' .bub', {scale: .5, opacity: 0, duration: .35, ease: 'back.out(2)'}, S).to(e + ' .bub', {y: -70, scale: .8, opacity: .55, duration: .4}, hv[0]);
+    else tl.from(e + ' .weak', {opacity: 0, duration: .3}, S + .1).to(e + ' .weak i', {scaleX: 1, duration: .3, ease: 'power3.out'}, hv[0] + .8);
+    tl.from(e + ' .arr', {y: -20, opacity: 0, duration: .3}, hv[0] + 1)
+      .from(e + ' .strong', {scale: .4, opacity: 0, duration: .5, ease: 'back.out(2.2)'}, hv[0] + 1.2)
+      .from(e + ' .alt', {opacity: 0, duration: .3}, hv[0] + 1.9)
+      .from(e + ' .ar', {y: 30, opacity: 0, duration: .35}, hv[0] + 2.4);
+    if (s.ex) tl.from(e + ' .ex', {y: 50, opacity: 0, duration: .3}, last[0] - .15).from(e + ' .ex .w > span', {yPercent: 110, duration: .3, ease: 'back.out(1.4)', stagger: (last[1] - last[0]) * .7 / s.ex.split(' ').length}, last[0])
+      .to(e + ' .strong', {scale: .82, y: -40, duration: .4}, last[0] - .2);
+  }
+  if (s.type === 'quiz') {
+    tl.from(e + ' .num', {y: -20, opacity: 0, duration: .3}, S).from(e + ' .qq', {scale: .7, opacity: 0, duration: .4, ease: 'back.out(2)'}, S)
+      .from(e + ' .opt', {y: 40, opacity: 0, duration: .3, stagger: .15}, S + .5)
+      .from(e + ' .ring,' + e + ' .cnt', {opacity: 0, duration: .2}, s.count - .2)
+      .fromTo(e + ' .rc', {attr: {'stroke-dashoffset': 0}}, {attr: {'stroke-dashoffset': 276.5}, duration: 3, ease: 'none', immediateRender: false}, s.count);
+    [2, 1].forEach((n, k) => tl.call(v => { document.querySelector(e + ' .cnt').textContent = v; }, [String(n)], s.count + k + 1));
+    tl.call(() => { document.querySelector(e + ' .cnt').textContent = '3'; }, [], s.count - .01);
+    tl.to(e + ' .ring,' + e + ' .cnt', {opacity: 0, duration: .2}, s.reveal);
+    s.opts.forEach((o, k) => { const sel = `#o${i}_${k}`; if (k === s.ans) tl.to(sel, {borderColor: '#3ee08a', backgroundColor: '#3ee08a33', scale: 1.1, duration: .35, ease: 'back.out(2)'}, s.reveal); else tl.to(sel, {opacity: .3, duration: .3}, s.reveal); });
+    tl.to(e + ' .qq,' + e + ' .opts', {y: -60, duration: .4}, s.ex_v[0] - .3)
+      .from(e + ' .ex', {y: 50, opacity: 0, duration: .3}, s.ex_v[0] - .15)
+      .from(e + ' .ex .w > span', {yPercent: 110, duration: .3, ease: 'back.out(1.4)', stagger: (s.ex_v[1] - s.ex_v[0]) * .7 / s.ex.split(' ').length}, s.ex_v[0])
+      .from(e + ' .ar', {y: 30, opacity: 0, duration: .35}, s.exp_v[0] + .3);
+  }
+  if (s.type === 'recap') tl.from(e + ' .grid div', {scale: .3, opacity: 0, duration: .3, ease: 'back.out(2)', stagger: .8}, s.grid).from(e + ' .rq', {opacity: 0, y: 30, duration: .4}, s.v2[0][0]);
+  if (s.type === 'cta') tl.from(e + ' .c1', {scale: .5, opacity: 0, duration: .45, ease: 'back.out(2)'}, S).from(e + ' .c2', {scale: 0, duration: .5, ease: 'back.out(1.8)'}, S + 1.5).from(e + ' .c3', {opacity: 0, duration: .4}, S + 3);
+  if (s.type === 'review') {
+    tl.from(e + ' .rvc', {y: -30, opacity: 0, duration: .35}, S);
+    s.slots.forEach((x, k) => { const r = e + ' .rv' + k;
+      tl.set(r, {opacity: 0}, 0).to(r, {opacity: 1, duration: .25}, x).from(r + ' .rvm', {scale: .6, duration: .35, ease: 'back.out(2)'}, x)
+        .from(r + ' .rve', {scale: .3, opacity: 0, duration: .35, ease: 'back.out(2.2)'}, x + 2.3)
+        .to(e + ` .rvd i:nth-child(${k + 1})`, {backgroundColor: '#3ee08a', scale: 1.3, duration: .25}, x + 2.4)
+        .to(r, {opacity: 0, duration: .2}, x + 3.4); });
+  }
+});
+tl.progress(1).progress(0);
+window.TL = tl;
+</script></body></html>
