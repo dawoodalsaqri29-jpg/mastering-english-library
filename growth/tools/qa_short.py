@@ -43,7 +43,7 @@ def main():
     # 5. true peak (ffmpeg-skill showed -0.8 dBTP slips past the LUFS check)
     tp = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', sh(f'ffmpeg -hide_banner -i "{path}" -af ebur128=peak=true -f null -').stderr)
     tp = float(tp[-1]) if tp else 0.0
-    rule(tp <= -0.9, True, 'true peak <= -1 dBTP', f'{tp:.1f} dBTP (fix: ffmpeg-skill loudness.py --target -14 --tp -1)')
+    rule(tp <= -1.0, True, 'true peak <= -1 dBTP', f'{tp:.1f} dBTP (fix: ffmpeg-skill loudness.py --target -14 --tp -1)')
     for s, n, d in res: print(f'{s:4}  {n}: {d}')
     print('MANUAL: payoff word by 5 s · text out of top 14% / bottom 25% / right 12% · ending asks to save/send (never "watch on YouTube") · no part-1/part-2 split · no carousel/long video in Reels')
     sys.exit(1 if fail else 0)
