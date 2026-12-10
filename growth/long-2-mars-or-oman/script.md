@@ -113,3 +113,7 @@ EN: And send this to a friend who thinks Oman is just desert.
 - EN narrator: Magellan (CJlEMfhTiz6ruIfdcWB8), eleven_v4, 1,406 credits — text in voice_en.txt
 - AR: Hamad (E00MM01nXHc0GotrlbTi), eleven_v4, 419 credits — text in voice_ar.txt
 - Sample: 55 credits. Total so far 1,880 of the 9,000 cap. ElevenLabs flow fSMuKYXIM7DNTpEsIHh6.
+
+## Published plan
+- YouTube (Zernio) post 6b1b0aeb83e1b193f259a294, scheduled Fri 25 Dec 2026 16:28Z (20:28 Muscat). Final file 4:48, 4K, -16 LUFS, -2.1 dBTP.
+- Thumbnail: thumbnail.jpg — owner uploads it in YouTube Studio after the video goes live (Zernio sets no YouTube thumbnail here).
