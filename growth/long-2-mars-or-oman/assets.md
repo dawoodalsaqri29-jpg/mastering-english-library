@@ -11,7 +11,7 @@
 ## Oman — Wikimedia Commons (on-screen credit + licence required; BY-SA = keep attribution)
 | id | Commons file | size | licence | author |
 |---|---|---|---|---|
-| O1 dunes | Dunes in Wahiba Sands, Oman.jpg | 8256x4644 | CC BY-SA 2.0 | Christoph Strässler |
+| O1 dunes | Wahiba Sands 06.jpg (1920px thumb; first pick rate-limited) | 4912x3264 | CC BY-SA 4.0 | albinfo |
 | O2 hills | Ghul village and Wadi Nakhar.jpg | 4912x3264 | CC BY 4.0 | Albinfo |
 | O3 plain | Wahiba Sands 01.jpg | 4912x3264 | CC BY-SA 4.0 | albinfo |
 | O4 sunset | Oman Desert Sunset.jpg | 3700x1951 | CC BY-SA 2.0 | Hans Birger Nilsen |

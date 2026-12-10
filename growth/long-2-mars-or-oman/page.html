@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url("file:///home/claude/igpush/growth/fonts/Cairo%255Bslnt,wght%255D.ttf")}
+@font-face{font-family:Inter;src:url("file:///home/claude/igpush/growth/fonts/Inter%255Bopsz,wght%255D.ttf")}
+:root{--gold:#ffcf4a;--red:#ff5a4e;--mars:#e0603a;--oman:#2fd08a;--ink:#0b0f1e}
+*{box-sizing:border-box}
+html{zoom:2}
+body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#05070f;color:#fff;font-family:Cairo;position:relative}
+.en{font-family:Inter;direction:ltr;unicode-bidi:isolate}
+.L{position:absolute;inset:0}
+/* photo panels */
+.pan{position:absolute;top:0;bottom:0;overflow:hidden;background:#000}
+.pan img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+#pl{left:0;width:960px}#pr{left:960px;width:960px}
+#seam{position:absolute;left:957px;top:0;bottom:0;width:6px;background:#fff;box-shadow:0 0 30px #0008}
+#full{left:0;width:1920px}
+.tag{position:absolute;top:44px;padding:4px 30px 10px;border-radius:40px;font:900 46px Inter;letter-spacing:2px;box-shadow:0 8px 30px #0007}
+.tag.q{background:#fffffff0;color:var(--ink)}
+.tag.mars{background:var(--mars);color:#fff}.tag.oman{background:var(--oman);color:var(--ink)}
+#tl{left:40px}#tr{left:1000px}
+.cred{position:absolute;bottom:14px;font:600 15px Inter;color:#ffffffc8;text-shadow:0 1px 4px #000;direction:ltr}
+#cl{left:20px}#cr{left:980px}#cf{right:22px}
+/* subtitles */
+#subbg{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(#0000,#000c 55%,#000e)}
+#sub{position:absolute;left:120px;right:120px;bottom:64px;text-align:center;font:700 50px/1.25 Inter;text-shadow:0 3px 10px #000}
+#sub.ar{font:800 52px/1.35 Cairo;color:var(--gold);direction:rtl}
+#sub b{color:var(--gold)}
+/* countdown */
+#cd{position:absolute;left:50%;top:44%;width:250px;height:250px;margin:-125px 0 0 -125px;border-radius:50%;background:#000a;border:10px solid var(--gold);display:flex;align-items:center;justify-content:center;font:900 150px Inter;color:#fff}
+/* word card */
+#card{position:absolute;left:50%;top:150px;transform:translateX(-50%);background:#0b0f1ee8;border:3px solid var(--gold);border-radius:34px;padding:18px 56px 24px;text-align:center;min-width:620px;box-shadow:0 20px 60px #000a}
+#card .w{font:900 104px/1.05 Inter;color:var(--gold);direction:ltr;white-space:nowrap}
+#card .w.long{font-size:78px}
+#card .lv{display:inline-block;background:#fff;color:var(--ink);font:900 26px Inter;padding:0 16px 3px;border-radius:12px;vertical-align:18px;margin-left:14px}
+#card .g{font:800 40px Cairo;color:#fff;direction:rtl;margin-top:4px}
+#fix{position:absolute;left:50%;top:150px;transform:translateX(-50%);display:flex;gap:30px;align-items:center;font:900 64px Inter;background:#0b0f1ee8;border-radius:30px;padding:18px 44px;direction:ltr;white-space:nowrap}
+#fix .no{color:#ff8a80;text-decoration:line-through;text-decoration-thickness:8px;text-decoration-color:var(--red)}
+#fix .ok{color:var(--oman)}
+/* title */
+#title{text-align:center}
+#title .a{position:absolute;top:330px;left:0;right:0;font:900 150px Cairo;text-shadow:0 8px 40px #000}
+#title .b{position:absolute;top:560px;left:0;right:0;font:900 70px Inter;color:var(--gold);letter-spacing:4px}
+#title .c{position:absolute;top:670px;left:0;right:0;font:700 34px Cairo;color:#ddd}
+/* space scene */
+#space{background:radial-gradient(1400px 900px at 70% 60%,#10193a,#03040a)}
+#stars{position:absolute;inset:0}
+#planet{position:absolute;left:150px;top:250px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9d6b,#c8432a 55%,#5a170c);box-shadow:0 0 120px #e0603a55}
+#earth{position:absolute;right:130px;top:430px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8fd3ff,#1e6fb8 55%,#0b2a52);box-shadow:0 0 90px #3aa0ff44}
+#earth i{position:absolute;left:150px;top:118px;width:58px;height:44px;border-radius:40% 55% 45% 60%;background:#e8c27a}
+#rock{position:absolute;width:34px;height:26px;border-radius:45%;background:#6b4a3a;box-shadow:0 0 24px #ffb070}
+#trail{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.mcard{position:absolute;background:#0b0f1ef0;border:2px solid #ffffff33;border-radius:26px;padding:16px 34px;font:800 44px Inter;direction:ltr}
+.mcard small{display:block;font:600 24px Inter;color:#aab}
+#stat{position:absolute;left:0;right:0;top:250px;text-align:center;font:900 230px Inter;color:var(--gold);direction:ltr}
+#stat small{display:block;font:800 46px Inter;color:#fff}
+/* quiz / check */
+#qbox{position:absolute;left:50%;top:300px;transform:translateX(-50%);text-align:center;width:1500px}
+#qbox .q{font:900 74px Cairo;direction:rtl}
+#qbox .qe{font:900 70px Inter;direction:ltr;unicode-bidi:isolate;display:inline-block}
+#qbox .a{margin-top:40px;font:900 120px Inter;color:var(--oman);direction:ltr}
+#qnum{position:absolute;top:60px;left:0;right:0;text-align:center;font:900 40px Inter;color:var(--gold);direction:ltr}
+/* end */
+#end .a{position:absolute;top:250px;left:0;right:0;text-align:center;font:900 92px Cairo;direction:rtl}
+#end .b{position:absolute;top:420px;left:0;right:0;text-align:center;font:800 54px Inter;color:var(--gold)}
+#end .c{position:absolute;bottom:40px;left:80px;right:80px;text-align:center;font:500 19px/1.6 Inter;color:#b8bfd0;direction:ltr}
+#brand{position:absolute;top:24px;right:30px;font:800 20px Inter;color:#ffffffb0;direction:ltr;text-shadow:0 1px 4px #000}
+#prog{position:absolute;left:0;bottom:0;height:6px;background:var(--gold)}
+.hide{display:none!important}
+</style>
+<script>const DATA = __DATA__;</script>
+</head><body>
+<div id="photos" class="L">
+  <div id="pl" class="pan"><img id="il"></div><div id="pr" class="pan"><img id="ir"></div>
+  <div id="full" class="pan"><img id="if"></div><div id="seam"></div>
+  <div id="tl" class="tag"></div><div id="tr" class="tag"></div>
+  <div id="cl" class="cred"></div><div id="cr" class="cred"></div><div id="cf" class="cred"></div>
+</div>
+<div id="space" class="L"><canvas id="stars" width="1920" height="1080"></canvas><svg id="trail"></svg><div id="planet"></div><div id="earth"><i></i></div><div id="rock"></div>
+  <div id="mc1" class="mcard" style="left:600px;top:560px">Dhofar 019<small>Martian meteorite · found in Oman</small></div>
+  <div id="mc2" class="mcard" style="left:760px;top:700px">Sayh al Uhaymir 005<small>Martian meteorite · Al Wusta, 1999</small></div>
+  <div id="stat">17 <span style="color:#fff;font-size:120px">of</span> 137<small>approved Martian meteorites were found in Oman</small></div>
+</div>
+<div id="title" class="L"><div class="a">المريخ ولا عُمان؟</div><div class="b">MARS OR OMAN?</div><div class="c">٥ جولات · ٦ كلمات تخليك تتكلم زي الأجانب</div></div>
+<div id="quiz" class="L"><div id="qnum"></div><div id="qbox"><div class="q" id="qq"></div><div class="a" id="qa"></div></div></div>
+<div id="end" class="L"><div class="a">كم جولة جبتها صح من ٥؟ 👇</div><div class="b">Send this to a friend who thinks Oman is just desert.</div>
+  <div class="c">Mars images: NASA/JPL-Caltech/MSSS (PIA20284, PIA21042, PIA19912); PIA19400 NASA/JPL-Caltech/MSSS/Texas A&amp;M Univ. · Oman photos via Wikimedia Commons: Albinfo (CC BY 4.0, CC BY-SA 4.0), Hans Birger Nilsen (CC BY-SA 2.0)</div></div>
+<div id="fix"></div><div id="card"><div class="w"></div><div class="g"></div></div>
+<div id="cd"></div>
+<div id="subbg"></div><div id="sub"></div>
+<div id="brand">Mastering English Library</div><div id="prog"></div>
+<script>
+const $ = id => document.getElementById(id);
+const EV = DATA.events, SC = DATA.scenes, TOTAL = DATA.total;
+const ES = i => EV.find(e => e.k === 'E' && e.i === i).s, AS = i => EV.find(e => e.k === 'A' && e.i === i).s;
+const sceneAt = t => SC.find(s => t >= s.s && t < s.e) || SC[SC.length - 1];
+const IMG = {M1:'img/M1.jpg',M2:'img/M2.jpg',M3:'img/M3.jpg',M4:'img/M4.jpg',O1:'img/O1.jpg',O2:'img/O2.jpg',O3:'img/O3.jpg',O4:'img/O4.jpg'};
+const CRED = {M1:'NASA/JPL-Caltech/MSSS',M2:'NASA/JPL-Caltech/MSSS',M3:'NASA/JPL-Caltech/MSSS',M4:'NASA/JPL-Caltech/MSSS/Texas A&M Univ.',
+  O1:'Photo: Albinfo, CC BY-SA 4.0',O2:'Photo: Albinfo, CC BY 4.0',O3:'Photo: Albinfo, CC BY-SA 4.0',O4:'Photo: Hans Birger Nilsen, CC BY-SA 2.0'};
+const PAIR = {cold:['M1','O1'],r1:['M1','O1'],r2:['M2','O2'],r3:['M3','O3'],r4:['O4','M4']};   // r4: Mars (blue) is on the RIGHT on purpose: people pick the orange one
+const MARS_SIDE = {cold:'l',r1:'l',r2:'l',r3:'l',r4:'r'};
+const ROUND_NO = {r1:1,r2:2,r3:3,r4:4};
+// words: [word, level, Arabic gloss, start-time fn, scene]
+const WORDS = [['vast','B2','واسع بلا نهاية',()=>ES(6),'r1'],['breathtaking','B2','يحبس الأنفاس',()=>ES(12),'r2'],
+  ['in the middle of nowhere','B2','مكان بعيد وفاضي',()=>ES(17),'r3'],['bizarre','C1','غريب جداً',()=>ES(24),'r4'],
+  ['believe it or not','B1','صدّق أو لا تصدّق',()=>ES(27),'r5'],['blow your mind','B2','يدهشك',()=>ES(32),'r5']];
+const ease = x => x<0?0:x>1?1:1-Math.pow(1-x,3);
+const clamp = (x,a=0,b=1) => Math.max(a,Math.min(b,x));
+let curImg = {};
+function setImg(el, k){ if(curImg[el]!==k){ $(el).src = 'img/'+(el==='if'?'F_':'P_')+k+'.jpg'; curImg[el]=k; } }
+function show(id, on){ $(id).classList.toggle('hide', !on); }
+function wrapLatin(s){ return s.replace(/([A-Za-z][A-Za-z0-9 '\-]*[A-Za-z0-9])/g,'<span class="en">$1</span>'); }
+// stars
+(function(){const c=$('stars').getContext('2d');let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<500;i++){c.fillStyle=`rgba(255,255,255,${.2+.8*r()})`;const z=r()*1.8+.3;c.beginPath();c.arc(r()*1920,r()*1080,z,0,7);c.fill();}})();
+
+function render(t){
+  const sc = sceneAt(t), id = sc.id, ls = t - sc.s;
+  $('prog').style.width = (100*t/TOTAL)+'%';
+  const split = id in PAIR, review = id==='review', quizPhoto = id==='quiz' && t < AS(13) - 0.05;
+  show('photos', split || review || quizPhoto || id==='title');
+  show('space', id==='r5'); show('title', id==='title'); show('end', id==='end');
+  show('quiz', (id==='quiz' && !quizPhoto) || id==='check');
+  // ---------- photos
+  ['pl','pr','seam','tl','tr','cl','cr'].forEach(e=>show(e, split)); show('full', !split); show('cf', !split && id!=='title');
+  if (split){
+    const [a,b] = PAIR[id]; setImg('il',a); setImg('ir',b);
+    const k = 1.04 + 0.08*clamp(ls/sc.e) ; $('il').style.transform=`scale(${1.04+0.06*clamp(ls/(sc.e-sc.s))}) translateX(${-12*clamp(ls/(sc.e-sc.s))}px)`;
+    $('ir').style.transform=`scale(${1.10-0.06*clamp(ls/(sc.e-sc.s))}) translateX(${12*clamp(ls/(sc.e-sc.s))}px)`;
+    // reveal = end of the round's countdown
+    const cdEv = EV.find(e=>e.k==='T' && e.scene===id); const reveal = cdEv ? cdEv.e : 1e9;
+    const rv = t >= reveal;
+    const tagL = rv ? (MARS_SIDE[id]==='l' ? ['MARS','mars'] : ['OMAN 🇴🇲','oman']) : ['A','q'];
+    const tagR = rv ? (MARS_SIDE[id]==='r' ? ['MARS','mars'] : ['OMAN 🇴🇲','oman']) : ['B','q'];
+    $('tl').textContent=tagL[0]; $('tl').className='tag '+tagL[1]; $('tr').textContent=tagR[0]; $('tr').className='tag '+tagR[1];
+    const pop = rv ? 1+0.25*Math.max(0,1-(t-reveal)/0.35) : 1; $('tl').style.transform=$('tr').style.transform=`scale(${pop})`;
+    show('tl', id!=='cold' || true);
+    $('cl').textContent = rv ? CRED[a] : ''; $('cr').textContent = rv ? CRED[b] : '';
+    if (id==='cold'){ $('tl').textContent='?'; $('tr').textContent='?'; $('tl').className=$('tr').className='tag q'; }
+  } else {
+    let k = 'M1';
+    if (id==='title') k='M1';
+    if (review){ const r=[['O1',35],['O2',36],['O3',37],['M4',38],['O4',39],['M1',40]]; for(const [kk,i] of r) if(t>=ES(i)-0.3) k=kk; }
+    if (quizPhoto) k='O3';
+    setImg('if',k); $('cf').textContent = CRED[k];
+    $('if').style.transform=`scale(${1.05+0.05*Math.sin(t/9)})`;
+    $('if').style.filter = id==='title' ? 'blur(14px) brightness(.45)' : 'none';
+  }
+  // ---------- countdown
+  const cd = EV.find(e=>e.k==='T' && t>=e.s && t<e.e);
+  show('cd', !!cd); $('cd').style.top = (id==='quiz'||id==='check') ? '78%' : '44%'; if (cd){ const n = 3-Math.floor(t-cd.s); $('cd').textContent=n; const f=(t-cd.s)%1; $('cd').style.transform=`scale(${1.15-0.15*ease(f*3)})`; }
+  // ---------- word card / fix strip
+  let card=null; for (const w of WORDS) if (sc.id===w[4] && t>=w[3]()) card=w;
+  if (id==='r5' && t>=ES(31)-0.1 && t<ES(32)) card=null;
+  show('card', !!card && !cd);
+  if (card){ $('card').querySelector('.w').className='w'+(card[0].length>12?' long':''); $('card').querySelector('.w').innerHTML = card[0]+'<span class="lv">'+card[1]+'</span>'; $('card').querySelector('.g').textContent=card[2];
+    const a=ease((t-card[3]())/0.4); $('card').style.opacity=a; $('card').style.transform=`translateX(-50%) scale(${0.85+0.15*a})`; }
+  let fix=null;
+  if (id==='r1' && t>=ES(5) && t<ES(6)) fix=['very big','vast'];
+  if (id==='r1' && t>=ES(8)) fix=['very vast','absolutely vast'];
+  if (id==='r2' && t>=ES(14)) fix=['very breathtaking','absolutely breathtaking'];
+  show('fix', !!fix); if (fix){ $('fix').innerHTML=`<span class="no">${fix[0]}</span><span>→</span><span class="ok">${fix[1]} ✓</span>`; if(fix[0]!=='very big') show('card',false); }
+  // ---------- space scene (round 5)
+  if (id==='r5'){
+    const fly = clamp((t-ES(28))/(ES(29)-ES(28)));             // the rock flies during "Long ago, a rock flew off Mars…"
+    const x0=530,y0=380,x1=1640,y1=560, mx=(x0+x1)/2, my=120;
+    const bx=(1-fly)*(1-fly)*x0+2*(1-fly)*fly*mx+fly*fly*x1, by=(1-fly)*(1-fly)*y0+2*(1-fly)*fly*my+fly*fly*y1;
+    $('rock').style.left=(bx-17)+'px'; $('rock').style.top=(by-13)+'px'; show('rock', t>=ES(28)-0.2);
+    $('trail').innerHTML = fly>0 ? `<path d="M${x0} ${y0} Q${mx} ${my} ${bx} ${by}" stroke="#ffb070" stroke-width="4" stroke-dasharray="10 12" fill="none" opacity=".7"/>` : '';
+    show('mc1', t>=ES(29) && t<ES(31)); show('mc2', t>=ES(30) && t<ES(31));
+    show('stat', t>=ES(31) && t<ES(32));
+    const pulse = t>=ES(26) && t<ES(27)+1 ? 1+0.03*Math.sin(t*8) : 1; $('planet').style.transform=`scale(${pulse})`;
+    show('planet', t<ES(31) || t>=ES(32)); show('earth', t<ES(31) || t>=ES(32));
+  }
+  // ---------- check + quiz text
+  if (id==='check'){
+    $('qnum').textContent='QUICK CHECK';
+    if (t < AS(8)){ $('qq').innerHTML='كيف تقول «واسع وايد» بدون <span class="en">very</span>؟'; $('qa').textContent = t>=ES(20)-0.1 ? 'vast · absolutely vast' : ''; }
+    else { $('qq').textContent='«منظر يحبس الأنفاس»؟'; $('qa').textContent = t>=ES(21)-0.1 ? 'breathtaking' : ''; }
+  }
+  if (id==='quiz' && !quizPhoto){
+    let q,qa,n;
+    if (t < ES(46)-0.05 && t < AS(14)) { n=2; q='«غريب جداً» بالإنجليزي؟'; qa = t>=ES(44)-0.1?'bizarre':''; }
+    else if (t < ES(46)-0.05) { n=3; q='«واسع بلا نهاية»؟'; qa = t>=ES(45)-0.1?'vast':''; }
+    else { n=4; q='<span class="qe">The view was <s style="text-decoration-color:#ff5a4e;text-decoration-thickness:8px">very</s> breathtaking.</span>'; qa = t>=ES(47)-0.1?'absolutely breathtaking':''; }
+    $('qnum').textContent='QUIZ '+n+' / 4'; $('qq').innerHTML=q; $('qa').textContent=qa;
+  }
+  if (quizPhoto){ show('fix',false); }
+  // ---------- subtitles
+  const ev = EV.find(e=>(e.k==='E'||e.k==='A') && t>=e.s-0.05 && t<e.e+0.25);
+  const hideSub = !ev || id==='review' && ev.k==='E' && ev.i>=35;
+  show('sub', !hideSub); show('subbg', !hideSub || split || review || quizPhoto);
+  if (ev && !hideSub){ $('sub').className = ev.k==='A' ? 'ar' : '';
+    $('sub').innerHTML = ev.k==='A' ? wrapLatin(ev.text) : ev.text.replace(/\b(vast|breathtaking|in the middle of nowhere|bizarre|believe it or not|blow your mind|Believe it or not|Vast|Breathtaking|Bizarre)\b/g,'<b>$1</b>'); }
+  // review: big word centre
+  if (review){ const i=[35,36,37,38,39,40].filter(i=>t>=ES(i)-0.1).pop(); show('card', !!i);
+    if(i){ const w=WORDS[i-35]; $('card').querySelector('.w').className='w'+(w[0].length>12?' long':''); $('card').querySelector('.w').innerHTML=w[0]+'<span class="lv">'+w[1]+'</span>'; $('card').querySelector('.g').textContent=w[2]; $('card').style.opacity=1; $('card').style.top='380px'; $('card').style.transform='translateX(-50%)'; } }
+  else $('card').style.top='150px';
+  if (quizPhoto && t>=ES(42)-0.1){ show('card', t>=ES(43)-0.1); if(t>=ES(43)-0.1){ $('card').querySelector('.w').className='w long'; $('card').querySelector('.w').innerHTML='in the middle of nowhere'; $('card').querySelector('.g').textContent='✓'; $('card').style.opacity=1; } $('qnum').textContent='QUIZ 1 / 4'; }
+}
+window.TL = {seek: t => render(t)};
+render(0);
+</script>
+</body></html>
