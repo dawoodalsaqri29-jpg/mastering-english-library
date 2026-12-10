@@ -108,3 +108,8 @@ EN: And send this to a friend who thinks Oman is just desert.
 - 137 approved Martian meteorites worldwide, 17 from Oman (Ali et al., SQU Journal for Science, Jan 2017) — say "about" and "in 2017" if asked.
 - AMADEE-18 Mars analog mission, Dhofar desert, 2018 (OeWF; VOA Learning English).
 - Blue sunset: PIA19400, dust lets blue light penetrate (NASA/JPL).
+
+## Voice (generated 10 Dec 2026)
+- EN narrator: Magellan (CJlEMfhTiz6ruIfdcWB8), eleven_v4, 1,406 credits — text in voice_en.txt
+- AR: Hamad (E00MM01nXHc0GotrlbTi), eleven_v4, 419 credits — text in voice_ar.txt
+- Sample: 55 credits. Total so far 1,880 of the 9,000 cap. ElevenLabs flow fSMuKYXIM7DNTpEsIHh6.
