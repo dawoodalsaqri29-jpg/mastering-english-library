@@ -1,0 +1,660 @@
+{
+ "total": 287.73,
+ "scenes": [
+  {
+   "id": "cold",
+   "s": 0.0,
+   "e": 16.412
+  },
+  {
+   "id": "title",
+   "s": 16.412,
+   "e": 19.612
+  },
+  {
+   "id": "r1",
+   "s": 19.612,
+   "e": 54.099
+  },
+  {
+   "id": "r2",
+   "s": 54.099,
+   "e": 91.587
+  },
+  {
+   "id": "r3",
+   "s": 91.587,
+   "e": 126.926
+  },
+  {
+   "id": "check",
+   "s": 126.926,
+   "e": 149.702
+  },
+  {
+   "id": "r4",
+   "s": 149.702,
+   "e": 175.834
+  },
+  {
+   "id": "r5",
+   "s": 175.834,
+   "e": 223.611
+  },
+  {
+   "id": "review",
+   "s": 223.611,
+   "e": 242.371
+  },
+  {
+   "id": "quiz",
+   "s": 242.371,
+   "e": 274.246
+  },
+  {
+   "id": "end",
+   "s": 274.246,
+   "e": 287.73
+  }
+ ],
+ "events": [
+  {
+   "k": "H",
+   "scene": "cold",
+   "s": 0.0,
+   "e": 0.6
+  },
+  {
+   "k": "E",
+   "i": 0,
+   "scene": "cold",
+   "s": 0.6,
+   "e": 4.757,
+   "text": "One of these photos is Mars. The other one is Oman."
+  },
+  {
+   "k": "E",
+   "i": 1,
+   "scene": "cold",
+   "s": 5.007,
+   "e": 6.6,
+   "text": "Can you tell which is which?"
+  },
+  {
+   "k": "A",
+   "i": 0,
+   "scene": "cold",
+   "s": 6.9,
+   "e": 11.059,
+   "text": "وحدة من المريخ… ووحدة من عُمان. تقدر تفرّق؟"
+  },
+  {
+   "k": "E",
+   "i": 2,
+   "scene": "cold",
+   "s": 11.359,
+   "e": 16.212,
+   "text": "Stay to the end — there's a piece of Mars that is named after an Omani place."
+  },
+  {
+   "k": "H",
+   "scene": "title",
+   "s": 16.412,
+   "e": 19.612
+  },
+  {
+   "k": "A",
+   "i": 1,
+   "scene": "r1",
+   "s": 19.612,
+   "e": 23.881,
+   "text": "الجولة الأولى. يمين ولا يسار؟ عندك ثلاث ثواني."
+  },
+  {
+   "k": "T",
+   "scene": "r1",
+   "s": 23.981,
+   "e": 26.981
+  },
+  {
+   "k": "E",
+   "i": 3,
+   "scene": "r1",
+   "s": 27.181,
+   "e": 32.588,
+   "text": "The dark dunes on the left are on Mars. NASA's Curiosity rover took this photo."
+  },
+  {
+   "k": "E",
+   "i": 4,
+   "scene": "r1",
+   "s": 32.888,
+   "e": 35.62,
+   "text": "The golden dunes on the right are in Oman."
+  },
+  {
+   "k": "E",
+   "i": 5,
+   "scene": "r1",
+   "s": 36.02,
+   "e": 40.459,
+   "text": "Both deserts are very big… but don't say \"very big\"."
+  },
+  {
+   "k": "E",
+   "i": 6,
+   "scene": "r1",
+   "s": 40.759,
+   "e": 44.494,
+   "text": "Say: vast. The desert is vast."
+  },
+  {
+   "k": "A",
+   "i": 2,
+   "scene": "r1",
+   "s": 44.794,
+   "e": 48.738,
+   "text": "vast يعني واسع بشكل كبير ما له نهاية."
+  },
+  {
+   "k": "E",
+   "i": 7,
+   "scene": "r1",
+   "s": 49.038,
+   "e": 52.154,
+   "text": "A vast desert. A vast sky. Vast."
+  },
+  {
+   "k": "E",
+   "i": 8,
+   "scene": "r1",
+   "s": 52.454,
+   "e": 53.299,
+   "text": "And remember the rule: not \"very vast\" — vast is already strong. If you want more, say \"absolutely vast\"."
+  },
+  {
+   "k": "A",
+   "i": 3,
+   "scene": "r2",
+   "s": 54.099,
+   "e": 56.827,
+   "text": "الجولة الثانية. هالجبال… وين؟"
+  },
+  {
+   "k": "T",
+   "scene": "r2",
+   "s": 56.927,
+   "e": 59.927
+  },
+  {
+   "k": "E",
+   "i": 9,
+   "scene": "r2",
+   "s": 60.127,
+   "e": 68.491,
+   "text": "These rocky hills are on Mars — a place called Murray Buttes."
+  },
+  {
+   "k": "E",
+   "i": 10,
+   "scene": "r2",
+   "s": 68.791,
+   "e": 72.982,
+   "text": "And these are in Oman."
+  },
+  {
+   "k": "E",
+   "i": 11,
+   "scene": "r2",
+   "s": 73.282,
+   "e": 75.05,
+   "text": "Wind and time shaped both of them."
+  },
+  {
+   "k": "E",
+   "i": 12,
+   "scene": "r2",
+   "s": 75.45,
+   "e": 77.886,
+   "text": "When a view is so beautiful that you stop breathing for a second, say: breathtaking."
+  },
+  {
+   "k": "A",
+   "i": 4,
+   "scene": "r2",
+   "s": 78.186,
+   "e": 81.807,
+   "text": "breathtaking يعني منظر يحبس الأنفاس."
+  },
+  {
+   "k": "E",
+   "i": 13,
+   "scene": "r2",
+   "s": 82.107,
+   "e": 87.755,
+   "text": "The view from the top was breathtaking."
+  },
+  {
+   "k": "E",
+   "i": 14,
+   "scene": "r2",
+   "s": 88.055,
+   "e": 90.787,
+   "text": "Not \"very breathtaking\". Absolutely breathtaking."
+  },
+  {
+   "k": "A",
+   "i": 5,
+   "scene": "r3",
+   "s": 91.587,
+   "e": 94.469,
+   "text": "الجولة الثالثة… هذي أصعب وحدة."
+  },
+  {
+   "k": "T",
+   "scene": "r3",
+   "s": 94.569,
+   "e": 97.569
+  },
+  {
+   "k": "E",
+   "i": 15,
+   "scene": "r3",
+   "s": 97.769,
+   "e": 101.558,
+   "text": "This one is Mars — Mount Sharp, in the distance."
+  },
+  {
+   "k": "E",
+   "i": 16,
+   "scene": "r3",
+   "s": 101.858,
+   "e": 105.406,
+   "text": "This one is Oman. No roads, no houses, no people."
+  },
+  {
+   "k": "E",
+   "i": 17,
+   "scene": "r3",
+   "s": 105.806,
+   "e": 110.484,
+   "text": "In English we say: in the middle of nowhere."
+  },
+  {
+   "k": "A",
+   "i": 6,
+   "scene": "r3",
+   "s": 110.784,
+   "e": 116.686,
+   "text": "in the middle of nowhere يعني مكان بعيد وفاضي، لا ناس ولا بيوت."
+  },
+  {
+   "k": "E",
+   "i": 18,
+   "scene": "r3",
+   "s": 116.986,
+   "e": 120.041,
+   "text": "And believe it or not — scientists came to the desert of Dhofar to practise living on Mars."
+  },
+  {
+   "k": "E",
+   "i": 19,
+   "scene": "r3",
+   "s": 120.341,
+   "e": 126.126,
+   "text": "In 2018, a team tested Mars equipment in the middle of nowhere… in Oman."
+  },
+  {
+   "k": "A",
+   "i": 7,
+   "scene": "check",
+   "s": 126.926,
+   "e": 131.41,
+   "text": "سؤال سريع قبل نكمل: كيف تقول «واسع وايد» بدون very؟"
+  },
+  {
+   "k": "T",
+   "scene": "check",
+   "s": 131.51,
+   "e": 134.51
+  },
+  {
+   "k": "E",
+   "i": 20,
+   "scene": "check",
+   "s": 134.71,
+   "e": 140.329,
+   "text": "Vast. Absolutely vast."
+  },
+  {
+   "k": "A",
+   "i": 8,
+   "scene": "check",
+   "s": 140.829,
+   "e": 142.728,
+   "text": "و«منظر يحبس الأنفاس»؟"
+  },
+  {
+   "k": "T",
+   "scene": "check",
+   "s": 142.828,
+   "e": 145.828
+  },
+  {
+   "k": "E",
+   "i": 21,
+   "scene": "check",
+   "s": 146.028,
+   "e": 148.902,
+   "text": "Breathtaking."
+  },
+  {
+   "k": "A",
+   "i": 9,
+   "scene": "r4",
+   "s": 149.702,
+   "e": 154.602,
+   "text": "الجولة الرابعة. غروب أزرق… ولا غروب برتقالي. وين المريخ؟"
+  },
+  {
+   "k": "T",
+   "scene": "r4",
+   "s": 154.702,
+   "e": 157.702
+  },
+  {
+   "k": "E",
+   "i": 22,
+   "scene": "r4",
+   "s": 157.902,
+   "e": 158.966,
+   "text": "Most people choose the orange one. But the blue sunset is on Mars!"
+  },
+  {
+   "k": "E",
+   "i": 23,
+   "scene": "r4",
+   "s": 159.266,
+   "e": 163.68,
+   "text": "Dust on Mars lets blue light through near the sun."
+  },
+  {
+   "k": "E",
+   "i": 24,
+   "scene": "r4",
+   "s": 163.98,
+   "e": 167.191,
+   "text": "When something is very strange, say: bizarre."
+  },
+  {
+   "k": "A",
+   "i": 10,
+   "scene": "r4",
+   "s": 167.491,
+   "e": 171.147,
+   "text": "bizarre يعني غريب جداً، شي ما تتوقعه."
+  },
+  {
+   "k": "E",
+   "i": 25,
+   "scene": "r4",
+   "s": 171.447,
+   "e": 174.934,
+   "text": "A blue sunset on a red planet. Bizarre!"
+  },
+  {
+   "k": "E",
+   "i": 26,
+   "scene": "r5",
+   "s": 175.834,
+   "e": 179.481,
+   "text": "And now, the biggest surprise."
+  },
+  {
+   "k": "E",
+   "i": 27,
+   "scene": "r5",
+   "s": 179.881,
+   "e": 182.132,
+   "text": "Believe it or not, pieces of Mars have fallen in Oman."
+  },
+  {
+   "k": "A",
+   "i": 11,
+   "scene": "r5",
+   "s": 182.432,
+   "e": 185.689,
+   "text": "believe it or not يعني صدّق أو لا تصدّق."
+  },
+  {
+   "k": "E",
+   "i": 28,
+   "scene": "r5",
+   "s": 185.989,
+   "e": 189.806,
+   "text": "Long ago, a rock flew off Mars, travelled through space, and landed in the desert of Oman."
+  },
+  {
+   "k": "E",
+   "i": 29,
+   "scene": "r5",
+   "s": 190.206,
+   "e": 196.212,
+   "text": "Scientists named it \"Dhofar 019\"."
+  },
+  {
+   "k": "E",
+   "i": 30,
+   "scene": "r5",
+   "s": 196.512,
+   "e": 199.73,
+   "text": "Another one from Mars, found in Al Wusta, is called \"Sayh al Uhaymir 005\"."
+  },
+  {
+   "k": "E",
+   "i": 31,
+   "scene": "r5",
+   "s": 200.03,
+   "e": 205.791,
+   "text": "Out of about 137 approved Martian meteorites in the world, 17 were found in Oman."
+  },
+  {
+   "k": "E",
+   "i": 32,
+   "scene": "r5",
+   "s": 206.191,
+   "e": 213.065,
+   "text": "A piece of Mars with an Omani name… that's going to blow your mind."
+  },
+  {
+   "k": "A",
+   "i": 12,
+   "scene": "r5",
+   "s": 213.365,
+   "e": 217.746,
+   "text": "blow your mind يعني شي يدهشك لدرجة ما تصدّق."
+  },
+  {
+   "k": "E",
+   "i": 33,
+   "scene": "r5",
+   "s": 218.046,
+   "e": 222.711,
+   "text": "Please don't collect or sell meteorites — they belong to Oman's heritage."
+  },
+  {
+   "k": "E",
+   "i": 34,
+   "scene": "review",
+   "s": 223.611,
+   "e": 228.243,
+   "text": "Let's review."
+  },
+  {
+   "k": "E",
+   "i": 35,
+   "scene": "review",
+   "s": 228.543,
+   "e": 229.308,
+   "text": "Vast."
+  },
+  {
+   "k": "E",
+   "i": 36,
+   "scene": "review",
+   "s": 230.208,
+   "e": 231.104,
+   "text": "Breathtaking."
+  },
+  {
+   "k": "E",
+   "i": 37,
+   "scene": "review",
+   "s": 232.004,
+   "e": 233.057,
+   "text": "In the middle of nowhere."
+  },
+  {
+   "k": "E",
+   "i": 38,
+   "scene": "review",
+   "s": 233.957,
+   "e": 235.534,
+   "text": "Bizarre."
+  },
+  {
+   "k": "E",
+   "i": 39,
+   "scene": "review",
+   "s": 236.434,
+   "e": 238.953,
+   "text": "Believe it or not."
+  },
+  {
+   "k": "E",
+   "i": 40,
+   "scene": "review",
+   "s": 239.853,
+   "e": 241.471,
+   "text": "Blow your mind."
+  },
+  {
+   "k": "E",
+   "i": 41,
+   "scene": "quiz",
+   "s": 242.371,
+   "e": 243.955,
+   "text": "Now, a quick quiz."
+  },
+  {
+   "k": "E",
+   "i": 42,
+   "scene": "quiz",
+   "s": 244.255,
+   "e": 245.503,
+   "text": "Where is this place?"
+  },
+  {
+   "k": "T",
+   "scene": "quiz",
+   "s": 245.603,
+   "e": 248.603
+  },
+  {
+   "k": "E",
+   "i": 43,
+   "scene": "quiz",
+   "s": 248.803,
+   "e": 250.463,
+   "text": "In the middle of nowhere."
+  },
+  {
+   "k": "A",
+   "i": 13,
+   "scene": "quiz",
+   "s": 251.063,
+   "e": 253.574,
+   "text": "وش معنى «غريب جداً» بالإنجليزي؟"
+  },
+  {
+   "k": "T",
+   "scene": "quiz",
+   "s": 253.674,
+   "e": 256.674
+  },
+  {
+   "k": "E",
+   "i": 44,
+   "scene": "quiz",
+   "s": 256.874,
+   "e": 257.856,
+   "text": "Bizarre."
+  },
+  {
+   "k": "A",
+   "i": 14,
+   "scene": "quiz",
+   "s": 258.456,
+   "e": 259.956,
+   "text": "و«واسع بلا نهاية»؟"
+  },
+  {
+   "k": "T",
+   "scene": "quiz",
+   "s": 260.056,
+   "e": 263.056
+  },
+  {
+   "k": "E",
+   "i": 45,
+   "scene": "quiz",
+   "s": 263.256,
+   "e": 264.278,
+   "text": "Vast."
+  },
+  {
+   "k": "E",
+   "i": 46,
+   "scene": "quiz",
+   "s": 264.878,
+   "e": 268.044,
+   "text": "Fix it: The view was very breathtaking."
+  },
+  {
+   "k": "T",
+   "scene": "quiz",
+   "s": 268.144,
+   "e": 271.144
+  },
+  {
+   "k": "E",
+   "i": 47,
+   "scene": "quiz",
+   "s": 271.344,
+   "e": 273.446,
+   "text": "Absolutely breathtaking."
+  },
+  {
+   "k": "A",
+   "i": 15,
+   "scene": "end",
+   "s": 274.246,
+   "e": 277.683,
+   "text": "كم جولة جبتها صح من خمس؟ اكتب رقمك في التعليقات"
+  },
+  {
+   "k": "E",
+   "i": 48,
+   "scene": "end",
+   "s": 277.983,
+   "e": 281.428,
+   "text": "And send this to a friend who thinks Oman is just desert."
+  },
+  {
+   "k": "H",
+   "scene": "end",
+   "s": 281.728,
+   "e": 287.728
+  }
+ ]
+}
