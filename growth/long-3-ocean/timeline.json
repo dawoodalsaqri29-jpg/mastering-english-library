@@ -1,0 +1,1359 @@
+{
+"total": 732.74,
+"events": [
+{
+"k": "E",
+"text": "Not a very big squid. A colossal squid.",
+"s": 0.6,
+"e": 4.056,
+"depth": 0,
+"vis": "colossal",
+"zone": "0",
+"fix": [
+"a very big squid",
+"a COLOSSAL squid"
+]
+},
+{
+"k": "E",
+"text": "In 1843, a famous scientist said: below five hundred and fifty metres, nothing can live.",
+"s": 4.406,
+"e": 11.734,
+"depth": 0,
+"vis": "forbes",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "He was wrong. Very wrong.",
+"s": 12.084,
+"e": 14.329,
+"depth": 0,
+"vis": "forbes",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "Down there, something has lived for almost four hundred years.",
+"s": 14.679,
+"e": 18.744,
+"depth": 0,
+"vis": "greenland",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "Something made a sound that travelled across the Pacific.",
+"s": 19.094,
+"e": 22.173,
+"depth": 0,
+"vis": "sound",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "And something lives eight thousand metres down… where the pressure should crush it.",
+"s": 22.523,
+"e": 27.261,
+"depth": 0,
+"vis": "trench",
+"zone": "0"
+},
+{
+"k": "A",
+"text": "اليوم بننزل لقاع المحيط… خطوة بخطوة. ومع كل عمق، كلمة إنجليزية جديدة.",
+"s": 27.611,
+"e": 33.67,
+"depth": 0,
+"vis": "trench",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "Twelve words. Five zones. One question: what is really down there?",
+"s": 33.97,
+"e": 39.671,
+"depth": 0,
+"vis": "title",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "Let's go down.",
+"s": 40.021,
+"e": 40.838,
+"depth": 0,
+"vis": "ship2",
+"zone": "0"
+},
+{
+"k": "E",
+"text": "Here is how this dive works.",
+"s": 44.588,
+"e": 46.347,
+"depth": 0,
+"vis": "ship2",
+"zone": "1"
+},
+{
+"k": "E",
+"text": "Watch the gauge on the right. It shows how deep we are.",
+"s": 46.697,
+"e": 49.653,
+"depth": 0,
+"vis": "gaugeintro",
+"zone": "1"
+},
+{
+"k": "E",
+"text": "In every zone you will learn a word, and at the end of every zone… a quick quiz.",
+"s": 50.003,
+"e": 54.673,
+"depth": 0,
+"vis": "gaugeintro",
+"zone": "1"
+},
+{
+"k": "A",
+"text": "كل ما تجاوب صح، حط لنفسك نقطة. وفي الآخر شوف كم جبت من خمسة.",
+"s": 55.023,
+"e": 59.697,
+"depth": 0,
+"vis": "gaugeintro",
+"zone": "1"
+},
+{
+"k": "E",
+"text": "Ready? We start at the surface. And we start in Oman.",
+"s": 59.997,
+"e": 64.146,
+"depth": 0,
+"vis": "humpback",
+"zone": "1"
+},
+{
+"k": "E",
+"text": "The Arabian Sea. Warm water, bright sunlight, and some very special whales.",
+"s": 67.296,
+"e": 73.02,
+"depth": 0,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Most humpback whales travel thousands of kilometres every year.",
+"s": 73.37,
+"e": 77.137,
+"depth": 9,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "But the humpbacks off Oman don't leave. They stay here, all year.",
+"s": 77.487,
+"e": 81.783,
+"depth": 18,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Scientists studied their genes, and they found something amazing.",
+"s": 82.133,
+"e": 85.818,
+"depth": 27,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "These whales have been cut off from other humpbacks for about seventy thousand years.",
+"s": 86.168,
+"e": 91.069,
+"depth": 36,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "In English, we say they are isolated.",
+"s": 91.419,
+"e": 94.035,
+"depth": 45,
+"vis": "humpback",
+"zone": "2",
+"word": "isolated"
+},
+{
+"k": "A",
+"text": "isolated يعني معزول، بعيد عن الباقين.",
+"s": 94.385,
+"e": 97.856,
+"depth": 55,
+"vis": "humpback",
+"zone": "2",
+"word": "isolated"
+},
+{
+"k": "E",
+"text": "Isolated. The most isolated humpback whales on Earth.",
+"s": 98.156,
+"e": 102.291,
+"depth": 64,
+"vis": "humpback",
+"zone": "2",
+"word": "isolated"
+},
+{
+"k": "E",
+"text": "And there are not many of them. Scientists counted about eighty-two.",
+"s": 102.641,
+"e": 106.509,
+"depth": 73,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "That is why they are endangered.",
+"s": 106.859,
+"e": 108.546,
+"depth": 82,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Now, look at the water at night.",
+"s": 108.896,
+"e": 111.003,
+"depth": 91,
+"vis": "glow1",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "On some beaches in Oman, the waves glow blue.",
+"s": 111.353,
+"e": 114.552,
+"depth": 100,
+"vis": "glow2",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Don't say \"the sea is lighting\". Say: the sea is glowing.",
+"s": 114.902,
+"e": 119.239,
+"depth": 109,
+"vis": "glow2",
+"zone": "2",
+"word": "glow",
+"fix": [
+"the sea is lighting",
+"the sea is glowing"
+]
+},
+{
+"k": "A",
+"text": "glow يعني يتوهّج… يضوي بنور هادي.",
+"s": 119.589,
+"e": 123.246,
+"depth": 118,
+"vis": "glow2",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "The glow comes from tiny living things called Noctiluca. When the water moves, they shine.",
+"s": 123.546,
+"e": 129.525,
+"depth": 127,
+"vis": "glow2",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Beautiful, right? But there is a dark side to this story.",
+"s": 129.875,
+"e": 133.456,
+"depth": 136,
+"vis": "glow1",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Noctiluca loves water with very little oxygen.",
+"s": 133.806,
+"e": 137.034,
+"depth": 145,
+"vis": "glow2",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "And just below us, the Arabian Sea has one of the biggest \"dead zones\" in the world.",
+"s": 137.384,
+"e": 142.354,
+"depth": 155,
+"vis": "deadzone",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "A layer of water with almost no oxygen. Scientists say it is larger than Scotland.",
+"s": 142.704,
+"e": 148.425,
+"depth": 164,
+"vis": "deadzone",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "So the beautiful glow… is connected to a sea that is struggling to breathe.",
+"s": 148.775,
+"e": 153.378,
+"depth": 173,
+"vis": "glow2",
+"zone": "2"
+},
+{
+"k": "A",
+"text": "سؤال: كم سنة هذي الحيتان معزولة؟ ألف؟ عشرة آلاف؟ ولا سبعين ألف؟",
+"s": 153.728,
+"e": 159.397,
+"depth": 182,
+"vis": "glow2",
+"zone": "2"
+},
+{
+"k": "T",
+"quiz": 1,
+"s": 159.697,
+"e": 162.697,
+"depth": 181.8181818181818,
+"vis": "glow2"
+},
+{
+"k": "E",
+"text": "Seventy thousand years. Give yourself a point.",
+"s": 162.997,
+"e": 166.391,
+"depth": 191,
+"vis": "humpback",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Now we leave the sunlight. Below two hundred metres… the light starts to die.",
+"s": 166.741,
+"e": 171.972,
+"depth": 200,
+"vis": "deep1",
+"zone": "2"
+},
+{
+"k": "E",
+"text": "Two hundred metres. Blue. Then dark blue. Then almost black.",
+"s": 175.122,
+"e": 180.294,
+"depth": 200,
+"vis": "deep1",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "This is the twilight zone.",
+"s": 180.644,
+"e": 182.481,
+"depth": 230,
+"vis": "deep1",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "Remember the scientist from the beginning? His name was Edward Forbes.",
+"s": 182.831,
+"e": 187.186,
+"depth": 259,
+"vis": "forbes",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "In 1843, he studied the Aegean Sea. The deeper he looked, the less life he found.",
+"s": 187.536,
+"e": 194.226,
+"depth": 289,
+"vis": "forbes",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "So he made a bold prediction: below about five hundred and fifty metres, there is no life at all.",
+"s": 194.576,
+"e": 201.235,
+"depth": 319,
+"vis": "forbes",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "We just passed his line. Let's see if he was right.",
+"s": 201.585,
+"e": 204.536,
+"depth": 600,
+"vis": "deep1",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "First: the barreleye fish. Its head is transparent… you can see inside it.",
+"s": 204.886,
+"e": 210.216,
+"depth": 600,
+"vis": "barreleye",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "Next: the vampire squid. It lives in water with very little oxygen… like the dead zone near Oman.",
+"s": 210.566,
+"e": 217.329,
+"depth": 600,
+"vis": "deadzone",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "And then, in March 2025, a camera at six hundred metres filmed something nobody had ever seen alive.",
+"s": 217.679,
+"e": 225.617,
+"depth": 600,
+"vis": "colossal",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "A colossal squid.",
+"s": 225.967,
+"e": 227.588,
+"depth": 600,
+"vis": "colossal",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "Scientists described this animal one hundred years earlier, from pieces found in the stomach of a sperm whale.",
+"s": 227.938,
+"e": 234.049,
+"depth": 600,
+"vis": "colossal",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "But for a whole century, no one had filmed a living one.",
+"s": 234.399,
+"e": 237.843,
+"depth": 600,
+"vis": "colossal",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "That baby was only about thirty centimetres. But adults may grow to about seven metres… and around five hundred kilograms.",
+"s": 238.193,
+"e": 245.938,
+"depth": 600,
+"vis": "colossal",
+"zone": "3"
+},
+{
+"k": "A",
+"text": "colossal يعني ضخم بشكل هائل.",
+"s": 246.288,
+"e": 249.175,
+"depth": 600,
+"vis": "colossal",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "The heaviest invertebrate we know. Colossal.",
+"s": 249.475,
+"e": 252.657,
+"depth": 615,
+"vis": "colossal",
+"zone": "3",
+"word": "colossal"
+},
+{
+"k": "E",
+"text": "Its cousin, the giant squid, is just as hard to find.",
+"s": 253.007,
+"e": 256.51,
+"depth": 644,
+"vis": "giantsquid",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "In 2019, scientist Edith Widder used a camera with a glowing lure, and filmed a giant squid in the Gulf of Mexico, seven hundred and fifty-nine metres down.",
+"s": 256.86,
+"e": 267.265,
+"depth": 759,
+"vis": "glow2",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "An animal that is very hard to find or film is elusive.",
+"s": 267.615,
+"e": 271.489,
+"depth": 759,
+"vis": "giantsquid",
+"zone": "3",
+"word": "elusive"
+},
+{
+"k": "A",
+"text": "elusive يعني صعب تلقاه أو تمسكه.",
+"s": 271.839,
+"e": 274.81,
+"depth": 759,
+"vis": "giantsquid",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "The giant squid is one of the most elusive animals on the planet.",
+"s": 275.11,
+"e": 278.826,
+"depth": 763,
+"vis": "giantsquid",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "And in 2020, near Australia, scientists found this: a living spiral, about fifteen metres across.",
+"s": 279.176,
+"e": 286.781,
+"depth": 793,
+"vis": "spiral",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "It is not one animal. It is a colony of thousands of tiny bodies working together.",
+"s": 287.131,
+"e": 292.37,
+"depth": 822,
+"vis": "spiral",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "Strange, quiet, and a little scary. In English: eerie.",
+"s": 292.72,
+"e": 297.711,
+"depth": 852,
+"vis": "spiral",
+"zone": "3",
+"word": "eerie"
+},
+{
+"k": "A",
+"text": "eerie يعني غريب ومخيف شوي.",
+"s": 298.061,
+"e": 300.745,
+"depth": 881,
+"vis": "spiral",
+"zone": "3"
+},
+{
+"k": "A",
+"text": "صحّح الجملة: The water is more deep here.",
+"s": 301.045,
+"e": 304.277,
+"depth": 911,
+"vis": "deep2",
+"zone": "3"
+},
+{
+"k": "T",
+"quiz": 2,
+"s": 304.577,
+"e": 307.577,
+"depth": 911.1111111111111,
+"vis": "deep2"
+},
+{
+"k": "E",
+"text": "The water is deeper here. Not \"more deep\" — deeper.",
+"s": 307.877,
+"e": 311.704,
+"depth": 941,
+"vis": "deep2",
+"zone": "3",
+"fix": [
+"more deep",
+"deeper"
+]
+},
+{
+"k": "E",
+"text": "Forbes said nothing lives here. We have already seen fish, squid and a fifteen-metre colony.",
+"s": 312.054,
+"e": 318.041,
+"depth": 970,
+"vis": "forbes",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "But the next zone is darker. And it is where the legends come from.",
+"s": 318.391,
+"e": 322.498,
+"depth": 1000,
+"vis": "deep3",
+"zone": "3"
+},
+{
+"k": "E",
+"text": "One thousand metres. No sunlight reaches here. None.",
+"s": 325.648,
+"e": 330.16,
+"depth": 1000,
+"vis": "deep3",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "It is pitch-black.",
+"s": 330.51,
+"e": 331.984,
+"depth": 1130,
+"vis": "deep3",
+"zone": "4",
+"word": "pitch-black"
+},
+{
+"k": "A",
+"text": "pitch-black يعني ظلام دامس.",
+"s": 332.334,
+"e": 335.067,
+"depth": 1261,
+"vis": "deep3",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "In 1934, two men went down in a steel ball called the bathysphere, off Bermuda. They reached nine hundred and twenty-three metres.",
+"s": 335.367,
+"e": 344.869,
+"depth": 1261,
+"vis": "bathy",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "Through a tiny window, William Beebe saw fish that made their own light.",
+"s": 345.219,
+"e": 349.899,
+"depth": 1522,
+"vis": "bathy",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "Down here, light is a weapon. The anglerfish has a glowing lure on its head.",
+"s": 350.249,
+"e": 355.848,
+"depth": 1652,
+"vis": "glow2",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "And the male? He bites the female… and stays attached to her for life.",
+"s": 356.198,
+"e": 360.97,
+"depth": 1783,
+"vis": "angler3",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "But the strangest stories from the deep are not about real fish.",
+"s": 361.32,
+"e": 364.949,
+"depth": 1913,
+"vis": "kraken",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "In 1752, a bishop in Norway, Erik Pontoppidan, wrote about a monster called the Kraken.",
+"s": 365.299,
+"e": 372.158,
+"depth": 2043,
+"vis": "kraken",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "He said it was round, full of arms, and about a mile and a half across.",
+"s": 372.508,
+"e": 377.035,
+"depth": 2174,
+"vis": "kraken",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "A story that people tell for hundreds of years, but cannot prove, is a legend.",
+"s": 377.385,
+"e": 382.391,
+"depth": 2304,
+"vis": "kraken",
+"zone": "4",
+"word": "legend"
+},
+{
+"k": "A",
+"text": "legend يعني أسطورة.",
+"s": 382.741,
+"e": 384.718,
+"depth": 2435,
+"vis": "kraken",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "The Kraken is a legend. But the animals behind it are real… the giant and colossal squid we just met.",
+"s": 385.018,
+"e": 392.297,
+"depth": 2565,
+"vis": "colossal",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "Now… close your eyes for a moment. Listen.",
+"s": 392.647,
+"e": 395.968,
+"depth": 2696,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "S",
+"snd": "bloop",
+"s": 396.318,
+"e": 402.818,
+"depth": 2826.086956521739,
+"vis": "sound"
+},
+{
+"k": "E",
+"text": "In 1997, underwater microphones across the Pacific recorded this. Scientists called it \"the Bloop\".",
+"s": 403.318,
+"e": 411.061,
+"depth": 2826,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "Some people said: a giant sea monster.",
+"s": 411.411,
+"e": 414.329,
+"depth": 2957,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "The real answer? Ice. A huge iceberg cracking near Antarctica.",
+"s": 414.679,
+"e": 419.87,
+"depth": 3087,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "S",
+"snd": "julia",
+"s": 420.22,
+"e": 426.72,
+"depth": 3217.391304347826,
+"vis": "sound"
+},
+{
+"k": "E",
+"text": "This one, called \"Julia\", came in 1999. Again, probably an iceberg, stuck on the sea floor.",
+"s": 427.22,
+"e": 433.863,
+"depth": 3217,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "S",
+"snd": "upsweep",
+"s": 434.213,
+"e": 440.713,
+"depth": 3347.826086956522,
+"vis": "sound"
+},
+{
+"k": "E",
+"text": "But this one, \"Upsweep\", has been heard since 1991. And scientists still don't know exactly what makes it.",
+"s": 441.213,
+"e": 448.645,
+"depth": 3348,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "A sound like that can send shivers down your spine.",
+"s": 448.995,
+"e": 451.996,
+"depth": 3478,
+"vis": "sound",
+"zone": "4",
+"word": "shivers"
+},
+{
+"k": "A",
+"text": "send shivers down your spine يعني شي يقشعر له جسمك من الخوف.",
+"s": 452.346,
+"e": 456.886,
+"depth": 3609,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "A",
+"text": "الـBloop كان: وحش بحري؟ حوت؟ ولا جبل جليد؟",
+"s": 457.186,
+"e": 461.01,
+"depth": 3739,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "T",
+"quiz": 3,
+"s": 461.31,
+"e": 464.31,
+"depth": 3739.1304347826085,
+"vis": "sound"
+},
+{
+"k": "E",
+"text": "Ice. The Bloop was an icequake, not a monster.",
+"s": 464.61,
+"e": 468.444,
+"depth": 3870,
+"vis": "sound",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "Legends are fun. But the real deep sea is even stranger. Let's go down to the abyss.",
+"s": 468.794,
+"e": 474.909,
+"depth": 4000,
+"vis": "ship2",
+"zone": "4"
+},
+{
+"k": "E",
+"text": "Four thousand metres. The ocean floor.",
+"s": 478.059,
+"e": 481.255,
+"depth": 4000,
+"vis": "deep4",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "In 1872, a British ship, HMS Challenger, sailed around the world for almost four years to test Forbes's idea.",
+"s": 481.605,
+"e": 489.769,
+"depth": 4125,
+"vis": "forbes",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "They pulled up animals from the deep again and again. About four thousand seven hundred new species.",
+"s": 490.119,
+"e": 496.337,
+"depth": 4250,
+"vis": "challenger_crew",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "Forbes was wrong. Life was everywhere.",
+"s": 496.687,
+"e": 500.058,
+"depth": 4375,
+"vis": "forbes",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "The deep, dark bottom of the ocean has a name in English: the abyss.",
+"s": 500.408,
+"e": 504.834,
+"depth": 4500,
+"vis": "deep4",
+"zone": "5",
+"word": "abyss"
+},
+{
+"k": "A",
+"text": "abyss يعني الأعماق السحيقة… الهاوية.",
+"s": 505.184,
+"e": 508.793,
+"depth": 4625,
+"vis": "deep4",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "In 1977, a small submarine called Alvin found hot springs on the sea floor near the Galápagos.",
+"s": 509.093,
+"e": 515.606,
+"depth": 4750,
+"vis": "vent2",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "Around them: crabs, clams and giant tube worms. Life that does not need the sun at all. It lives on chemicals.",
+"s": 515.956,
+"e": 524.37,
+"depth": 4875,
+"vis": "vent1",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "And when a whale dies, its body falls to the abyss… and becomes a city of life for years.",
+"s": 524.72,
+"e": 531.803,
+"depth": 5000,
+"vis": "deep4",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "Even today, scientists find more than one thousand one hundred new ocean species in a single year.",
+"s": 532.153,
+"e": 538.87,
+"depth": 5125,
+"vis": "rov",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "Most of the deep sea has never been seen. It is uncharted.",
+"s": 539.22,
+"e": 543.175,
+"depth": 5250,
+"vis": "dumbo",
+"zone": "5",
+"word": "uncharted"
+},
+{
+"k": "A",
+"text": "uncharted يعني ما أحد رسم له خريطة… مجهول.",
+"s": 543.525,
+"e": 547.284,
+"depth": 5375,
+"vis": "dumbo",
+"zone": "5"
+},
+{
+"k": "A",
+"text": "صحّح: This shark has 392 years.",
+"s": 547.584,
+"e": 551.711,
+"depth": 5500,
+"vis": "greenland",
+"zone": "5"
+},
+{
+"k": "T",
+"quiz": 4,
+"s": 552.011,
+"e": 555.011,
+"depth": 5500.0,
+"vis": "greenland"
+},
+{
+"k": "E",
+"text": "This shark is about three hundred and ninety-two years old.",
+"s": 555.311,
+"e": 558.852,
+"depth": 5625,
+"vis": "greenland",
+"zone": "5",
+"fix": [
+"This shark has 392 years.",
+"This shark is 392 years old."
+]
+},
+{
+"k": "E",
+"text": "And that is real: the Greenland shark. Scientists estimate one female was about three hundred and ninety-two years old… plus or minus one hundred and twenty.",
+"s": 559.202,
+"e": 569.131,
+"depth": 5750,
+"vis": "greenland",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "She could have been alive before Pontoppidan wrote about the Kraken.",
+"s": 569.481,
+"e": 572.871,
+"depth": 5875,
+"vis": "kraken",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "But we are not at the bottom yet. There is one more zone. The deepest one.",
+"s": 573.221,
+"e": 578.337,
+"depth": 6000,
+"vis": "deep5",
+"zone": "5"
+},
+{
+"k": "E",
+"text": "Six thousand metres. We are now inside the ocean trenches.",
+"s": 581.487,
+"e": 585.78,
+"depth": 6000,
+"vis": "deep5",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "Every ten metres down adds the weight of the whole atmosphere again.",
+"s": 586.13,
+"e": 590.461,
+"depth": 6308,
+"vis": "pressure",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "At the bottom, the pressure is more than one thousand times what you feel right now.",
+"s": 590.811,
+"e": 595.597,
+"depth": 6617,
+"vis": "pressure",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "We call it crushing pressure.",
+"s": 595.947,
+"e": 597.942,
+"depth": 6925,
+"vis": "pressure",
+"zone": "6",
+"word": "crushing"
+},
+{
+"k": "A",
+"text": "crushing pressure يعني ضغط ساحق… يسحق أي شي.",
+"s": 598.292,
+"e": 602.365,
+"depth": 7234,
+"vis": "pressure",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "On the twenty-third of January, 1960, two men went all the way down: Jacques Piccard and Don Walsh, in the Trieste.",
+"s": 602.665,
+"e": 610.96,
+"depth": 7542,
+"vis": "trieste_ship",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "Almost five hours down. About ten thousand nine hundred metres. They stayed only about twenty minutes.",
+"s": 611.31,
+"e": 618.211,
+"depth": 10900,
+"vis": "trieste",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "The deepest point on Earth, the Challenger Deep, is about eleven kilometres down. Put Mount Everest inside it, and the top would still be under water.",
+"s": 618.561,
+"e": 627.677,
+"depth": 10935,
+"vis": "everest",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "Is there life here? Forbes said no life below five hundred and fifty metres.",
+"s": 628.027,
+"e": 632.814,
+"depth": 10935,
+"vis": "forbes",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "In 2022, a camera near Japan filmed a small, pale fish… swimming at eight thousand three hundred and thirty-six metres.",
+"s": 633.164,
+"e": 642.115,
+"depth": 10935,
+"vis": "snail",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "A snailfish. The deepest fish ever filmed.",
+"s": 642.465,
+"e": 646.011,
+"depth": 10935,
+"vis": "snail",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "Fifteen times deeper than Forbes's line.",
+"s": 646.361,
+"e": 649.138,
+"depth": 10935,
+"vis": "forbes",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "A fish swimming under that crushing pressure… it's out of this world.",
+"s": 649.488,
+"e": 654.189,
+"depth": 10935,
+"vis": "pressure",
+"zone": "6",
+"word": "otw"
+},
+{
+"k": "A",
+"text": "out of this world يعني شي خيالي… ما ينوصف.",
+"s": 654.539,
+"e": 658.252,
+"depth": 10935,
+"vis": "snail",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "And remember the strange sounds? One more was solved in 2024: the \"biotwang\" near the Mariana Trench. It was a whale — a Bryde's whale.",
+"s": 658.552,
+"e": 673.155,
+"depth": 10935,
+"vis": "sound",
+"zone": "6"
+},
+{
+"k": "S",
+"snd": "biotwang",
+"s": 673.505,
+"e": 679.505,
+"depth": 10935,
+"vis": "sound"
+},
+{
+"k": "A",
+"text": "آخر سؤال: أعمق سمكة تصوّرت كانت على عمق كم؟",
+"s": 679.905,
+"e": 683.728,
+"depth": 10935,
+"vis": "sound",
+"zone": "6"
+},
+{
+"k": "T",
+"quiz": 5,
+"s": 684.028,
+"e": 687.028,
+"depth": 10935,
+"vis": "sound"
+},
+{
+"k": "E",
+"text": "Eight thousand three hundred and thirty-six metres.",
+"s": 687.328,
+"e": 689.872,
+"depth": 10935,
+"vis": "snail",
+"zone": "6"
+},
+{
+"k": "E",
+"text": "Let's go back up. Say each word with me.",
+"s": 690.222,
+"e": 694.542,
+"depth": 10935,
+"vis": "review",
+"zone": "7"
+},
+{
+"k": "E",
+"text": "Isolated. Glow. Colossal. Elusive. Eerie. Pitch-black.",
+"s": 694.892,
+"e": 699.293,
+"depth": 5468,
+"vis": "humpback",
+"zone": "7"
+},
+{
+"k": "E",
+"text": "Legend. Send shivers down your spine. Uncharted. Abyss. Crushing pressure. Out of this world.",
+"s": 699.643,
+"e": 711.074,
+"depth": 0,
+"vis": "kraken",
+"zone": "7"
+},
+{
+"k": "E",
+"text": "And now we are back where we started. On a beach in Oman, where the waves glow.",
+"s": 711.424,
+"e": 716.692,
+"depth": 0,
+"vis": "glow2",
+"zone": "8"
+},
+{
+"k": "E",
+"text": "The deep ocean is not empty. It never was.",
+"s": 717.042,
+"e": 720.416,
+"depth": 0,
+"vis": "glow1",
+"zone": "8"
+},
+{
+"k": "A",
+"text": "كم سؤال جبته صح من خمسة؟ وأي كلمة قشعرت جسمك؟ اكتبها في التعليقات 👇",
+"s": 720.766,
+"e": 725.529,
+"depth": 0,
+"vis": "glow1",
+"zone": "8"
+},
+{
+"k": "E",
+"text": "Send this to a friend who loves the sea.",
+"s": 725.829,
+"e": 728.388,
+"depth": 0,
+"vis": "glow2",
+"zone": "8"
+}
+],
+"cards": [
+{
+"k": "title",
+"s": 41.188,
+"e": 44.388
+},
+{
+"k": "zone",
+"z": "2",
+"card": [
+"ZONE 1",
+"SUNLIGHT",
+"0 – 200 m",
+"منطقة الضوء"
+],
+"s": 64.496,
+"e": 67.096
+},
+{
+"k": "zone",
+"z": "3",
+"card": [
+"ZONE 2",
+"TWILIGHT",
+"200 – 1,000 m",
+"منطقة الشفق"
+],
+"s": 172.322,
+"e": 174.922
+},
+{
+"k": "zone",
+"z": "4",
+"card": [
+"ZONE 3",
+"MIDNIGHT",
+"1,000 – 4,000 m",
+"منطقة الظلام"
+],
+"s": 322.848,
+"e": 325.448
+},
+{
+"k": "zone",
+"z": "5",
+"card": [
+"ZONE 4",
+"ABYSS",
+"4,000 – 6,000 m",
+"الأعماق السحيقة"
+],
+"s": 475.259,
+"e": 477.859
+},
+{
+"k": "zone",
+"z": "6",
+"card": [
+"ZONE 5",
+"HADAL",
+"6,000 – 11,000 m",
+"الخنادق"
+],
+"s": 578.687,
+"e": 581.287
+},
+{
+"k": "end",
+"s": 728.738,
+"e": 732.74
+}
+],
+"has": {
+"angler2": 1,
+"giantsquid": 1,
+"goblin": 1,
+"trieste": 1,
+"vampire_live": 1,
+"vent1": 1,
+"vent3": 1,
+"whalefall3": 1
+}
+}

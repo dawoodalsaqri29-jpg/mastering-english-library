@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url("file:///home/claude/igpush/growth/fonts/Cairo%255Bslnt,wght%255D.ttf")}
+@font-face{font-family:Inter;src:url("file:///home/claude/igpush/growth/fonts/Inter%255Bopsz,wght%255D.ttf")}
+:root{--gold:#ffd25a;--cyan:#5ee7ff;--red:#ff5a4e;--green:#33e0a0;--ink:#020812}
+*{box-sizing:border-box}html{zoom:2}
+body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;color:#fff;font-family:Cairo;position:relative}
+.L{position:absolute;inset:0}.en{font-family:Inter;direction:ltr;unicode-bidi:isolate}.hide{display:none!important}
+#ph{overflow:hidden}#ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+#tint{pointer-events:none}
+#gfx{overflow:hidden}
+#snow{position:absolute;inset:0}
+/* gauge */
+#gauge{position:absolute;right:40px;top:110px;width:150px;height:760px}
+#gbar{position:absolute;right:56px;top:0;width:10px;height:760px;border-radius:6px;background:linear-gradient(#5ee7ff,#0a4a8a 25%,#04163a 55%,#010410)}
+#gmk{position:absolute;right:40px;width:42px;height:42px;margin-top:-21px;border-radius:50%;border:4px solid #fff;background:#ffd25a;box-shadow:0 0 24px #ffd25a}
+#gval{position:absolute;right:92px;width:260px;margin-top:-34px;text-align:right;font:900 40px Inter;direction:ltr;text-shadow:0 2px 10px #000}
+#gval small{display:block;font:600 18px Inter;color:#9fd8ff}
+#gzone{position:absolute;right:0;top:780px;width:220px;text-align:right;font:800 20px Inter;color:#9fd8ff;letter-spacing:2px;direction:ltr}
+#forbes{position:absolute;right:30px;width:420px;height:0;border-top:4px dashed var(--red)}
+#forbes span{position:absolute;right:120px;top:-34px;font:800 18px Inter;color:#ff8a80;white-space:nowrap;direction:ltr}
+/* text layers */
+#subbg{position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(#0000,#000c 60%,#000e)}
+#sub{position:absolute;left:140px;right:300px;bottom:58px;text-align:center;font:700 46px/1.25 Inter;text-shadow:0 3px 10px #000}
+#sub.ar{font:800 50px/1.35 Cairo;color:var(--gold);direction:rtl}#sub b{color:var(--cyan)}
+#card{position:absolute;left:50%;top:120px;transform:translateX(-50%);background:#020812e6;border:3px solid var(--cyan);border-radius:30px;padding:14px 54px 20px;text-align:center;box-shadow:0 0 60px #5ee7ff44}
+#card .w{font:900 96px/1.05 Inter;color:var(--cyan);direction:ltr;white-space:nowrap}#card .w.long{font-size:70px}
+#card .lv{display:inline-block;background:#fff;color:var(--ink);font:900 24px Inter;padding:0 14px 3px;border-radius:10px;vertical-align:16px;margin-left:12px}
+#card .g{font:800 38px Cairo;direction:rtl}
+#fix{position:absolute;left:50%;top:120px;transform:translateX(-50%);display:flex;gap:28px;align-items:center;font:900 60px Inter;background:#020812e8;border-radius:28px;padding:16px 40px;direction:ltr;white-space:nowrap}
+#fix .no{color:#ff9a90;text-decoration:line-through;text-decoration-thickness:7px;text-decoration-color:var(--red)}#fix .ok{color:var(--green)}
+#zcard{text-align:center;background:radial-gradient(1200px 700px at 50% 50%,#0000,#000c)}
+#zcard .a{position:absolute;top:330px;left:0;right:0;font:800 40px Inter;letter-spacing:14px;color:var(--cyan)}
+#zcard .b{position:absolute;top:390px;left:0;right:0;font:900 150px Inter;letter-spacing:8px}
+#zcard .c{position:absolute;top:580px;left:0;right:0;font:700 46px Inter;color:#cfe9ff;direction:ltr}
+#zcard .d{position:absolute;top:650px;left:0;right:0;font:800 46px Cairo;color:var(--gold)}
+#title{text-align:center;background:#000a}
+#title .a{position:absolute;top:340px;left:0;right:0;font:900 170px Inter;letter-spacing:18px}
+#title .b{position:absolute;top:560px;left:0;right:0;font:900 64px Cairo;color:var(--gold)}
+#cd{position:absolute;left:50%;top:50%;width:230px;height:230px;margin:-115px 0 0 -115px;border-radius:50%;background:#000b;border:10px solid var(--gold);display:flex;align-items:center;justify-content:center;font:900 140px Inter}
+#qtag{position:absolute;left:50%;top:60px;transform:translateX(-50%);font:900 34px Inter;color:var(--gold);letter-spacing:4px;direction:ltr}
+#cred{position:absolute;left:24px;bottom:12px;font:600 15px Inter;color:#ffffffb8;direction:ltr;text-shadow:0 1px 4px #000}
+#brand{position:absolute;top:22px;left:28px;font:800 19px Inter;color:#ffffffa8;direction:ltr}
+#prog{position:absolute;left:0;bottom:0;height:5px;background:var(--cyan)}
+#end .a{position:absolute;top:300px;left:0;right:0;text-align:center;font:900 84px Cairo}
+#end .b{position:absolute;top:450px;left:0;right:0;text-align:center;font:800 50px Inter;color:var(--cyan)}
+</style>
+<script>const DATA = __DATA__;</script>
+</head><body>
+<div id="ph" class="L"><img id="pimg"></div>
+<div id="gfx" class="L"><canvas id="snow" width="1920" height="1080"></canvas><svg id="svg" width="1920" height="1080" style="position:absolute;inset:0"></svg></div>
+<div id="tint" class="L"></div>
+<div id="gauge"><div id="gbar"></div><div id="forbes"><span>FORBES 1843: "no life below"</span></div><div id="gmk"></div><div id="gval"></div><div id="gzone"></div></div>
+<div id="zcard" class="L"><div class="a"></div><div class="b"></div><div class="c"></div><div class="d"></div></div>
+<div id="title" class="L"><div class="a">THE DESCENT</div><div class="b">النزول لقاع المحيط</div></div>
+<div id="end" class="L"><div class="a">كم سؤال جبته صح من ٥؟ 👇</div><div class="b">Send this to a friend who loves the sea.</div></div>
+<div id="fix"></div><div id="card"><div class="w"></div><div class="g"></div></div>
+<div id="qtag"></div><div id="cd"></div>
+<div id="subbg"></div><div id="sub"></div>
+<div id="cred"></div><div id="brand">Mastering English Library</div><div id="prog"></div>
+<script>
+const $=id=>document.getElementById(id), EV=DATA.events, CARDS=DATA.cards, TOTAL=DATA.total;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3);
+const show=(id,on)=>$(id).classList.toggle('hide',!on);
+const PHOTO={humpback:'humpback',glow1:'glow1',glow2:'glow2',forbes:'forbes',barreleye:'barreleye',vampire_live:'vampire_live',giantsquid:'giantsquid',
+ angler2:'angler2',angler3:'angler3',kraken:'kraken',challenger_ship:'challenger_ship',challenger_crew:'challenger_crew',challenger_track:'challenger_track',
+ vent1:'vent1',vent2:'vent2',whalefall1:'whalefall1',rov:'rov',dumbo:'dumbo',greenland:'greenland',trieste_ship:'trieste_ship',trieste:'trieste',ship2:'ship2',bathy:'bathysphere'};
+const CRED={humpback:'Humpback whale (not the Arabian Sea population) · NOAA · public domain',glow1:'Photo: W.carter · CC0',glow2:'Photo: Stephan Sprinz · CC BY 4.0',
+ forbes:'Edward Forbes, by T.H. Maguire · public domain',barreleye:'Barreleye · NOAA · public domain',vampire_live:'Juvenile vampire squid · NOAA National Marine Sanctuaries · public domain',
+ giantsquid:'Giant squid specimen · NTNU Vitenskapsmuseet · CC BY 2.0',angler2:'Anglerfish · NOAA Okeanos Explorer · public domain',angler3:'Anglerfish · NOAA · public domain',
+ kraken:'"Colossal octopus", Pierre Denys de Montfort, 1801 · public domain',challenger_ship:'HMS Challenger, by Herbert Swire · public domain',challenger_crew:'Challenger expedition, 1870s · public domain',
+ challenger_track:'Track of HMS Challenger, 1872–76 · public domain',vent1:'Hydrothermal vent · University of Washington / NOAA · public domain',vent2:'Hydrothermal vent · NOAA Photo Library · public domain',
+ whalefall1:'Whale fall · Craig Smith / NOAA · public domain',rov:'ROV Deep Discoverer · NOAA Ocean Exploration · CC BY-SA 2.0',dumbo:'Dumbo octopus · NOAA Okeanos Explorer · public domain',
+ greenland:'Greenland shark · NOAA Okeanos Explorer · public domain',trieste_ship:'Trieste, 23 Jan 1960 · U.S. Navy / NHHC · public domain',trieste:'Bathyscaphe Trieste · U.S. Navy · public domain',
+ ship2:'NOAA Ship Okeanos Explorer · NOAA · public domain',bathysphere:'Bathysphere · Leo Wehrli / ETH-Bibliothek · CC BY-SA 4.0'};
+const WORDS={isolated:['isolated','B1','معزول'],glow:['glow','B1','يتوهّج'],colossal:['colossal','B2','ضخم بشكل هائل'],elusive:['elusive','C1','صعب تلقاه'],
+ eerie:['eerie','B2','غريب ومخيف'],'pitch-black':['pitch-black','B2','ظلام دامس'],legend:['legend','B1','أسطورة'],shivers:['send shivers down your spine','C1','يقشعر له جسمك'],
+ abyss:['abyss','C1','الأعماق السحيقة'],uncharted:['uncharted','B2','مجهول، غير مستكشف'],crushing:['crushing pressure','B2','ضغط ساحق'],otw:['out of this world','B2','خيالي، ما ينوصف']};
+const ALLW=['isolated','glow','colossal','elusive','eerie','pitch-black','legend','send shivers down your spine','uncharted','abyss','crushing pressure','out of this world'];
+const HAS=DATA.has||{};
+// marine snow
+const SN=[];(function(){let s=11;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<260;i++)SN.push([r()*1920,r()*1080,r()*2+.6,r()*18+6,r()]);})();
+function snow(t,a){const c=$('snow').getContext('2d');c.clearRect(0,0,1920,1080);for(const [x,y,z,v,p] of SN){const yy=(y+t*v)%1080,xx=x+Math.sin(t*.3+p*6)*12;c.fillStyle=`rgba(200,235,255,${a*(.25+.5*p)})`;c.beginPath();c.arc(xx,yy,z,0,7);c.fill();}}
+const depthColor=d=>{const k=clamp(Math.log10(1+d)/4.05);const r=Math.round(12*(1-k)),g=Math.round(110*(1-k)+4),b=Math.round(170*(1-k)+14);return `rgb(${r},${g},${b})`};
+function gfx(key,t,ls,depth){
+  const S=$('svg'); let h='';
+  const bg=`radial-gradient(1300px 800px at 45% 35%, ${depthColor(depth*0.8)}, ${depthColor(depth*1.3+300)})`; $('gfx').style.background=bg;
+  if(key==='colossal'){ h=`<g transform="translate(760,520) rotate(${-8+3*Math.sin(t*.7)})" fill="#c2563a" opacity=".92"><ellipse cx="0" cy="-170" rx="70" ry="190"/><path d="M-70,-40 L-150,-360 L0,-330 L150,-360 L70,-40Z" opacity=".7"/>${[...Array(8)].map((_,i)=>`<path d="M${-55+i*15},10 Q${-140+i*40+20*Math.sin(t+i)},${200} ${-160+i*46+30*Math.sin(t*1.3+i)},${330}" stroke="#c2563a" stroke-width="14" fill="none" stroke-linecap="round"/>`).join('')}<circle cx="-22" cy="-40" r="20" fill="#ffd25a"/></g><text x="760" y="1000" fill="#ffffff99" font-family="Inter" font-size="20" text-anchor="middle">Illustration — real first footage: Schmidt Ocean Institute, 9 March 2025, ~600 m</text>`;}
+  else if(key==='spiral'){ let pts='';for(let i=0;i<340;i++){const a=i*0.11+t*.15,r=18+i*1.25;pts+=`<circle cx="${760+Math.cos(a)*r}" cy="${520+Math.sin(a)*r*.62}" r="${3+1.5*Math.sin(i*.3+t*2)}" fill="#ffb07a" opacity="${.35+.5*Math.abs(Math.sin(i*.07+t))}"/>`;}
+    h=pts+`<text x="760" y="1000" fill="#ffffff99" font-family="Inter" font-size="20" text-anchor="middle">Illustration of the giant siphonophore spiral (Schmidt Ocean Institute, Ningaloo Canyons, 2020)</text>`;}
+  else if(key==='deadzone'){ const y0=260,y1=900; h=`<rect x="300" y="${y0}" width="1100" height="${y1-y0}" fill="#0b2b4a"/><rect x="300" y="${y0+120}" width="1100" height="${(y1-y0)*0.55}" fill="#3a0d1a" opacity="${.6+.2*Math.sin(t*2)}"/>
+    <text x="850" y="${y0+330}" fill="#ff8a80" font-family="Inter" font-weight="900" font-size="64" text-anchor="middle">DEAD ZONE</text><text x="850" y="${y0+390}" fill="#ffd25a" font-family="Cairo" font-weight="800" font-size="40" text-anchor="middle">منطقة شبه خالية من الأكسجين</text>
+    <text x="1420" y="${y0+130}" fill="#cfe9ff" font-family="Inter" font-size="26">~200 m</text><text x="1420" y="${y0+120+(y1-y0)*0.55}" fill="#cfe9ff" font-family="Inter" font-size="26">~800 m</text>
+    <text x="850" y="${y0-30}" fill="#ffffffcc" font-family="Inter" font-size="30" text-anchor="middle">Arabian Sea · larger than Scotland (Queste et al., 2018)</text>`;}
+  else if(key==='sound'){ const ev=EV.find(e=>e.k==='S'&&t>=e.s&&t<e.e); const name=ev?ev.snd:''; const lab={bloop:'"BLOOP" · 1997',julia:'"JULIA" · 1999',upsweep:'"UPSWEEP" · since 1991',biotwang:'"BIOTWANG" · Mariana Trench'}[name]||'';
+    let bars='';for(let i=0;i<90;i++){const a=ev?(.2+.8*Math.abs(Math.sin(i*.37+t*5)*Math.sin(t*1.7+i*.05))):(.08+.06*Math.sin(i+t));bars+=`<rect x="${280+i*14}" y="${540-a*230}" width="8" height="${a*460}" rx="4" fill="#5ee7ff" opacity=".85"/>`;}
+    h=bars+(lab?`<text x="910" y="220" fill="#fff" font-family="Inter" font-weight="900" font-size="72" text-anchor="middle">${lab}</text><text x="910" y="880" fill="#ffffffaa" font-family="Inter" font-size="24" text-anchor="middle">Real recording · ${name==='biotwang'?'NOAA':'NOAA PMEL Acoustics Program'} · sped up</text>`:'');}
+  else if(key==='pressure'){ const n=Math.min(1100,Math.floor(depth/10)); h=`<text x="850" y="420" fill="#fff" font-family="Inter" font-weight="900" font-size="190" text-anchor="middle">×${n.toLocaleString('en')}</text><text x="850" y="500" fill="#cfe9ff" font-family="Inter" font-size="38" text-anchor="middle">the pressure at the surface</text><text x="850" y="580" fill="#ffd25a" font-family="Cairo" font-weight="800" font-size="40" text-anchor="middle">كل ١٠ أمتار = وزن الغلاف الجوي كامل مرة ثانية</text>`;}
+  else if(key==='everest'||key==='trench'){ const sc=0.06; const top=150; h=`<rect x="200" y="${top}" width="1300" height="${10935*sc}" fill="#04163a"/><path d="M500,${top+10935*sc} L760,${top+(10935-8849)*sc} L1020,${top+10935*sc}Z" fill="#cfd8e3" opacity=".9"/>
+    <text x="1060" y="${top+(10935-8849)*sc+10}" fill="#fff" font-family="Inter" font-size="30">Everest 8,849 m</text><line x1="200" y1="${top}" x2="1500" y2="${top}" stroke="#5ee7ff" stroke-width="4"/><text x="210" y="${top-14}" fill="#5ee7ff" font-family="Inter" font-size="28">sea level</text>
+    <text x="1060" y="${top+10935*sc-14}" fill="#ffd25a" font-family="Inter" font-weight="800" font-size="30">Challenger Deep ~10,935 m</text>`;}
+  else if(key==='snail'){ h=`<text x="850" y="470" fill="#fff" font-family="Inter" font-weight="900" font-size="230" text-anchor="middle">8,336 m</text><text x="850" y="560" fill="#cfe9ff" font-family="Inter" font-size="40" text-anchor="middle">deepest fish ever filmed · Izu-Ogasawara Trench · 2022</text>
+    <g transform="translate(${700+40*Math.sin(t*.8)},720)" fill="#f3e6ea" opacity=".9"><ellipse cx="0" cy="0" rx="120" ry="44"/><path d="M110,0 L210,-40 L190,0 L210,40Z"/><circle cx="-80" cy="-8" r="8" fill="#223"/></g><text x="850" y="880" fill="#ffffff88" font-family="Inter" font-size="20" text-anchor="middle">Illustration — footage: Minderoo-UWA Deep Sea Research Centre / Tokyo University of Marine Science and Technology</text>`;}
+  else if(key==='review'){ let i=0;h=ALLW.map((w,k)=>{const x=300+(k%3)*420,y=260+Math.floor(k/3)*150;return `<text x="${x}" y="${y}" fill="${k%2?'#5ee7ff':'#fff'}" font-family="Inter" font-weight="900" font-size="${w.length>14?34:52}" text-anchor="middle">${w}</text>`}).join('');}
+  else if(key==='gaugeintro'){ h=`<text x="850" y="520" fill="#fff" font-family="Inter" font-weight="900" font-size="80" text-anchor="middle">12 WORDS · 5 ZONES · 5 QUIZZES</text><path d="M1420,500 L1600,500" stroke="#ffd25a" stroke-width="8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6Z" fill="#ffd25a"/></marker></defs>`;}
+  S.innerHTML=h;
+}
+let curImg=null;
+function render(t){
+  const ev=EV.find(e=>t>=e.s-0.05&&t<e.e+0.3)||EV.filter(e=>e.s<=t).pop()||EV[0];
+  const lastSpoken=EV.filter(e=>(e.k==='E'||e.k==='A')&&e.s<=t).pop()||EV[0];
+  const card=CARDS.find(c=>t>=c.s&&t<c.e);
+  const depth=ev.depth!==undefined?ev.depth:lastSpoken.depth||0;
+  // smooth depth: interpolate between events
+  const nxt=EV.find(e=>e.s>t&&e.depth!==undefined); const prv=EV.filter(e=>e.s<=t&&e.depth!==undefined).pop()||EV[0];
+  const dd=nxt?prv.depth+(nxt.depth-prv.depth)*clamp((t-prv.s)/Math.max(.1,nxt.s-prv.s)):prv.depth;
+  const vis=(ev.vis||lastSpoken.vis);
+  const isPhoto=PHOTO[vis]&&HAS[PHOTO[vis]];
+  show('ph',isPhoto); show('gfx',!isPhoto);
+  if(isPhoto){const k=PHOTO[vis]; if(curImg!==k){$('pimg').src='img/F_'+k+'.jpg';curImg=k;} const st=EV.find(e=>e.vis===vis&&e.s<=t&&e.s>t-30)||ev; const p=clamp((t-st.s)/12); $('pimg').style.transform=`scale(${1.04+0.07*p}) translate(${-10*p}px,${-6*p}px)`; $('cred').textContent=CRED[k]||'';}
+  else { gfx(vis,t,0,dd); $('cred').textContent=''; }
+  snow(t,isPhoto?0:clamp(dd/400));
+  $('tint').style.background=`linear-gradient(rgba(0,10,30,${clamp(dd/12000)*.55}),rgba(0,0,0,${.15+clamp(dd/9000)*.5}))`;
+  // gauge
+  const gy=d=>760*clamp(Math.log10(1+d)/Math.log10(1+11000));
+  $('gmk').style.top=gy(dd)+'px'; $('gval').style.top=gy(dd)+'px';
+  $('gval').innerHTML=Math.round(dd).toLocaleString('en')+' m<small>'+Math.round(dd*3.281).toLocaleString('en')+' ft</small>';
+  const zn=dd<200?'SUNLIGHT':dd<1000?'TWILIGHT':dd<4000?'MIDNIGHT':dd<6000?'ABYSS':'HADAL'; $('gzone').textContent=zn;
+  const fstart=EV.find(e=>e.vis==='forbes'&&e.zone==='3'); show('forbes', fstart&&t>=fstart.s); $('forbes').style.top=gy(550)+'px';
+  show('gauge', !(card&&card.k!=='zone') );
+  // cards
+  show('zcard',card&&card.k==='zone'); show('title',card&&card.k==='title'); show('end',card&&card.k==='end');
+  if(card&&card.k==='zone'){const [a,b,c,d]=card.card;const q=$('zcard').children;q[0].textContent=a;q[1].textContent=b;q[2].textContent=c;q[3].textContent=d;$('zcard').style.opacity=Math.min(1,(t-card.s)/.3,(card.e-t)/.3);}
+  // countdown
+  const cd=EV.find(e=>e.k==='T'&&t>=e.s&&t<e.e); show('cd',!!cd); show('qtag',!!cd||(ev.k==='A'&&EV.some(e=>e.k==='T'&&e.s>=ev.e-0.1&&e.s<ev.e+0.6)));
+  const qn=(cd||EV.find(e=>e.k==='T'&&e.s>=t))?.quiz; $('qtag').textContent='QUIZ '+qn+' / 5';
+  if(cd){$('cd').textContent=3-Math.floor(t-cd.s);$('cd').style.transform=`scale(${1.15-.15*ease(((t-cd.s)%1)*3)})`;}
+  // word card (last word event within 9 s) / fix strip
+  const we=EV.filter(e=>e.word&&e.s<=t&&t<e.s+9).pop(); const fe=EV.filter(e=>e.fix&&e.s<=t&&t<e.e+2.5).pop();
+  show('fix',!!fe&&!cd); if(fe){$('fix').innerHTML=`<span class="no">${fe.fix[0]}</span><span>→</span><span class="ok">${fe.fix[1]} ✓</span>`;}
+  show('card',!!we&&!fe&&!cd&&!card); if(we){const w=WORDS[we.word];const W=$('card').querySelector('.w');W.className='w'+(w[0].length>12?' long':'');W.innerHTML=w[0]+'<span class="lv">'+w[1]+'</span>';$('card').querySelector('.g').textContent=w[2];const a=ease((t-we.s)/.4);$('card').style.opacity=a;}
+  // subtitles
+  const sp=EV.find(e=>(e.k==='E'||e.k==='A')&&t>=e.s-0.05&&t<e.e+0.25);
+  show('sub',!!sp&&!card); show('subbg',!card);
+  if(sp){$('sub').className=sp.k==='A'?'ar':''; let tx=sp.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+    if(sp.k==='A') tx=tx.replace(/([A-Za-z][A-Za-z0-9 '\-.]*[A-Za-z0-9.])/g,'<span class="en">$1</span>');
+    else tx=tx.replace(/\b(isolated|glowing|glow|colossal|elusive|eerie|pitch-black|legend|send shivers down your spine|uncharted|abyss|crushing pressure|out of this world)\b/gi,'<b>$1</b>');
+    $('sub').innerHTML=tx;}
+  $('prog').style.width=(100*t/TOTAL)+'%';
+}
+window.TL={seek:t=>render(t)}; render(0);
+</script></body></html>

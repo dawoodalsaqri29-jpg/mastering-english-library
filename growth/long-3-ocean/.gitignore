@@ -1,0 +1,9 @@
+frames/
+out/
+src/
+img/
+pr_*.html
+page_run.html
+prev_*.jpg
+*.log
+mix.wav
