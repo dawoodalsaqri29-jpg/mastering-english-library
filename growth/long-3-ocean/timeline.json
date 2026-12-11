@@ -654,7 +654,7 @@
 "text": "In 1934, two men went down in a steel ball called the bathysphere, off Bermuda. They reached nine hundred and twenty-three metres.",
 "s": 335.367,
 "e": 344.869,
-"depth": 1261,
+"depth": 1000,
 "vis": "bathy",
 "zone": "4"
 },
@@ -887,7 +887,7 @@
 "s": 481.605,
 "e": 489.769,
 "depth": 4125,
-"vis": "forbes",
+"vis": "challenger_ship",
 "zone": "5"
 },
 {
@@ -1126,7 +1126,7 @@
 "text": "In 2022, a camera near Japan filmed a small, pale fish… swimming at eight thousand three hundred and thirty-six metres.",
 "s": 633.164,
 "e": 642.115,
-"depth": 10935,
+"depth": 8336,
 "vis": "snail",
 "zone": "6"
 },
@@ -1135,7 +1135,7 @@
 "text": "A snailfish. The deepest fish ever filmed.",
 "s": 642.465,
 "e": 646.011,
-"depth": 10935,
+"depth": 8336,
 "vis": "snail",
 "zone": "6"
 },
@@ -1144,8 +1144,8 @@
 "text": "Fifteen times deeper than Forbes's line.",
 "s": 646.361,
 "e": 649.138,
-"depth": 10935,
-"vis": "forbes",
+"depth": 8336,
+"vis": "snail",
 "zone": "6"
 },
 {
@@ -1153,7 +1153,7 @@
 "text": "A fish swimming under that crushing pressure… it's out of this world.",
 "s": 649.488,
 "e": 654.189,
-"depth": 10935,
+"depth": 9701,
 "vis": "pressure",
 "zone": "6",
 "word": "otw"
@@ -1163,7 +1163,7 @@
 "text": "out of this world يعني شي خيالي… ما ينوصف.",
 "s": 654.539,
 "e": 658.252,
-"depth": 10935,
+"depth": 10010,
 "vis": "snail",
 "zone": "6"
 },
@@ -1172,7 +1172,7 @@
 "text": "And remember the strange sounds? One more was solved in 2024: the \"biotwang\" near the Mariana Trench. It was a whale — a Bryde's whale.",
 "s": 658.552,
 "e": 673.155,
-"depth": 10935,
+"depth": 10318,
 "vis": "sound",
 "zone": "6"
 },
@@ -1181,7 +1181,7 @@
 "snd": "biotwang",
 "s": 673.505,
 "e": 679.505,
-"depth": 10935,
+"depth": 10318.125,
 "vis": "sound"
 },
 {
@@ -1189,7 +1189,7 @@
 "text": "آخر سؤال: أعمق سمكة تصوّرت كانت على عمق كم؟",
 "s": 679.905,
 "e": 683.728,
-"depth": 10935,
+"depth": 10627,
 "vis": "sound",
 "zone": "6"
 },
@@ -1198,7 +1198,7 @@
 "quiz": 5,
 "s": 684.028,
 "e": 687.028,
-"depth": 10935,
+"depth": 10626.5625,
 "vis": "sound"
 },
 {
@@ -1225,7 +1225,7 @@
 "s": 694.892,
 "e": 699.293,
 "depth": 5468,
-"vis": "humpback",
+"vis": "review",
 "zone": "7"
 },
 {
@@ -1234,7 +1234,7 @@
 "s": 699.643,
 "e": 711.074,
 "depth": 0,
-"vis": "kraken",
+"vis": "review",
 "zone": "7"
 },
 {
@@ -1348,12 +1348,20 @@
 ],
 "has": {
 "angler2": 1,
+"challenger_crew": 1,
+"challenger_ship": 1,
+"challenger_track": 1,
+"forbes": 1,
 "giantsquid": 1,
+"glow1": 1,
+"glow2": 1,
 "goblin": 1,
 "trieste": 1,
+"trieste_crew": 1,
 "vampire_live": 1,
 "vent1": 1,
 "vent3": 1,
 "whalefall3": 1
-}
+},
+"snd": {}
 }

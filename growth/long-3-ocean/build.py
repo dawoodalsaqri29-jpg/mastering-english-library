@@ -19,7 +19,7 @@ ZCARD = {'2': ('ZONE 1', 'SUNLIGHT', '0 – 200 m', 'منطقة الضوء'), '3
          '6': ('ZONE 5', 'HADAL', '6,000 – 11,000 m', 'الخنادق')}
 def visual(t):
     s = t.lower()
-    rules = [('very big squid', 'colossal'), ('1843, a famous', 'forbes'), ('four hundred years', 'greenland'), ('sound that travelled', 'sound'),
+    rules = [('fifteen times', 'snail'), ('isolated. glow', 'review'), ('legend. send', 'review'), ('back up', 'review'), ('challenger, sailed', 'challenger_ship'), ('very big squid', 'colossal'), ('1843, a famous', 'forbes'), ('four hundred years', 'greenland'), ('sound that travelled', 'sound'),
              ('eight thousand metres', 'trench'), ('twelve words', 'title'), ("let's go down", 'ship2'), ('gauge', 'gaugeintro'),
              ('quiz', 'gaugeintro'), ('we start in oman', 'humpback'), ('arabian sea. warm', 'humpback'), ('humpback', 'humpback'),
              ('whales', 'humpback'), ('genes', 'humpback'), ('isolated', 'humpback'), ('eighty-two', 'humpback'), ('endangered', 'humpback'),
@@ -71,9 +71,11 @@ for k, head, text in lines:
         cur_zone = z
     d0, d1 = ZONES[z]; frac = zcount[z] / max(1, len(zone_lines[z]) - 1); zcount[z] += 1
     depth = d0 + (d1 - d0) * frac
+    ov = None
     for key_, dv in DEPTH_AT.items():
-        if key_ in text: depth = dv
+        if key_ in text: ov = dv
     if z not in ('7', '8'): depth = max(depth, PREV[0])
+    if ov is not None: depth = ov
     PREV[0] = depth
     low = text.lower()
     for key, snd in SOUND_BEFORE.items():

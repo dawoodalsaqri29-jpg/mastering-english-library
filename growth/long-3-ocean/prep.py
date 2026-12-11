@@ -22,5 +22,5 @@ for f in sorted(os.listdir('src')):
             o.paste(fg, ((3840 - fg.width) // 2, (2160 - fg.height) // 2))
         o.save(out, quality=90)
     has[k] = 1
-tl = json.load(open('timeline.json')); tl['has'] = has; json.dump(tl, open('timeline.json', 'w'), ensure_ascii=False, indent=0)
+tl = json.load(open('timeline.json')); tl['has'] = has; tl['snd'] = {f.rsplit('.',1)[0]: 1 for f in os.listdir('sounds')} if os.path.isdir('sounds') else {}; json.dump(tl, open('timeline.json', 'w'), ensure_ascii=False, indent=0)
 print('images', sorted(has))
