@@ -123,7 +123,7 @@ for j, e in enumerate(snd_ev):
     flt.append(f"[{M+j}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=duration=6,afade=t=in:d=0.3,afade=t=out:st=5.4:d=0.6,adelay={int(e['s']*1000+200)}:all=1[n{j}]")
 M2 = M + len(snd_ev)
 ins.append('-stream_loop -1 -i sfx/ambience.wav')
-flt.append(f'[{M2}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.06,atrim=duration={TOTAL},afade=t=in:d=2,afade=t=out:st={TOTAL-3}:d=3[amb]')
+flt.append(f'[{M2}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.0,atrim=duration={TOTAL},afade=t=in:d=2,afade=t=out:st={TOTAL-3}:d=3[amb]')
 mix = ''.join(f'[a{n}]' for n in range(N)) + ''.join(f'[s{j}]' for j in range(len(sfx))) + ''.join(f'[n{j}]' for j in range(len(snd_ev))) + '[amb]'
 flt.append(f'{mix}amix=inputs={M2+1}:normalize=0,apad,atrim=duration={TOTAL},loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.63:level=false[out]')
 open('mix_filter.txt', 'w').write(';'.join(flt))
