@@ -9,6 +9,7 @@ def sh(c):
     if r.returncode: print(r.stderr[-1500:]); sys.exit(1)
     return r.stdout
 lines = json.load(open('lines.json'))
+TR = json.load(open('ar_subs.json'))
 segs = {k: json.load(open(f'segs/{k}.json')) for k in ('en1', 'en2', 'en3', 'ar')}
 def en_src(i):
     return ('en1', i) if i < 56 else ('en2', i - 56) if i < 90 else ('en3', i - 90)
@@ -19,7 +20,7 @@ ZCARD = {'2': ('ZONE 1', 'SUNLIGHT', '0 – 200 m', 'منطقة الضوء'), '3
          '6': ('ZONE 5', 'HADAL', '6,000 – 11,000 m', 'الخنادق')}
 def visual(t):
     s = t.lower()
-    rules = [('fifteen times', 'snail'), ('isolated. glow', 'review'), ('legend. send', 'review'), ('back up', 'review'), ('challenger, sailed', 'challenger_ship'), ('very big squid', 'colossal'), ('1843, a famous', 'forbes'), ('four hundred years', 'greenland'), ('sound that travelled', 'sound'),
+    rules = [('widder', 'giantsquid'), ('fifteen times', 'snail'), ('isolated. glow', 'review'), ('legend. send', 'review'), ('back up', 'review'), ('challenger, sailed', 'challenger_ship'), ('very big squid', 'colossal'), ('1843, a famous', 'forbes'), ('four hundred years', 'greenland'), ('sound that travelled', 'sound'),
              ('eight thousand metres', 'trench'), ('twelve words', 'title'), ("let's go down", 'ship2'), ('gauge', 'gaugeintro'),
              ('quiz', 'gaugeintro'), ('we start in oman', 'humpback'), ('arabian sea. warm', 'humpback'), ('humpback', 'humpback'),
              ('whales', 'humpback'), ('genes', 'humpback'), ('isolated', 'humpback'), ('eighty-two', 'humpback'), ('endangered', 'humpback'),
@@ -86,7 +87,7 @@ for k, head, text in lines:
     else:
         a, b = segs['ar'][ai]; src = 'voice/ar.mp3'; ai += 1
     vis = visual(text) or last_vis; last_vis = vis
-    e = {'k': k, 'text': text, 's': round(t, 3), 'e': round(t + b - a, 3), 'depth': round(depth), 'vis': vis, 'zone': z}
+    e = {'k': k, 'text': text, 'tr': (TR[ei - 1] if k == 'E' else ''), 's': round(t, 3), 'e': round(t + b - a, 3), 'depth': round(depth), 'vis': vis, 'zone': z}
     for key, w in WORDS.items():
         if key in low and z != '7': e['word'] = w
     for key, fx in FIX.items():

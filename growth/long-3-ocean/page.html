@@ -21,8 +21,9 @@ body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;color:#
 #forbes{position:absolute;right:30px;width:420px;height:0;border-top:4px dashed var(--red)}
 #forbes span{position:absolute;right:120px;top:-34px;font:800 18px Inter;color:#ff8a80;white-space:nowrap;direction:ltr}
 /* text layers */
-#subbg{position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(#0000,#000c 60%,#000e)}
-#sub{position:absolute;left:140px;right:300px;bottom:58px;text-align:center;font:700 46px/1.25 Inter;text-shadow:0 3px 10px #000}
+#subbg{position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(#0000,#000c 60%,#000e)}
+#sub{position:absolute;left:120px;right:290px;bottom:40px;text-align:center;font:700 42px/1.22 Inter;text-shadow:0 3px 10px #000}
+#sub .tr{display:block;margin-top:8px;font:800 40px/1.35 Cairo;color:var(--gold);direction:rtl}
 #sub.ar{font:800 50px/1.35 Cairo;color:var(--gold);direction:rtl}#sub b{color:var(--cyan)}
 #card{position:absolute;left:50%;top:120px;transform:translateX(-50%);background:#020812e6;border:3px solid var(--cyan);border-radius:30px;padding:14px 54px 20px;text-align:center;box-shadow:0 0 60px #5ee7ff44}
 #card .w{font:900 96px/1.05 Inter;color:var(--cyan);direction:ltr;white-space:nowrap}#card .w.long{font-size:70px}
@@ -144,7 +145,7 @@ function render(t){
   const qn=(cd||EV.find(e=>e.k==='T'&&e.s>=t))?.quiz; $('qtag').textContent='QUIZ '+qn+' / 5';
   if(cd){$('cd').textContent=3-Math.floor(t-cd.s);$('cd').style.transform=`scale(${1.15-.15*ease(((t-cd.s)%1)*3)})`;}
   // word card (last word event within 9 s) / fix strip
-  const we=EV.filter(e=>e.word&&e.s<=t&&t<e.s+9).pop(); const fe=EV.filter(e=>e.fix&&e.s<=t&&t<e.e+1.0).pop();
+  const we=EV.filter(e=>e.word&&e.s<=t&&t<e.s+7).pop(); const fe=EV.filter(e=>e.fix&&e.s<=t&&t<e.e+1.0).pop();
   show('fix',!!fe&&!cd); if(fe){$('fix').innerHTML=`<span class="no">${fe.fix[0]}</span><span>→</span><span class="ok">${fe.fix[1]} ✓</span>`;}
   show('card',!!we&&!fe&&!cd&&!card); if(we){const w=WORDS[we.word];const W=$('card').querySelector('.w');W.className='w'+(w[0].length>12?' long':'');W.innerHTML=w[0]+'<span class="lv">'+w[1]+'</span>';$('card').querySelector('.g').textContent=w[2];const a=ease((t-we.s)/.4);$('card').style.opacity=a;}
   // subtitles
@@ -153,6 +154,7 @@ function render(t){
   if(sp){$('sub').className=sp.k==='A'?'ar':''; let tx=sp.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
     if(sp.k==='A') tx=tx.replace(/([A-Za-z][A-Za-z0-9 '\-.]*[A-Za-z0-9.])/g,'<span class="en">$1</span>');
     else tx=tx.replace(/\b(isolated|glowing|glow|colossal|elusive|eerie|pitch-black|legend|send shivers down your spine|uncharted|abyss|crushing pressure|out of this world)\b/gi,'<b>$1</b>');
+    if(sp.k==='E'&&sp.tr){ const tr=sp.tr.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/([A-Za-z][A-Za-z0-9 '\-."]*[A-Za-z0-9."])/g,'<span class="en">$1</span>'); tx+='<span class="tr">'+tr+'</span>'; }
     $('sub').innerHTML=tx;}
   $('prog').style.width=(100*t/TOTAL)+'%';
 }
