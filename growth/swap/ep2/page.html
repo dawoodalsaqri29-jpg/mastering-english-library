@@ -21,6 +21,8 @@ body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#2a0f0a;font
 #hook .face{top:760px;font:330px 'Noto Color Emoji';line-height:1.15}
 #hook .l2{top:1180px;font:900 96px Cairo;color:var(--gold);direction:rtl;line-height:1.2}
 #hook .l3{top:1310px;font:800 54px Cairo;color:var(--soft);direction:rtl}
+#slots{top:905px;display:flex;justify-content:center;gap:26px}#slots b{width:170px;height:170px;border-radius:36px;background:var(--gold);color:var(--ink);font:900 110px Inter;display:flex;align-items:center;justify-content:center}
+#flash{position:absolute;inset:0;background:#ff4d4d;opacity:0}
 #strip{top:360px;font:900 50px Inter;color:#d9a48c}
 #strip .sw{position:relative;display:inline-block}#strip i{position:absolute;left:-8px;right:-8px;top:52%;height:8px;background:var(--red);border-radius:5px;transform:rotate(-4deg)}
 .item .pic{top:446px;font:200px 'Noto Color Emoji';line-height:1.15}
@@ -42,10 +44,10 @@ body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#2a0f0a;font
 <svg id="lamp" viewBox="0 0 500 240"><line x1="250" y1="0" x2="250" y2="110" stroke="#1a0805" stroke-width="8"/><path d="M130 200 Q250 40 370 200Z" fill="#1a0805"/><ellipse cx="250" cy="200" rx="120" ry="16" fill="#ffd98a"/></svg>
 <svg id="table" viewBox="0 0 1080 400" preserveAspectRatio="none"><rect y="90" width="1080" height="310" fill="#1d0906"/><rect y="90" width="1080" height="14" fill="#6b2a17"/><ellipse cx="505" cy="190" rx="250" ry="62" fill="#f6e8d8"/><ellipse cx="505" cy="184" rx="170" ry="38" fill="#e3cdb6"/><g stroke="#e9d8c6" stroke-width="12" stroke-linecap="round" fill="none"><path d="M180 130V260M155 120V165Q180 190 205 165V120"/><path d="M835 260V120Q870 150 835 200"/></g></svg>
 <div class="steam" style="left:430px"></div><div class="steam" style="left:500px"></div><div class="steam" style="left:570px"></div>
-<div class="badge"><span id="badge"></span></div>
+<div id="flash"></div><div class="badge"><span id="badge"></span></div>
 <div class="scene" id="hook"><div class="col l1">جوعان وتقول…</div>
 <div class="col weakcard"><span class="w"><span id="hw"></span><i class="st"></i></span></div>
-<div class="col face">😋</div><div class="col l2" id="l2"></div><div class="col l3" id="l3"></div></div>
+<div class="col face" id="f1">😋</div><div class="col face" id="f2">😫</div><div class="col" id="slots"><b>1</b><b>2</b><b>3</b><b>4</b></div><div class="col l2" id="l2"></div><div class="col l3" id="l3"></div></div>
 <div class="col" id="strip"><span class="sw"><span id="sw"></span><i></i></span></div>
 <div id="items"></div>
 <div class="scene" id="cta"><div class="col c0">🍽️</div><div class="col c1">احفظها 🔖</div><div class="col card">أرسلها لربيعك<br>اللي دايم جوعان 😅</div><div class="col c3">واكتب جملتك في التعليقات 👇</div><div class="col c4">Swap the word · Episode <span id="epn"></span></div></div>
@@ -65,7 +67,10 @@ window.build=()=>{fit();gsap.set('.item,#cta,#strip',{autoAlpha:0});const t=gsap
  t.to('#hook .weakcard',{x:-10,duration:.05,repeat:5,yoyo:true},.1).to('#hook .weakcard',{x:14,duration:.05,repeat:7,yoyo:true},1.5)
  .to('#hook .face',{scale:1.12,duration:.35,yoyo:true,repeat:Math.floor(H/.35)-1,ease:'sine.inOut'},0)
  .fromTo('#l2',{scale:1},{scale:1.13,duration:.22,yoyo:true,repeat:3},Math.min(D.hook2,H-1))
- .to('#hook',{autoAlpha:0,scale:.92,duration:.14},H-.14).to('#strip',{autoAlpha:1,duration:.12},H);
+ 
+ .set('#f2,#slots',{autoAlpha:0},0).set('#slots b',{scale:0},0).set('#f1',{autoAlpha:0},1.45).set('#f2',{autoAlpha:1},1.45).fromTo('#f2',{scale:1.6},{scale:1,duration:.25,immediateRender:false},1.45).fromTo('#flash',{opacity:.55},{opacity:0,duration:.45,immediateRender:false},1.45);
+ if(!D.tt)t.set('#f2',{autoAlpha:0},D.hook2).set('#slots',{autoAlpha:1},D.hook2).set('#slots b',{scale:0,rotation:-20},D.hook2).to('#slots b',{scale:1,rotation:0,duration:.3,stagger:.14,ease:'back.out(2.2)'},D.hook2+.01);
+ t.to('#hook',{autoAlpha:0,scale:.92,duration:.14},H-.14).to('#strip',{autoAlpha:1,duration:.12},H);
  D.items.forEach((it,k)=>{const S='#it'+k;t.set(S,{autoAlpha:1},it.start)
   .from(S+' .pic',{scale:0,rotation:-25,duration:.35,ease:'back.out(2.4)'},it.start).from(S+' .chip',{autoAlpha:0,y:-20,duration:.2},it.start+.05)
   .from(S+' .big span',{scale:1.7,autoAlpha:0,duration:.22,ease:'expo.out'},it.word_t).from(S+' .mean',{y:40,autoAlpha:0,duration:.25,ease:'back.out(2)'},it.word_t+.3)
