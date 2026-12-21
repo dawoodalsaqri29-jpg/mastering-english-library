@@ -1,0 +1,72 @@
+{
+ "n": 2,
+ "weak": "Very hungry",
+ "items": [
+  {
+   "w": "starving",
+   "chip": "B1",
+   "ar": "ميت من الجوع",
+   "s": "I'm starving! What's for lunch?",
+   "tr": "ميت جوع! وش الغدا؟",
+   "pic": "🍔",
+   "w_seg": [
+    0.0,
+    0.84
+   ],
+   "s_seg": [
+    2.24,
+    5.06
+   ]
+  },
+  {
+   "w": "My stomach's<br>rumbling",
+   "hl": "My stomach's rumbling",
+   "chip": "كلام يومي",
+   "ar": "بطني يقرقر",
+   "s": "Can you hear that? My stomach's rumbling.",
+   "tr": "تسمع؟ بطني يقرقر.",
+   "pic": "😩",
+   "w_seg": [
+    6.18,
+    7.76
+   ],
+   "s_seg": [
+    8.6,
+    11.22
+   ]
+  },
+  {
+   "w": "I could<br>eat a horse",
+   "hl": "I could eat a horse",
+   "chip": "تعبير",
+   "ar": "من الجوع آكل حصان",
+   "s": "I skipped breakfast. I could eat a horse!",
+   "tr": "ما تريّقت… من الجوع آكل حصان!",
+   "pic": "🐴",
+   "w_seg": [
+    12.25,
+    13.82
+   ],
+   "s_seg": [
+    14.5,
+    17.44
+   ]
+  },
+  {
+   "w": "ravenous",
+   "chip": "C2",
+   "ar": "جوعان بشكل مو طبيعي",
+   "s": "The kids came home ravenous.",
+   "tr": "رجعوا الأولاد ميتين من الجوع.",
+   "pic": "🍽️",
+   "w_seg": [
+    18.38,
+    19.38
+   ],
+   "s_seg": [
+    20.04,
+    22.28
+   ]
+  }
+ ]
+}

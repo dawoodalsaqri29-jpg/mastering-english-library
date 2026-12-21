@@ -1,0 +1,50 @@
+{
+ "total": 19.28,
+ "cta": 15.37,
+ "tt": true,
+ "n": 2,
+ "weak": "Very hungry",
+ "hook2": 2.4899999999999998,
+ "items": [
+  {
+   "w": "I could<br>eat a horse",
+   "hl": "I could eat a horse",
+   "chip": "تعبير",
+   "ar": "من الجوع آكل حصان",
+   "s": "I skipped breakfast. I could eat a horse!",
+   "tr": "ما تريّقت… من الجوع آكل حصان!",
+   "pic": "🐴",
+   "start": 2.61,
+   "word_t": 2.69,
+   "sent_t": 4.38,
+   "end": 7.57,
+   "strength": 0
+  },
+  {
+   "w": "starving",
+   "chip": "B1",
+   "ar": "ميت من الجوع",
+   "s": "I'm starving! What's for lunch?",
+   "tr": "ميت جوع! وش الغدا؟",
+   "pic": "🍔",
+   "start": 7.57,
+   "word_t": 7.65,
+   "sent_t": 8.61,
+   "end": 11.68,
+   "strength": 1
+  },
+  {
+   "w": "ravenous",
+   "chip": "C2",
+   "ar": "جوعان بشكل مو طبيعي",
+   "s": "The kids came home ravenous.",
+   "tr": "رجعوا الأولاد ميتين من الجوع.",
+   "pic": "🍽️",
+   "start": 11.68,
+   "word_t": 11.76,
+   "sent_t": 12.88,
+   "end": 15.37,
+   "strength": 2
+  }
+ ]
+}
