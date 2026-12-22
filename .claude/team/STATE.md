@@ -8,6 +8,7 @@ Last updated: 2026-11-12
 
 ## In progress
 - Schools plan step 4, teachers page (PR #73, merged): owner approved the defaults on 2026-11-08 (library name only, no bio
+- 2026-12-22: syrup-on-pancakes commercial (`syrup-ad/`, branch `claude/syrup-pancake-video-ue4dyq`). Own fluid sims (`src/sim_jet.cpp`, `src/sim_film.cpp`) and ray-marcher (`src/render.cpp`); build and run commands are in the file headers and `syrup-ad/README.md`. Two improvement passes and one outside critique done. `out/` (sim data, frames) is not committed: re-run the sims (about 16 min) before rendering.
   line, "store price" only, class sets asked on WhatsApp; no licence terms written).
 - Security and SEO plan (arena winner a007, 2026-11-08): Claude's part fully done (PR-A1 to E, A1b, A4; SEO S1, S3, S6 part). Claude's part is PR-A to PR-E
   (safety rules, CSP, daily live check, SECURITY.md and Dependabot, seo-content-brief). Done: safety rules,
@@ -26,6 +27,8 @@ Last updated: 2026-11-12
 
 ## Waiting on the owner
 - From the swarm run (2026-11-12): (1) one or two free sample pages from each paid pack, above all Exam Quick-Packs;
+- 2026-12-22: syrup commercial: owner's notes on the 4 stills in `syrup-ad/stills/`. After that: render 600 frames at 1920x1080 (about 3 h) and stitch the MP4 with ffmpeg.
+- 2026-12-22: the gstack install check was blocked by auto mode in the syrup session; gstack was not used there.
   (3) an "about" line with the owner's name and a first real review;
   (4) a written class-set price and "invoice on request"; (5) Apple Pay / local payment in Wix.
 - Check the published Wix post «اعرف مستواك…» on a phone (does the embedded check show and fit?).
