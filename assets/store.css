@@ -118,7 +118,13 @@ section.wrap { padding-top: 64px; padding-bottom: 16px; }
 .foot p { margin: 0; }
 
 @media (max-width: 640px) {
-  .links { display: none; }
+  /* The menu is a second row of the sticky header, about 100px in all. */
+  html { scroll-padding-top: 108px; }
+  .nav-inner { flex-wrap: wrap; gap: 0 12px; height: auto; padding-top: 8px; }
+  .brand, #storeBtn { font-size: .85rem; white-space: nowrap; }
+  .links { order: 1; flex: 1 0 100%; margin: 0; justify-content: space-between; gap: 8px; }
+  .links a { display: flex; align-items: center; min-height: 44px; font-size: .9rem; white-space: nowrap; }
+  .links a[href="#how"] { display: none; } /* four links fit on one row; this section is on the page itself */
   #storeBtn { margin-left: auto; }
   .hero { padding: 64px 0 48px; }
   #search { min-width: 0; flex: 1 1 100%; }
