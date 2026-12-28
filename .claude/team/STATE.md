@@ -42,6 +42,7 @@ Last updated: 2026-12-28
 - Optional: delete the stray branch `instagram-assets-lantern` (same commit as `instagram-assets`).
 
 ## Done recently (newest first)
+- 2026-12-28: Home page menu shows on phones (Library, Levels, Free lessons, For teachers) as one row under the brand; header 95px.
 - 2026-12-28: Monday patrol (accessibility and design): keyboard access in the vocabulary quiz, store filter focus and state, screen-reader result counts, sticky header no longer covers headings or focus, level check names missing questions, readable placeholders and home stats. Five suggestions in suggestions.md.
 - 2026-11-09: Owner connected Manual Payments (mobile transfer, Oman). Payment line (PayPal or mobile transfer, link within 12 h) added to the descriptions of the 61 paid products; 3 free products left as they are.
 - 2026-11-09: Published the Wix blog post «الاستعداد لاختبار الآيلتس: الدرجات والمستويات وخطة التحضير» (IELTS queries). Band-to-CEFR table marked approximate, as IELTS itself says. Three Arabic posts now live: level, vocabulary, IELTS. Next: check Wix search queries for clicks in 2–3 weeks.
