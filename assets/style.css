@@ -30,7 +30,9 @@
   }
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Links to a section and keyboard focus stop below the sticky header, which wraps to three rows on phones. */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+@media (max-width: 600px) { html { scroll-padding-top: 145px; } }
 body {
   margin: 0;
   font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
