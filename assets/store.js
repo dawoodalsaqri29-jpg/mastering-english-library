@@ -64,11 +64,13 @@
 
   function chips(el, values, key) {
     el.innerHTML = ["All", ...values].map((v) =>
-      `<button class="chip${state[key] === v ? " on" : ""}" data-v="${esc(v)}">${esc(v)}</button>`).join("");
+      `<button class="chip${state[key] === v ? " on" : ""}" aria-pressed="${state[key] === v}" data-v="${esc(v)}">${esc(v)}</button>`).join("");
     el.onclick = (e) => {
       const v = e.target.closest(".chip")?.dataset.v;
       if (!v) return;
       state[key] = v; render();
+      // render() replaced the buttons: put the keyboard focus back on the one that was pressed.
+      [...el.children].find((c) => c.dataset.v === v)?.focus();
     };
   }
 
