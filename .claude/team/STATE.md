@@ -43,6 +43,7 @@ Last updated: 2026-12-28
 - Optional: delete the stray branch `instagram-assets-lantern` (same commit as `instagram-assets`).
 
 ## Done recently (newest first)
+- 2026-12-28: Top bar on phones in the inner pages and lessons is two rows, 85px instead of 129px (`assets/style.css`).
 - 2026-12-28: Home page menu shows on phones (Library, Levels, Free lessons, For teachers) as one row under the brand; header 95px.
 - 2026-12-28: Monday patrol (accessibility and design): keyboard access in the vocabulary quiz, store filter focus and state, screen-reader result counts, sticky header no longer covers headings or focus, level check names missing questions, readable placeholders and home stats. Five suggestions in suggestions.md.
 - 2026-11-12: Floorplan (haydenschmitty/floorplan @5e3eaac, MIT, run from scratchpad, not installed) mapped the site: 97 files, 0 unassigned, Health 0 issues; check-site all green. Map given to the owner as a file; floorplan/ stays out of git.

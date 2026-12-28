@@ -30,9 +30,9 @@
   }
 }
 * { box-sizing: border-box; }
-/* Links to a section and keyboard focus stop below the sticky header, which wraps to three rows on phones. */
+/* Links to a section and keyboard focus stop below the sticky header, which is two rows (about 85px) on phones. */
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-@media (max-width: 600px) { html { scroll-padding-top: 145px; } }
+@media (max-width: 600px) { html { scroll-padding-top: 97px; } }
 body {
   margin: 0;
   font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -146,7 +146,10 @@ summary { cursor: pointer; font-weight: 600; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
-  header.site nav a { margin-left: .8rem; }
+  /* Brand on the first row, the four links on one row below it. */
+  header.site .wrap { gap: 0; padding-top: 6px; }
+  header.site nav { flex: 1 0 100%; margin: 0; flex-wrap: nowrap; justify-content: space-between; gap: 8px; }
+  header.site nav a { display: flex; align-items: center; min-height: 44px; font-size: .9rem; white-space: nowrap; }
 }
 a.toggle { display: inline-block; text-decoration: none; }
 @media print {
