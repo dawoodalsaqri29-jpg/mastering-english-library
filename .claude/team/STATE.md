@@ -17,7 +17,7 @@ Last updated: 2026-12-28
 - Site CSP tightened (2026-11-12): no style-src 'unsafe-inline' on any page; the safety check accepts only the strict policy (PRs #81, #82, #83, merged).
 - Ruflo reviewed 2026-11-12: runtime not installed (unpinned hooks on every command). Its "pods" idea is in ROSTER.md
   "Pods by channel": site, YouTube, Instagram and TikTok, store and sales, each with a lead, members, rhythm and measure.
-- Floorplan fixes (branch claude/dreamy-cannon-2mtb6s, 2026-11-12): store links carry UTM tags (library-site / shop or teachers), 8 covers moved to assets/covers/*.webp, safety rules accept a CSP without static.wixstatic.com (step 1 of 3). Next: step 2 drops wixstatic from every page's CSP, step 3 makes it the only policy.
+- Floorplan fixes: step 1 merged (PR #86: UTM tags, local WebP covers, safety rules accept a CSP without static.wixstatic.com). Step 2 (branch claude/dreamy-cannon-2mtb6s): every page drops static.wixstatic.com from img-src. Next: step 3 makes it the only accepted policy and removes the host from ALLOWED_HOSTS.
 - swarm-sim skill (MiroFish-style, 2026-11-12): first run with 30 people, 2 rounds, on 5 real pages. Result: 0 buy, 30 free only.
   Top blockers: unknown owner and no reviews (17), no IELTS promise (11), USD and foreign payment (11), no free sample of a paid
   pack (10, plus 14 more after the group chat), unclear class-set price and invoice (8). Shipped: rial and riyal prices on the store cards; Exam Quick-Packs now names its task types (graph description,

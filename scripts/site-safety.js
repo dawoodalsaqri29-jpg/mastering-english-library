@@ -3,8 +3,8 @@
 // second reading in Chromium itself (checkDomLinks). Usage: node site-safety.js <repo root>
 const fs = require("fs"), path = require("path"), zlib = require("zlib");
 const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://static.wixstatic.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests";
-// Transition (step 1 of 3): the book covers now live in assets/covers/, so pages may also drop static.wixstatic.com
-// from img-src. Step 2 changes every page to CSP_NEXT; step 3 makes CSP_NEXT the only accepted policy.
+// Transition: the book covers live in assets/covers/, so pages drop static.wixstatic.com from img-src.
+// Step 1 (#86) accepted both policies; step 2 moved every page to CSP_NEXT; step 3 makes CSP_NEXT the only one.
 const CSP_NEXT = CSP.replace(" https://static.wixstatic.com", "");
 // PR-B (CSP on every page) sets this to true.
 const REQUIRE_CSP = true;
