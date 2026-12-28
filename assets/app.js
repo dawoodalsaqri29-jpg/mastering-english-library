@@ -9,17 +9,35 @@
     if (target === here) a.setAttribute("aria-current", "page");
   });
 
-  // Vocabulary quiz mode: hide definitions until a word is clicked.
+  // Vocabulary quiz mode: hide definitions until a word is clicked, or opened with Enter or Space.
   var toggle = document.querySelector("[data-quiz-toggle]");
   if (toggle) {
+    var entries = [];
+    document.querySelectorAll(".vocab li").forEach(function (li) { entries.push({ li: li, word: li.querySelector(".word") }); });
+    var quizOn = function () { return document.body.classList.contains("quiz-mode"); };
+    var reveal = function (entry, on) {
+      entry.li.classList.toggle("revealed", on);
+      if (entry.word && quizOn()) entry.word.setAttribute("aria-expanded", on ? "true" : "false");
+    };
     toggle.addEventListener("click", function () {
       var on = document.body.classList.toggle("quiz-mode");
       toggle.textContent = on ? "Show all definitions" : "Quiz me: hide definitions";
-      document.querySelectorAll(".vocab li").forEach(function (li) { li.classList.remove("revealed"); });
+      entries.forEach(function (entry) {
+        reveal(entry, false);
+        if (!entry.word) return;
+        // Each word is a button only while its definition is hidden behind it.
+        if (on) { entry.word.setAttribute("role", "button"); entry.word.tabIndex = 0; }
+        else ["role", "tabindex", "aria-expanded"].forEach(function (name) { entry.word.removeAttribute(name); });
+      });
     });
-    document.querySelectorAll(".vocab li").forEach(function (li) {
-      li.addEventListener("click", function () {
-        if (document.body.classList.contains("quiz-mode")) li.classList.toggle("revealed");
+    entries.forEach(function (entry) {
+      entry.li.addEventListener("click", function () {
+        if (quizOn()) reveal(entry, !entry.li.classList.contains("revealed"));
+      });
+      if (entry.word) entry.word.addEventListener("keydown", function (e) {
+        if (!quizOn() || e.repeat || (e.key !== "Enter" && e.key !== " ")) return;
+        e.preventDefault(); // Space would scroll the page
+        reveal(entry, !entry.li.classList.contains("revealed"));
       });
     });
   }
