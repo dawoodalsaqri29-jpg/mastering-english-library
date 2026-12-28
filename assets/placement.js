@@ -11,7 +11,7 @@
   var framed = window.top !== window.self;
   var T = AR ? {
     see: "اعرف مستواي", again: "ابدأ من جديد", correct: " صحيح", review: " الصحيح: ",
-    left: function (n, l) { return "أجب عن الأسئلة كلها (" + n + " سؤالاً، باقي " + l + ")."; },
+    left: function (n, l) { return "أجب عن الأسئلة كلها (" + n + " سؤالاً). باقي: " + l.join("، ") + "."; },
     comfy: function (lv) { return "أنت مرتاح في مستوى <strong><bdi>" + lv + "</bdi></strong>."; },
     grow: function (lv) { return " أنسب مستوى تتطور فيه: <strong><bdi>" + lv + "</bdi></strong>."; },
     top: " كمّل تحسين أسلوبك بدروس <bdi>C2</bdi>.", base: "ابدأ من <strong><bdi>B1</bdi></strong> وابنِ أساساً قوياً.",
@@ -20,7 +20,7 @@
     note: "هذا دليل سريع، وليس اختباراً رسمياً. كل سؤال يوضح الآن إن كانت إجابتك صحيحة، والإجابة الصحيحة لما تحتاج مراجعته."
   } : {
     see: "See my level", again: "Start again", correct: " Correct", review: " Review: ",
-    left: function (n, l) { return "Please answer all " + n + " questions (" + l + " left)."; },
+    left: function (n, l) { return "Please answer all " + n + " questions. Still to answer: " + l.join(", ") + "."; },
     comfy: function (lv) { return "You are comfortable at <strong>" + lv + "</strong>."; },
     grow: function (lv) { return " The best place to grow is <strong>" + lv + "</strong>."; },
     top: " Keep polishing your style with the C2 lessons.", base: "Start with <strong>B1</strong> and build a strong base.",
@@ -61,15 +61,14 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var score = { B1: 0, B2: 0, C1: 0, C2: 0 };
-    var answered = 0;
+    var missing = [];
     Q.forEach(function (q, i) {
       var fs = form.querySelectorAll("fieldset")[i];
       var picked = form.querySelector('input[name="q' + i + '"]:checked');
       fs.classList.remove("right", "wrong");
       var tag = fs.querySelector(".verdict");
       if (tag) tag.remove();
-      if (!picked) return;
-      answered++;
+      if (!picked) { missing.push(i + 1); return; }
       var ok = Number(picked.value) === q[3];
       if (ok) score[q[0]]++;
       fs.classList.add(ok ? "right" : "wrong");
@@ -79,8 +78,8 @@
       if (AR) { tag.lang = "ar"; tag.dir = "rtl"; }
       fs.querySelector("legend").appendChild(tag);
     });
-    if (answered < Q.length) {
-      result.innerHTML = "<p>" + T.left(Q.length, Q.length - answered) + "</p>";
+    if (missing.length) {
+      result.innerHTML = "<p>" + T.left(Q.length, missing) + "</p>";
       return;
     }
     // Your level is the highest one you pass (2 of 3), as long as every level below it is passed too.
