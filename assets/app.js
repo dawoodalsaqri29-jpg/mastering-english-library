@@ -35,9 +35,9 @@
         if (quizOn()) reveal(entry, !entry.li.classList.contains("revealed"));
       });
       if (entry.word) entry.word.addEventListener("keydown", function (e) {
-        if (!quizOn() || e.repeat || (e.key !== "Enter" && e.key !== " ")) return;
-        e.preventDefault(); // Space would scroll the page
-        reveal(entry, !entry.li.classList.contains("revealed"));
+        if (!quizOn() || (e.key !== "Enter" && e.key !== " ")) return;
+        e.preventDefault(); // Space would scroll the page, also while it is held down
+        if (!e.repeat) reveal(entry, !entry.li.classList.contains("revealed"));
       });
     });
   }
