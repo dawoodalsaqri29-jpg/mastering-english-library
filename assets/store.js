@@ -89,6 +89,8 @@
     // If catalog.js did not load, say so instead of "No titles match".
     if (!books.length) empty.textContent = "The PDF catalogue could not load. Please reload the page in a moment.";
     empty.hidden = list.length > 0;
+    // Screen readers hear the result of a search or filter; #empty is hidden, so it cannot announce itself.
+    document.getElementById("libStatus").textContent = list.length ? `${list.length} of ${books.length} titles` : empty.textContent;
   }
 
   document.getElementById("search").addEventListener("input", (e) => { state.q = e.target.value; render(); });
