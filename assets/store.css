@@ -53,7 +53,7 @@ section.wrap { padding-top: 64px; padding-bottom: 16px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
 .stats { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 36px; }
 .stats strong { display: block; font-family: Fraunces, serif; font-size: 1.6rem; }
-.stats span { color: #bfc0e6; font-size: .9rem; }
+.stats span { color: #fff; font-size: .9rem; }
 
 /* Levels */
 .level-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
@@ -67,6 +67,7 @@ section.wrap { padding-top: 64px; padding-bottom: 16px; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .lib-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 #search { font: inherit; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); min-width: 240px; flex: 0 1 320px; }
+#search::placeholder { color: var(--ink-soft); opacity: 1; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
 .chip { font: inherit; font-size: .88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); cursor: pointer; }
 .chip.on { background: var(--indigo); border-color: var(--indigo); color: var(--bg); }
