@@ -30,7 +30,9 @@
   }
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Links to a section and keyboard focus stop below the sticky header, which wraps to three rows on phones. */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+@media (max-width: 600px) { html { scroll-padding-top: 145px; } }
 body {
   margin: 0;
   font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -101,6 +103,7 @@ footer.site { margin-top: 2rem; border-top: 1px solid var(--border); padding: 1.
   background: var(--bg); color: var(--text);
 }
 .filters input[type=search] { flex: 1 1 200px; }
+.filters input::placeholder { color: var(--muted); opacity: 1; }
 .count { color: var(--muted); font-size: .9rem; margin-left: auto; }
 .list { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
 .list li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; }
